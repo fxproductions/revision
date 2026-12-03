@@ -350,6 +350,8 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
 const VIDEOS=[
  {id:"sopita4",space:"retina",n:"Colaboración",edicion:true,guardado:true,title:"El Sopita Dulce en consulta",dur:"3:08",src:"sopita.mp4",poster:"psopita.jpg",fecha:"2026-11-19",hora:"18:00",
   texto:"@elsopitadulce llegó a consulta… y terminó con bata 😂\n\n¿Quién dijo que ir al oftalmólogo tiene que ser aburrido? Mira lo que pasó cuando el Sopita Dulce visitó al Dr. Andrés Orduz.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SopitaDulce #Yopal #SaludVisual"},
+ {id:"convenios1",space:"retina",n:"Comunicado",title:"Nuevos convenios",dur:"1 imagen",slides:["convenios1.jpg"],poster:"convenios1.jpg",fecha:"2026-12-03",hora:"19:00",
+  texto:"¡Tenemos nuevos convenios! 🤝\n\nEn Retina Colombia seguimos creciendo para estar más cerca de ti. Ahora atendemos a usuarios de Colmédica, Colsanitas, SURA, Seguros Bolívar, Ecopetrol y Colmena Seguros.\n\nTu salud visual, en manos del Dr. Andrés Orduz, oftalmólogo y retinólogo.\n\n📞 Agenda tu cita al WhatsApp 318 822 4298\n📍 Cra. 23 # 12-42, Yopal, Casanare\n\n#RetinaColombia #SaludVisual #Oftalmologia #Yopal #Casanare"},
  {id:"video4v7",space:"retina",n:"Video 4 · V2",title:"5 síntomas que no debes ignorar",dur:"1:22",src:"v4_v7.mp4",poster:"p4_v7.jpg",cambios:"Nueva versión con sus correcciones: «Es mejor» con mayúscula (y cada frase empieza con mayúscula), quitamos el «uno, dos, tres…» al inicio de cada síntoma y las muletillas antes de «característicos» y «subestimado».",fecha:"2026-12-01",hora:"18:00",
   texto:"¿Sabías que hay síntomas en tus ojos que son una urgencia? Visión que baja de repente, destellos de luz, moscas volantes, una sombra que tapa tu visión o dolor ocular intenso: si tienes alguno, consulta de inmediato.\n\nEl Dr. Andrés Orduz, oftalmólogo y retinólogo, te explica cada uno.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #Oftalmologia #Yopal"},
  {id:"video2",space:"retina",n:"Video 2",title:"Remedios virales: ¿mito o realidad?",dur:"1:19",edicion:true,src:"",poster:"p2.jpg",fecha:"2026-11-24",hora:"18:00",
@@ -392,17 +394,17 @@ function rec(v){return state[v.id]||{video:"pendiente",copy:"pendiente",programa
 function media(v){
   if(!v.slides) return `<video id="vid-${v.id}" src="${v.src}" poster="${v.poster}" controls playsinline preload="metadata"></video>`;
   return `<div class="galw"><div class="gal" id="gal-${v.id}" tabindex="0" aria-label="Carrusel de ${v.slides.length} fotos">${v.slides.map((s,i)=>`<img src="${s}" alt="Foto ${i+1} de ${v.slides.length}" loading="${i?"lazy":"eager"}">`).join("")}</div>
-   <button class="gnav l" id="gp-${v.id}" aria-label="Foto anterior">‹</button><button class="gnav r" id="gn-${v.id}" aria-label="Foto siguiente">›</button></div>
-   <div class="gdots" id="gd-${v.id}">${v.slides.map((s,i)=>`<button aria-label="Ver foto ${i+1}" aria-current="${i===0}"></button>`).join("")}</div>`;
+   <button class="gnav l" id="gp-${v.id}"${v.slides.length>1?"":" hidden style=\"display:none\""} aria-label="Foto anterior">‹</button><button class="gnav r" id="gn-${v.id}"${v.slides.length>1?"":" hidden style=\"display:none\""} aria-label="Foto siguiente">›</button></div>
+   <div class="gdots" id="gd-${v.id}"${v.slides.length>1?"":" hidden style=\"display:none\""}>${v.slides.map((s,i)=>`<button aria-label="Ver foto ${i+1}" aria-current="${i===0}"></button>`).join("")}</div>`;
 }
 function card(v){
-  const K=v.slides?"carrusel":"video";
+  const K=v.slides?(v.slides.length>1?"carrusel":"imagen"):"video";
   const el=document.createElement("article"); el.className="card"; el.id="c-"+v.id;
   if(v.edicion){ el.classList.add("editing"); el.innerHTML=`
    <div class="player"><div class="ph" style="background-image:url('${v.poster}')"><span class="phl"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>${v.guardado?"Guardado":"En edición"}</span></div>
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div></div>
    <div class="side">
-     <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.slides?"carrusel para Instagram y Facebook":"vertical para Reels y TikTok"}</div></div><span class="status edit" id="st-${v.id}">${v.guardado?"Guardado":"En edición"}</span></div>
+     <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div><span class="status edit" id="st-${v.id}">${v.guardado?"Guardado":"En edición"}</span></div>
      <section class="block"><div class="bhead"><span class="btitle"><span class="step">${v.guardado?"⏸":"✎"}</span>${v.guardado?"Guardado para más adelante":"Estamos aplicando sus correcciones"}</span></div>
        <p style="margin:0">${v.guardado?"Por decisión suya, esta pieza no se publicará por ahora. Queda guardada por si más adelante quieren usarla.":"Recibimos sus correcciones y Fox Productions las está aplicando. Cuando la nueva versión esté lista aparecerá aquí mismo para que la revise y la apruebe."}</p>
        ${v.notas?`<ul class="small" style="margin:10px 0 0;padding-left:18px">${v.notas.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:""}
@@ -414,7 +416,7 @@ function card(v){
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div>
    </div>
    <div class="side">
-     <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?"carrusel para Instagram y Facebook":"vertical para Reels y TikTok"}</div></div><span class="status ok" id="st-${v.id}">Publicado</span></div>
+     <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div><span class="status ok" id="st-${v.id}">Publicado</span></div>
      <div class="done"><b>Publicado.</b> Esta pieza ya salió en ${esc(SPACES[v.space].redes.split(" · ").join(", ").replace(/, ([^,]*)$/," y $1"))}. Queda aquí como referencia.</div>
      <section class="block"><div class="bhead"><span class="btitle"><span class="step">✓</span>Copy publicado</span><span class="mini ok">Publicado</span></div>
        <p class="pubtx" style="margin:0;white-space:pre-line">${esc(v.texto)}</p></section>
@@ -426,13 +428,13 @@ function card(v){
    </div>
    <div class="side">
      <div class="top">
-       <div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?"carrusel para Instagram y Facebook":"vertical para Reels y TikTok"}</div></div>
+       <div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div>
        <span class="status pend" id="st-${v.id}">Pendiente</span>
      </div>
      ${v.cambios?`<div class="notice" style="margin:0"><b>Qué cambió:</b> ${esc(v.cambios)}</div>`:""}
      <div class="done" id="done-${v.id}" hidden></div>
      <section class="block">
-       <div class="bhead"><span class="btitle"><span class="step">01</span>${v.slides?"Carrusel":"Video"}</span><span class="mini pend" id="sv-${v.id}">Pendiente</span></div>
+       <div class="bhead"><span class="btitle"><span class="step">01</span>${v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"}</span><span class="mini pend" id="sv-${v.id}">Pendiente</span></div>
        <div class="actions">
          <button class="b-ok" id="okv-${v.id}">Aprobar ${K}</button>
          <button class="b-warn" id="fix-${v.id}">Pedir correcciones</button>
@@ -494,7 +496,7 @@ function render(v){
   const both=r.video==="aprobado"&&r.copy==="aprobado";
   $("#ok-"+v.id).disabled=!both;
   $("#hint-"+v.id).textContent=both?(r.programado?"Puede cambiar la fecha y volver a tocar “Programar publicación”.":"Elija el día y la hora, y toque “Programar publicación”."):"Se activa cuando la pieza y el copy estén aprobados.";
-  if(est==="aprobado"){done.hidden=false;done.style.background="";done.innerHTML=`<b>¡Listo!</b> ${v.slides?"Carrusel":"Video"} y copy aprobados. Se publica el ${esc(fechaLarga(r.fecha,r.hora))} en Instagram, Facebook y TikTok.`}
+  if(est==="aprobado"){done.hidden=false;done.style.background="";done.innerHTML=`<b>¡Listo!</b> ${v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"} y copy aprobados. Se publica el ${esc(fechaLarga(r.fecha,r.hora))} en Instagram, Facebook y TikTok.`}
   else if(est==="correcciones"){done.hidden=false;done.style.background="var(--warn-soft)";done.innerHTML=`<b style="color:var(--warn)">Correcciones recibidas.</b> Adrián las aplica y le deja la nueva versión aquí mismo.`}
   else done.hidden=true;
   const tx=$("#tx-"+v.id), f=$("#f-"+v.id), h=$("#h-"+v.id);
