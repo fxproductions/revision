@@ -271,6 +271,101 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--navy);color:#fff;padding:11px 18px;border-radius:12px;font-weight:600;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;box-shadow:0 12px 30px -10px rgba(10,36,99,.6)}
 .toast.show{opacity:1}
 @media (prefers-reduced-motion: reduce){.toast,button,nav.tabs a{transition:none}}
+
+/* vista previa en redes */
+.b-prev{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:10px 12px;font:600 14px/1.2 var(--body);cursor:pointer}
+.b-prev:hover{background:rgba(255,255,255,.18)}
+.pv{position:fixed;inset:0;z-index:60;background:rgba(4,10,26,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);overflow:auto;padding:16px 16px 28px}
+.pv[hidden]{display:none}
+.pv-box{width:min(400px,100%);margin:0 auto;display:grid;gap:12px;color:#fff}
+.pv-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.pv-head h3{margin:0;font:700 17px/1.3 var(--display)}
+.pv-head small{display:block;color:#a9bbe0;font:500 12.5px/1.4 var(--body);margin-top:2px}
+.pv-x{flex:none;width:38px;height:38px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:20px;cursor:pointer}
+.pv-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.pv-tabs button{border:1px solid rgba(255,255,255,.22);background:transparent;color:#d6e2ff;border-radius:999px;padding:7px 13px;font:600 13px var(--body);cursor:pointer}
+.pv-tabs button[aria-pressed="true"]{background:#fff;color:#0a2463;border-color:#fff}
+.pv-note{font-size:12.5px;color:#a9bbe0;text-align:center;margin:0}
+.phone{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:9/19.3;border-radius:42px;background:#0b0b0d;padding:9px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),inset 0 0 0 2px #2a2a30}
+.scr{position:absolute;inset:9px;border-radius:34px;overflow:hidden;background:#fff;color:#0f1419;font:13px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
+.scr.dark{background:#000;color:#fff}
+.scr .sb{flex:none;height:30px;display:flex;align-items:center;justify-content:space-between;padding:0 22px 0 26px;font-weight:600;font-size:12.5px;position:relative;z-index:3}
+.scr .sb::after{content:"";position:absolute;left:50%;top:7px;width:86px;height:22px;border-radius:20px;background:#000;transform:translateX(-50%)}
+.scr .sb i{font-style:normal;letter-spacing:1px}
+.scr .scroll{flex:1;overflow-y:auto;scrollbar-width:none}
+.scr .scroll::-webkit-scrollbar{display:none}
+.scr svg{display:block}
+.ig-top{display:flex;align-items:center;justify-content:space-between;padding:6px 14px 8px}
+.ig-logo{font:italic 700 22px/1 "Brush Script MT","Segoe Script",cursive;letter-spacing:.3px}
+.ig-ic{display:flex;gap:16px}
+.ph-h{display:flex;align-items:center;gap:9px;padding:8px 12px}
+.av{width:32px;height:32px;border-radius:50%;background:#ccc center/cover no-repeat;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #d62976}
+.dark .av{box-shadow:none;border:1.5px solid #fff}
+.ph-h b{font-weight:600;font-size:13px}
+.ph-h .sub{font-size:11px;color:#737373;display:block;font-weight:400}
+.ph-h .dots{margin-left:auto;font-weight:700;letter-spacing:1px}
+.pm{position:relative;width:100%;background:#000;overflow:hidden}
+.pm img,.pm video{width:100%;height:100%;object-fit:cover;display:block}
+.pm .badge{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.55);color:#fff;border-radius:12px;padding:2px 8px;font-size:11px;font-weight:600}
+.act{display:flex;align-items:center;gap:14px;padding:9px 12px 4px}
+.act .sp{margin-left:auto}
+.cap{padding:2px 12px 4px;font-size:13px;white-space:pre-line;word-wrap:break-word}
+.cap b{font-weight:600;margin-right:4px}
+.more{color:#737373;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+.dark .more{color:#ddd;font-weight:600}
+.gray{color:#737373;font-size:12px;padding:2px 12px}
+.navb{flex:none;height:46px;display:flex;align-items:center;justify-content:space-around;border-top:1px solid #efefef;background:inherit;position:relative;z-index:3}
+.dark .navb{border-top-color:#222}
+.full{position:relative;flex:1;overflow:hidden;background:#000}
+.full>video,.full>img.bgm{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.full>img.fit{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.full .shade{position:absolute;inset:auto 0 0 0;height:48%;background:linear-gradient(transparent,rgba(0,0,0,.65));pointer-events:none}
+.full .tshade{position:absolute;inset:0 0 auto 0;height:16%;background:linear-gradient(rgba(0,0,0,.45),transparent);pointer-events:none}
+.rail{position:absolute;right:8px;bottom:14px;display:grid;gap:15px;justify-items:center;font-size:11px;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.rail span{display:grid;justify-items:center;gap:3px}
+.rb{position:absolute;left:12px;right:62px;bottom:14px;display:grid;gap:7px;font-size:13px;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.rb .who{display:flex;align-items:center;gap:8px;font-weight:600}
+.rb .who em{font-style:normal;border:1px solid rgba(255,255,255,.8);border-radius:8px;padding:2px 9px;font-size:12px}
+.rb .cl{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}
+.rb .cl.open{-webkit-line-clamp:unset;max-height:9em;overflow-y:auto;display:block;white-space:pre-line}
+.rb .au{display:flex;align-items:center;gap:6px;font-size:12px}
+.rtop{position:absolute;top:6px;left:0;right:0;display:flex;justify-content:center;gap:18px;font-weight:700;font-size:15px;text-shadow:0 1px 2px rgba(0,0,0,.5);z-index:2}
+.rtop .on{border-bottom:2.5px solid #fff;padding-bottom:3px}
+.rtop .dim{opacity:.7}
+.rtop.left{justify-content:space-between;padding:0 14px}
+.tk .rb{right:70px}
+.tk .avp{position:relative;width:44px;height:44px;border-radius:50%;border:1.5px solid #fff;background:#ccc center/cover}
+.tk .avp::after{content:"+";position:absolute;left:50%;bottom:-9px;transform:translateX(-50%);width:18px;height:18px;border-radius:50%;background:#fe2c55;color:#fff;font:700 14px/18px sans-serif;text-align:center}
+.tk .disc{width:36px;height:36px;border-radius:50%;background:#222 center/cover;border:7px solid #1a1a1a;animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.tk .disc{animation:none}}
+.tk .dots2{position:absolute;bottom:6px;left:0;right:0;display:flex;justify-content:center;gap:4px}
+.fb{background:#f0f2f5}
+.fb-top{display:flex;align-items:center;justify-content:space-between;padding:6px 14px 8px;background:#fff}
+.fb-top b{font:700 24px/1 Helvetica,Arial,sans-serif;color:#0866ff;letter-spacing:-.5px}
+.fb-card{background:#fff;margin-top:8px;padding-bottom:4px}
+.fb-card .ph-h .av{box-shadow:none}
+.fb-txt{padding:2px 12px 10px;font-size:14px;white-space:pre-line}
+.fb-react{display:flex;justify-content:space-between;color:#65676b;font-size:12.5px;padding:8px 12px;border-bottom:1px solid #e4e6eb;margin:0 0}
+.fb-btn{display:flex;justify-content:space-around;color:#65676b;font-weight:600;font-size:13px;padding:8px 6px}
+.pf-h{display:flex;align-items:center;gap:6px;padding:6px 14px;font-weight:700;font-size:16px}
+.pf-row{display:flex;align-items:center;gap:10px;padding:6px 12px}
+.pf-row .bigav{width:70px;height:70px;border-radius:50%;background:#ccc center/cover;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 4px #d62976}
+.pf-row .n{display:grid;justify-items:center;font-size:11px;flex:1;min-width:0}
+.pf-row .n b{font-size:15px}
+.pf-bio{padding:4px 14px 8px;font-size:13px}
+.pf-btns{display:flex;gap:6px;padding:0 14px 10px}
+.pf-btns span{flex:1;text-align:center;background:#efefef;border-radius:8px;padding:6px;font-weight:600;font-size:13px}
+.pf-btns span.pri{background:#0095f6;color:#fff}
+.pf-tabs{display:flex;justify-content:space-around;border-top:1px solid #efefef;padding:8px 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grid3 div{position:relative;aspect-ratio:3/4;background:#ddd center/cover no-repeat}
+.grid3 div.me{outline:3px solid #0095f6;outline-offset:-3px}
+.grid3 div.me::after{content:"Nueva";position:absolute;left:5px;top:5px;background:#0095f6;color:#fff;font-size:10px;font-weight:700;border-radius:6px;padding:1px 6px}
+.grid3 svg{position:absolute;right:5px;top:5px}
+.zone{position:absolute;pointer-events:none;background:rgba(255,40,80,.28);outline:1.5px dashed rgba(255,90,120,.9);z-index:4}
+.pv-zone{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:#d6e2ff}
+.pv-zone input{width:auto;accent-color:#fff}
 </style>
 
 <div class="wrap">
@@ -344,6 +439,15 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
     <div>Documento privado de revisión para las cuentas del Dr. Orduz.<br>Lo aprobado se programa en redes en la fecha elegida.</div>
   </footer>
 </div>
+<div class="pv" id="pv" hidden role="dialog" aria-modal="true" aria-labelledby="pv-t">
+ <div class="pv-box">
+  <div class="pv-head"><div><h3 id="pv-t">Así se verá en redes</h3><small id="pv-s"></small></div><button class="pv-x" id="pv-x" aria-label="Cerrar">×</button></div>
+  <div class="pv-tabs" id="pv-tabs" role="group" aria-label="Red social"></div>
+  <div class="phone"><div class="scr" id="pv-scr"></div></div>
+  <label class="pv-zone" id="pv-zl"><input type="checkbox" id="pv-z"> Marcar lo que tapan los botones de la app</label>
+  <p class="pv-note">Vista aproximada: cada celular y cada versión de la app cambian un poco. El texto es el copy que está en la página en este momento.</p>
+ </div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -414,6 +518,7 @@ function card(v){
    <div class="player">
      ${media(v)}
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div>
+     <button class="b-prev" data-prev="${v.id}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
    </div>
    <div class="side">
      <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div><span class="status ok" id="st-${v.id}">Publicado</span></div>
@@ -425,6 +530,7 @@ function card(v){
    <div class="player">
      ${media(v)}
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div>
+     <button class="b-prev" data-prev="${v.id}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
    </div>
    <div class="side">
      <div class="top">
@@ -731,6 +837,110 @@ async function votar(id,v){
   const all=lsGet(); all._votos=VOTOS; lsSet(all);
   toast(nv==="si"?"Anotado. Al final toque «Enviar mis ideas por WhatsApp».":nv==="no"?"Anotado.":"Voto quitado.")
 }
+
+/* ===== vista previa en redes ===== */
+const HANDLE={retina:"retina.colombia",franco:"franco.motocross"};
+const IC={
+ heart:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8 3.6 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.8 1.3-1.7 2.9-2.8 4.9-2.8 3.5 0 5.6 3.5 4.4 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
+ comm:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.7 16.5A9 9 0 1 0 17 20l3.9 1.1-.2-4.6z"/></svg>',
+ send:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 3 9.2 10.1M22 3l-7 18-3.8-10.9L2 7.3z"/></svg>',
+ save:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 21l-7-5-7 5V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1z"/></svg>',
+ home:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>',
+ search:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+ plus:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>',
+ reel:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M3 8h18M8 3l3 5M14 3l3 5M10 11.5v6l5-3z"/></svg>',
+ reelS:'<svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" stroke="#fff" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5" fill="none"/><path d="M10 9v6l5-3z"/></svg>',
+ multi:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11"/></svg>',
+ cam:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="6" width="19" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6 10 3.5h4L15.5 6"/></svg>',
+ music:'<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M9 18a3 3 0 1 1-2-2.8V5l12-2v12a3 3 0 1 1-2-2.8V6.3L9 7.7z"/></svg>',
+ grid:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>',
+ bm:'<svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M19 21l-7-5-7 5V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1z"/></svg>',
+ hf:'<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8 3.6 4.5 7.1 4.5c2 0 3.6 1.1 4.9 2.8 1.3-1.7 2.9-2.8 4.9-2.8 3.5 0 5.6 3.5 4.4 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
+ cf:'<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M20.7 16.5A9 9 0 1 0 17 20l3.9 1.1-.2-4.6z"/></svg>',
+ shf:'<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M14 4v4C7 9 4 13 3 20c2.5-3.5 6-5 11-5v4l7-7.5z"/></svg>'
+};
+let PV=null, PVTAB="", PVZONE=false;
+function pvText(v){const t=$("#tx-"+v.id);return (t&&t.value)||(rec(v).texto)||v.texto||""}
+function pvNets(v){const r=SPACES[v.space].redes;const n=[];
+  if(!v.slides){n.push(["reel","Reel de Instagram"]);n.push(["feed","Feed de Instagram"])} else n.push(["feed","Feed de Instagram"]);
+  n.push(["perfil","Perfil"]);
+  if(/Facebook/.test(r)) n.push(["fb","Facebook"]);
+  if(/TikTok/.test(r)) n.push(["tk","TikTok"]);
+  return n}
+function pvMedia(v,mode){ // mode: cover | fit
+  if(v.slides) return `<img class="${mode==="fit"?"fit":"bgm"}" src="${v.slides[0]}" alt="">`;
+  return `<video src="${v.src}" poster="${v.poster}" muted loop playsinline autoplay preload="metadata"></video>`}
+function pvCap(v,limit){const t=pvText(v);const one=t.split("\n")[0];
+  const short=one.length>limit?one.slice(0,limit).replace(/\s+\S*$/,""):one;
+  const cut=short.length<t.trim().length;
+  return {full:esc(t),short:esc(short),cut}}
+function sbar(){return `<div class="sb"><span>4:00</span><i>▂▄▆ ▮</i></div>`}
+function pvAv(sp){const S=SPACES[sp];return `background-image:url('${S.photo}');background-position:${S.ppos}`}
+function pvScreen(v,tab){
+  const sp=v.space, h=HANDLE[sp]||SPACES[sp].name, av=pvAv(sp);
+  if(tab==="feed"){const c=pvCap(v,90);const ratio=v.slides?"4/5":"4/5";
+    return {dark:false,html:`${sbar()}<div class="ig-top"><span class="ig-logo">Instagram</span><span class="ig-ic">${IC.heart}${IC.send}</span></div>
+    <div class="scroll"><div class="ph-h"><span class="av" style="${av}"></span><div><b>${esc(h)}</b><span class="sub">${esc(SPACES[sp].kicker)}</span></div><span class="dots">···</span></div>
+    <div class="pm" style="aspect-ratio:${ratio}">${v.slides?`<img src="${v.slides[0]}" alt="">${v.slides.length>1?`<span class="badge">1/${v.slides.length}</span>`:""}`:`<video src="${v.src}" poster="${v.poster}" muted loop playsinline autoplay preload="metadata"></video><span class="badge" style="padding:3px 5px">${IC.reelS}</span>`}</div>
+    <div class="act">${IC.heart}${IC.comm}${IC.send}<span class="sp">${IC.save}</span></div>
+    <div class="cap"><b>${esc(h)}</b><span class="ct">${c.cut?c.short+`… <button class="more" data-more>más</button>`:c.full}</span></div>
+    <div class="gray">Ver los comentarios</div><div class="gray" style="font-size:11px;padding-bottom:12px">${esc(fechaLarga(rec(v).fecha||v.fecha,""))}</div></div>
+    <div class="navb">${IC.home}${IC.search}${IC.plus}${IC.reel}<span class="av" style="${av};width:24px;height:24px;box-shadow:none"></span></div>`,full:c.full}}
+  if(tab==="reel"){const c=pvCap(v,38);
+    return {dark:true,html:`<div class="full">${pvMedia(v,"cover")}<div class="tshade"></div><div class="shade"></div>
+     <div class="rtop left" style="top:34px"><span>Reels ⌄</span><span>${IC.cam}</span></div>
+     <div class="rail"><span>${IC.hf}Me gusta</span><span>${IC.cf}0</span><span>${IC.shf}</span><span style="font-size:18px">···</span></div>
+     <div class="rb"><div class="who"><span class="av" style="${av}"></span>${esc(h)}<em>Seguir</em></div>
+      <div class="cl" data-cl>${c.full}</div>
+      <div class="au">${IC.music} ${esc(h)} · Audio original</div></div></div>
+     <div class="navb" style="background:#000">${IC.home}${IC.search}${IC.plus}${IC.reel}<span class="av" style="${av};width:24px;height:24px"></span></div>`,zones:[[0,0,100,13],[83,48,17,46],[0,78,82,16],[0,94,100,6]]}}
+  if(tab==="tk"){const c=pvCap(v,60);
+    return {dark:true,cls:"tk",html:`<div class="full">${v.slides?pvMedia(v,"fit"):pvMedia(v,"cover")}<div class="tshade"></div><div class="shade"></div>
+     <div class="rtop" style="top:34px"><span class="dim">Siguiendo</span><span class="on">Para ti</span></div>
+     <div class="rail"><span class="avp" style="${av}"></span><span style="margin-top:6px">${IC.hf}—</span><span>${IC.cf}0</span><span>${IC.bm}0</span><span>${IC.shf}Compartir</span><span class="disc" style="${av}"></span></div>
+     <div class="rb"><div class="who">${esc(h)}</div>
+      <div class="cl" data-cl style="-webkit-line-clamp:2">${c.full}</div>
+      <div class="au">${IC.music} sonido original - ${esc(h)}</div></div>
+     ${v.slides?`<div class="dots2">${v.slides.map((x,i)=>`<i style="width:6px;height:6px;border-radius:50%;background:${i?"rgba(255,255,255,.45)":"#fff"}"></i>`).join("")}</div>`:""}</div>
+     <div class="navb" style="background:#000;font-size:10px">${IC.home}<span>Amigos</span><span style="background:#fff;color:#000;border-radius:8px;padding:2px 12px;font-weight:800;font-size:16px;box-shadow:-3px 0 #25f4ee,3px 0 #fe2c55">+</span><span>Bandeja</span><span>Perfil</span></div>`,zones:[[0,0,100,12],[82,42,18,52],[0,80,80,14],[0,94,100,6]]}}
+  if(tab==="fb"){const t=pvText(v);const lines=t.split("\n").filter(x=>x.trim());const short=lines.slice(0,2).join("\n");const cut=lines.length>2;
+    const name=SPACES[sp].name;
+    return {dark:false,cls:"fb",html:`${sbar()}<div class="fb-top"><b>facebook</b><span class="ig-ic">${IC.plus}${IC.search}</span></div>
+    <div class="scroll"><div class="fb-card"><div class="ph-h"><span class="av" style="${av}"></span><div><b>${esc(name)}</b><span class="sub">${esc(fechaLarga(rec(v).fecha||v.fecha,""))} · 🌎</span></div><span class="dots">···</span></div>
+    <div class="fb-txt"><span class="ct">${cut?esc(short)+`… <button class="more" data-more style="color:#65676b;font-weight:600">Ver más</button>`:esc(t)}</span></div>
+    <div class="pm" style="${v.slides?"":"aspect-ratio:4/5"}">${v.slides?`<img src="${v.slides[0]}" alt="" style="height:auto">`:`<video src="${v.src}" poster="${v.poster}" muted loop playsinline autoplay preload="metadata"></video>`}</div>
+    <div class="fb-react"><span>👍❤️ Sé el primero</span><span>0 comentarios</span></div>
+    <div class="fb-btn"><span>👍 Me gusta</span><span>💬 Comentar</span><span>↗ Compartir</span></div></div></div>`,full:esc(t)}}
+  if(tab==="perfil"){
+    const items=VIDEOS.filter(x=>x.space===sp&&!x.edicion&&x.id!==v.id).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
+    const tiles=[v,...items].slice(0,12).map((x,i)=>`<div class="${i===0?"me":""}" style="background-image:url('${x.poster}')">${x.slides?(x.slides.length>1?IC.multi:""):IC.reelS}</div>`).join("");
+    return {dark:false,html:`${sbar()}<div class="pf-h">${esc(h)} <span style="font-size:11px">⌄</span><span style="margin-left:auto" class="ig-ic">${IC.plus}</span></div>
+    <div class="scroll"><div class="pf-row"><span class="bigav" style="${av}"></span><div class="n"><b>${VIDEOS.filter(x=>x.space===sp&&x.publicado).length+1}</b>publicaciones</div><div class="n"><b>—</b>seguidores</div><div class="n"><b>—</b>seguidos</div></div>
+    <div class="pf-bio"><b>${esc(SPACES[sp].name)}</b><br>${esc(SPACES[sp].who)}</div>
+    <div class="pf-btns"><span class="pri">Seguir</span><span>Mensaje</span></div>
+    <div class="pf-tabs">${IC.grid}${IC.reel}</div><div class="grid3">${tiles}</div></div>
+    <div class="navb">${IC.home}${IC.search}${IC.plus}${IC.reel}<span class="av" style="${av};width:24px;height:24px;box-shadow:none"></span></div>`}}
+}
+function pvRender(){
+  const v=PV; const nets=pvNets(v); if(!nets.some(n=>n[0]===PVTAB)) PVTAB=nets[0][0];
+  $("#pv-tabs").innerHTML=nets.map(n=>`<button data-tab="${n[0]}" aria-pressed="${n[0]===PVTAB}">${n[1]}</button>`).join("");
+  const S=pvScreen(v,PVTAB), scr=$("#pv-scr");
+  scr.className="scr"+(S.dark?" dark":"")+(S.cls?" "+S.cls:""); scr.innerHTML=S.html;
+  const zl=$("#pv-zl"); zl.hidden=!S.zones;
+  if(S.zones&&PVZONE){const f=scr.querySelector(".full");S.zones.forEach(z=>{const d=document.createElement("div");d.className="zone";d.style.cssText=`left:${z[0]}%;top:${z[1]}%;width:${z[2]}%;height:${z[3]}%`;f.appendChild(d)})}
+  scr.querySelectorAll("[data-more]").forEach(b=>b.onclick=()=>{b.closest(".ct").innerHTML=S.full});
+  scr.querySelectorAll("[data-cl]").forEach(c=>c.onclick=()=>c.classList.toggle("open"));
+  scr.querySelectorAll("video").forEach(x=>{x.muted=true;x.play().catch(()=>{})});
+  $("#pv-tabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{PVTAB=b.dataset.tab;pvRender()});
+}
+function pvOpen(id){PV=VIDEOS.find(x=>x.id===id); if(!PV) return; PVTAB=PV.slides?"feed":"reel";
+  $("#pv-s").textContent=PV.title+" · "+SPACES[PV.space].name; $("#pv").hidden=false; document.body.style.overflow="hidden"; pvRender(); $("#pv-x").focus()}
+function pvClose(){$("#pv").hidden=true; document.body.style.overflow=""; $("#pv-scr").innerHTML=""; const b=document.querySelector(`[data-prev="${PV&&PV.id}"]`); if(b) b.focus()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-prev]"); if(b){e.preventDefault(); document.querySelectorAll("video").forEach(x=>{if(!x.closest("#pv"))x.pause()}); pvOpen(b.dataset.prev)}});
+$("#pv-x").onclick=pvClose;
+$("#pv").addEventListener("click",e=>{if(e.target.id==="pv")pvClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#pv").hidden)pvClose()});
+$("#pv-z").onchange=e=>{PVZONE=e.target.checked;pvRender()};
 VIDEOS.forEach(v=>{$("#list").appendChild(card(v));wire(v);render(v)});
 show();
 // datos (sitio estático)
