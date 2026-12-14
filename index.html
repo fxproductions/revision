@@ -184,6 +184,21 @@ td.num,th.num{text-align:right}
 svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
 .waiting{background:var(--ice);border:1px dashed var(--line2);border-radius:16px;padding:18px;color:var(--muted)}
 
+/* ideas de grabación */
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:12px;box-shadow:var(--shadow);align-content:start}
+.gcard.si{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok),var(--shadow)}
+.gcard.no{opacity:.6}
+.gtop{display:flex;gap:14px;align-items:flex-start}
+.gnum{flex:none;width:44px;height:44px;border-radius:14px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:19px}
+.gcard h4{margin:0 0 6px;font-size:18px;font-weight:700;line-height:1.25}
+.gcard .hook{font-family:var(--display);font-size:16px;font-weight:600;line-height:1.35;color:var(--ink);border-left:3px solid var(--blue);padding-left:12px}
+.gcard p{margin:0;font-size:15px;color:var(--ink)}
+.gl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.shots{margin:0;padding:0;list-style:none;display:grid;gap:6px;counter-reset:sh}
+.shots li{counter-increment:sh;display:flex;gap:10px;font-size:14px;background:var(--ice);border-radius:10px;padding:8px 12px}
+.shots li::before{content:"Toma " counter(sh);flex:none;font-weight:700;color:var(--blue);font-size:12px;padding-top:1px}
+.gnote{font-size:13px;background:var(--wait-soft);color:var(--ink);border-radius:10px;padding:8px 12px}
+.gcard .actions button{padding:8px 14px;font-size:13px}
 /* ideas y tendencias */
 .sweep{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:var(--shadow)}
 .sweep .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--blue-soft);display:grid;place-items:center;color:var(--blue)}
@@ -412,6 +427,9 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
     <div class="cal" id="cal"></div>
     <p class="small">Las fechas confirmadas son las que se programaron en «Aprobación». Las que aún no tienen aprobación aparecen como propuesta.</p>
   </section>
+  <section class="view" id="v-grabacion" hidden>
+    <div id="grab" style="display:grid;gap:16px"><div class="empty">Cargando ideas…</div></div>
+  </section>
   <section class="view" id="v-estadisticas" hidden>
     <div style="display:grid;gap:16px">
       <div class="nets" role="tablist" aria-label="Red social">
@@ -477,9 +495,9 @@ const VIDEOS=[
  {"id": "navG_25", "space": "glamping", "n": "25 dic", "title": "Feliz Navidad", "dur": "1 imagen", "slides": ["nav/g_25_1.jpg?v=2"], "poster": "nav/g_25_1.jpg?v=2", "fecha": "2026-12-25", "hora": "10:00", "cambios": "Post de fecha especial.", "texto": "¡Feliz Navidad! 🎁\n\nGracias por elegirnos para descansar este año. Les deseamos paz, calma y mucho llano.\n\n#FelizNavidad #Glamping #Yopal #Casanare"},
  {"id": "navG_31", "space": "glamping", "n": "31 dic", "title": "El último atardecer del 2026", "dur": "1 imagen", "slides": ["nav/g_31_1.jpg?v=2"], "poster": "nav/g_31_1.jpg?v=2", "fecha": "2026-12-31", "hora": "17:00", "cambios": "Post de fecha especial.", "texto": "El último atardecer del 2026 🌅\n\nDespide el año sin prisa: lo bueno se queda, lo demás se lo lleva el viento del llano.\n\n¡Feliz fin de año!\n\n#FinDeAño #Glamping #Yopal"},
  {"id": "navG_01", "space": "glamping", "n": "1 ene", "title": "Feliz 2027", "dur": "1 imagen", "slides": ["nav/g_01_1.jpg?v=2"], "poster": "nav/g_01_1.jpg?v=2", "fecha": "2027-01-01", "hora": "10:00", "cambios": "Post de fecha especial.", "texto": "¡Feliz 2027! 🥂\n\nQue este año desconectes más, madrugues por gusto y vuelvas al llano.\n\nReserva tu escapada: WhatsApp +57 310 201 8824\n\n#FelizAñoNuevo #Glamping #Yopal"},
- {"id": "navR_A", "space": "retina", "n": "Navidad · Opción A", "title": "Navidad sin pólvora", "dur": "5 imágenes", "slides": ["nav/r_polvora_1.jpg?v=2", "nav/r_polvora_2.jpg?v=2", "nav/r_polvora_3.jpg?v=2", "nav/r_polvora_4.jpg?v=2", "nav/r_polvora_5.jpg?v=2"], "poster": "nav/r_polvora_1.jpg?v=2", "fecha": "2026-12-14", "hora": "18:00", "cambios": "Contenido de salud: necesita el visto bueno del Dr. Orduz antes de publicar. Opción A de 3 para Navidad.", "texto": "Esta Navidad, que lo único que brille sean las luces ✨\n\nEn la temporada 2025–2026, 1.691 personas resultaron lesionadas por pólvora en Colombia; 507 eran menores de edad (INS). Si una chispa alcanza el ojo: no frotes, no enjuagues, no presiones y busca atención médica de inmediato.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#NavidadSinPólvora #SaludVisual #Yopal"},
- {"id": "navR_B", "space": "retina", "n": "Navidad · Opción B", "title": "¿Así ves las luces de Navidad?", "dur": "5 imágenes", "slides": ["nav/r_b_luces_1.jpg?v=2", "nav/r_b_luces_2.jpg?v=2", "nav/r_b_luces_3.jpg?v=2", "nav/r_b_luces_4.jpg?v=2", "nav/r_b_luces_5.jpg?v=2"], "poster": "nav/r_b_luces_1.jpg?v=2", "fecha": "2026-12-17", "hora": "18:00", "cambios": "Contenido de salud: necesita el visto bueno del Dr. Orduz antes de publicar. Opción B: textos con halo, borrosos y con destellos, como se ven las luces.", "texto": "¿Así ves las luces de Navidad? 🎄\n\nHalos, luces borrosas o destellos que te deslumbran: si notas alguno de estos cambios, no lo dejes para enero y consulta a tu oftalmólogo.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #Oftalmologia #Yopal #Navidad"},
- {"id": "navR_C", "space": "retina", "n": "Navidad · Opción C", "title": "El mejor regalo: ver bien", "dur": "4 imágenes", "slides": ["nav/r_c_regalo_1.jpg?v=2", "nav/r_c_regalo_2.jpg?v=2", "nav/r_c_regalo_3.jpg?v=2", "nav/r_c_regalo_4.jpg?v=2"], "poster": "nav/r_c_regalo_1.jpg?v=2", "fecha": "2026-12-20", "hora": "18:00", "cambios": "Contenido de salud: necesita el visto bueno del Dr. Orduz antes de publicar. Opción C: letras 3D y regalos. El dato de los 40 años es de la Academia Americana de Oftalmología.", "texto": "El mejor regalo de esta Navidad: ver bien 🎁👀\n\n¿Hace cuánto no te revisas los ojos? La Academia Americana de Oftalmología recomienda un examen visual completo a los 40 años, aunque veas bien. ¿Tus papás o abuelos ya se lo hicieron?\n\nRegala tranquilidad.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #RegalosDeNavidad #Yopal"},
+ {"id": "navR_Av2", "space": "retina", "n": "Navidad · Opción A · V2", "title": "Navidad sin pólvora", "dur": "5 imágenes", "slides": ["nav/r_polvora_1.jpg?v=3", "nav/r_polvora_2.jpg?v=3", "nav/r_polvora_3.jpg?v=3", "nav/r_polvora_4.jpg?v=3", "nav/r_polvora_5.jpg?v=3"], "poster": "nav/r_polvora_1.jpg?v=3", "fecha": "2026-12-14", "hora": "18:00", "cambios": "Corrección aplicada: en la dirección ahora dice «Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal, Casanare» (última lámina). También quedó así en las opciones B y C.", "texto": "Esta Navidad, que lo único que brille sean las luces ✨\n\nEn la temporada 2025–2026, 1.691 personas resultaron lesionadas por pólvora en Colombia; 507 eran menores de edad (INS). Si una chispa alcanza el ojo: no frotes, no enjuagues, no presiones y busca atención médica de inmediato.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#NavidadSinPólvora #SaludVisual #Yopal"},
+ {"id": "navR_B", "space": "retina", "n": "Navidad · Opción B", "title": "¿Así ves las luces de Navidad?", "dur": "5 imágenes", "slides": ["nav/r_b_luces_1.jpg?v=3", "nav/r_b_luces_2.jpg?v=3", "nav/r_b_luces_3.jpg?v=3", "nav/r_b_luces_4.jpg?v=3", "nav/r_b_luces_5.jpg?v=3"], "poster": "nav/r_b_luces_1.jpg?v=3", "fecha": "2026-12-17", "hora": "18:00", "cambios": "Contenido de salud: necesita el visto bueno del Dr. Orduz antes de publicar. Opción B: textos con halo, borrosos y con destellos, como se ven las luces.", "texto": "¿Así ves las luces de Navidad? 🎄\n\nHalos, luces borrosas o destellos que te deslumbran: si notas alguno de estos cambios, no lo dejes para enero y consulta a tu oftalmólogo.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #Oftalmologia #Yopal #Navidad"},
+ {"id": "navR_C", "space": "retina", "n": "Navidad · Opción C", "title": "El mejor regalo: ver bien", "dur": "4 imágenes", "slides": ["nav/r_c_regalo_1.jpg?v=3", "nav/r_c_regalo_2.jpg?v=3", "nav/r_c_regalo_3.jpg?v=3", "nav/r_c_regalo_4.jpg?v=3"], "poster": "nav/r_c_regalo_1.jpg?v=3", "fecha": "2026-12-20", "hora": "18:00", "cambios": "Contenido de salud: necesita el visto bueno del Dr. Orduz antes de publicar. Opción C: letras 3D y regalos. El dato de los 40 años es de la Academia Americana de Oftalmología.", "texto": "El mejor regalo de esta Navidad: ver bien 🎁👀\n\n¿Hace cuánto no te revisas los ojos? La Academia Americana de Oftalmología recomienda un examen visual completo a los 40 años, aunque veas bien. ¿Tus papás o abuelos ya se lo hicieron?\n\nRegala tranquilidad.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #RegalosDeNavidad #Yopal"},
  {"id": "navR_24", "space": "retina", "n": "24 dic", "title": "Feliz Nochebuena", "dur": "1 imagen", "slides": ["nav/r_24_1.jpg?v=2"], "poster": "nav/r_24_1.jpg?v=2", "fecha": "2026-12-24", "hora": "19:00", "cambios": "Post de fecha especial.", "texto": "¡Feliz Nochebuena! 🎄\n\nQue esta noche esté llena de abrazos, risas y momentos que valga la pena mirar con calma.\n\nDr. Andrés Orduz y el equipo de Retina Colombia.\n\n#FelizNochebuena #RetinaColombia #Yopal"},
  {"id": "navR_25", "space": "retina", "n": "25 dic", "title": "Feliz Navidad", "dur": "1 imagen", "slides": ["nav/r_25_1.jpg?v=2"], "poster": "nav/r_25_1.jpg?v=2", "fecha": "2026-12-25", "hora": "10:00", "cambios": "Post de fecha especial.", "texto": "¡Feliz Navidad! 🎁\n\nGracias por confiarnos tus ojos este año. Te deseamos una Navidad llena de paz y salud.\n\nDr. Andrés Orduz y el equipo de Retina Colombia.\n\n#FelizNavidad #RetinaColombia #Yopal"},
  {"id": "navR_31", "space": "retina", "n": "31 dic", "title": "Gracias por un año en claro", "dur": "1 imagen", "slides": ["nav/r_31_1.jpg?v=2"], "poster": "nav/r_31_1.jpg?v=2", "fecha": "2026-12-31", "hora": "17:00", "cambios": "Post de fecha especial.", "texto": "Gracias por un año en claro ✨\n\nCelebra con los ojos bien abiertos: sin pólvora y con los tuyos cerca. ¡Feliz fin de año!\n\n#FinDeAño #NavidadSinPólvora #RetinaColombia"},
@@ -493,11 +511,11 @@ const VIDEOS=[
  {"id": "navF_01", "space": "franco", "n": "1 ene", "title": "2027: ¡a fondo!", "dur": "1 imagen", "slides": ["nav/f_01_1.jpg?v=2"], "poster": "nav/f_01_1.jpg?v=2", "fecha": "2027-01-01", "hora": "10:00", "cambios": "Post de fecha especial.", "texto": "¡Feliz 2027! 🏍️💨\n\nEste año vamos a fondo. ¡Gracias por acompañarme!\n\n#FelizAñoNuevo #Motocross #Franco17"}
 ];
 const SPACES={
- retina:{name:"Retina Colombia",who:"Dr. Andrés Orduz · oftalmólogo y retinólogo",kicker:"Clínica · Yopal",redes:"Instagram · Facebook · TikTok",cover:"h_retina.jpg",photo:"h_retina.jpg",ppos:"50% 18%",tabs:["aprobacion","calendario","estadisticas","ideas"],
+ retina:{name:"Retina Colombia",who:"Dr. Andrés Orduz · oftalmólogo y retinólogo",kicker:"Clínica · Yopal",redes:"Instagram · Facebook · TikTok",cover:"h_retina.jpg",photo:"h_retina.jpg",ppos:"50% 18%",tabs:["aprobacion","calendario","grabacion","estadisticas","ideas"],
    hola:"Dr. Orduz, estos son sus videos"},
- franco:{name:"Franco Orduz · #17",who:"Piloto de motocross · @franco.motocross",kicker:"Motocross",redes:"Instagram",cover:"h_franco2.jpg",photo:"h_franco2.jpg",ppos:"35% 55%",tabs:["aprobacion","calendario"],
+ franco:{name:"Franco Orduz · #17",who:"Piloto de motocross · @franco.motocross",kicker:"Motocross",redes:"Instagram",cover:"h_franco2.jpg",photo:"h_franco2.jpg",ppos:"35% 55%",tabs:["aprobacion","calendario","grabacion"],
    hola:"Franco, estos son tus videos"},
- glamping:{name:"Buenos Aires · Cabaña Ecolodge",who:"Glamping con vista al llano · Yopal",kicker:"Glamping",redes:"Instagram · Facebook",cover:"h_glamping2.jpg",photo:"h_glamping2.jpg",ppos:"55% 40%",tabs:["aprobacion","calendario"],
+ glamping:{name:"Buenos Aires · Cabaña Ecolodge",who:"Glamping con vista al llano · Yopal",kicker:"Glamping",redes:"Instagram · Facebook",cover:"h_glamping2.jpg",photo:"h_glamping2.jpg",ppos:"55% 40%",tabs:["aprobacion","calendario","grabacion"],
    hola:"Buenos Aires · Cabaña Ecolodge"}
 };
 let SP="retina";
@@ -707,11 +725,12 @@ function wire(v){
 }
 
 // ---------- navegación: inicio + 3 cuentas
-const TABN={aprobacion:"Aprobación",calendario:"Calendario",estadisticas:"Estadísticas",ideas:"Ideas y tendencias"};
-const ALLV=["inicio","aprobacion","calendario","estadisticas","ideas"];
+const TABN={aprobacion:"Aprobación",calendario:"Calendario",grabacion:"Ideas de grabación",estadisticas:"Estadísticas",ideas:"Ideas y tendencias"};
+const ALLV=["inicio","aprobacion","calendario","grabacion","estadisticas","ideas"];
 function heads(sp,v){
   const S=SPACES[sp];
   const H={aprobacion:[S.hola,(VIDEOS.some(x=>x.space===sp&&x.slides)?"Cada publicación tiene tres pasos: aprobar la pieza (video o carrusel), aprobar el copy (el texto que acompaña la publicación) y elegir el día de publicación. En los videos, páuselo donde está el detalle y deje su corrección: queda marcado el minuto exacto. En los carruseles, vaya a la foto y márquela. El copy se puede editar directamente.":"Cada publicación tiene tres pasos: aprobar el video, aprobar el copy (el texto que acompaña la publicación) y elegir el día de publicación. Si quiere cambiar algo del video, páuselo donde está el detalle y deje su corrección: queda marcado el minuto exacto. El copy se puede editar directamente.")],
+   grabacion:["Ideas de grabación",(GRAB&&GRAB[sp]?GRAB[sp].intro:"Ideas de videos y publicaciones para grabar en diciembre y fin de año.")+" Marque las que le gusten y envíelas por WhatsApp."],
    calendario:["Calendario de publicaciones","Lo que se publica en "+S.name+" y cuándo. Las fechas confirmadas son las que se programaron en «Aprobación»."],
    ideas:["Ideas y tendencias","Lo que está funcionando en redes y cómo lo aplicamos a Retina Colombia. Fox Productions hace un barrido de tendencias cada mañana, de lunes a viernes. Marque las ideas que le gusten y las ponemos en producción."],
    estadisticas:["Cómo van las redes","Datos de Instagram, Facebook y TikTok de Retina Colombia, tomados de Metricool (que los recibe de Meta y TikTok). Fox Productions los actualiza de lunes a viernes."]};
@@ -761,7 +780,7 @@ function show(){
   $("#hmeta").innerHTML=`<div>Cuenta<b>${esc(S.name)}</b></div><div>Piezas en revisión<b>${piezas||"—"}</b></div><div>Redes<b>${esc(S.redes)}</b></div>`;
   VIDEOS.forEach(x=>{const el=$("#c-"+x.id); if(el) el.hidden=x.space!==sp});
   summary();
-  if(v==="calendario") renderCal(); if(v==="estadisticas") renderStats(); if(v==="ideas") renderIdeas();
+  if(v==="calendario") renderCal(); if(v==="estadisticas") renderStats(); if(v==="ideas") renderIdeas(); if(v==="grabacion") renderGrab();
   window.scrollTo({top:0});
 }
 window.addEventListener("hashchange",show);
@@ -823,6 +842,24 @@ function renderStats(){
   $("#srcP").textContent=C.src;
   $("#srcAll").textContent=S.actualizado?("Fuente: Metricool (Meta y TikTok). Última actualización: "+new Date(S.actualizado).toLocaleString("es-CO",{dateStyle:"medium",timeStyle:"short"})+"."):"";
 }
+// ---------- ideas de grabación
+let GRAB=null;
+function renderGrab(){
+  const W=$("#grab"); if(!GRAB||!GRAB[SP]){W.innerHTML='<div class="empty">Cargando ideas…</div>';return}
+  const L=GRAB[SP].ideas;
+  let h=`<div class="grid2">`+L.map((i,k)=>{const id="grab_"+SP+"_"+i.id, v=(VOTOS[id]||{}).voto;
+    return `<article class="gcard ${v==="si"?"si":v==="no"?"no":""}"><div class="gtop"><span class="gnum">${k+1}</span><div><h4>${esc(i.titulo)}</h4><div class="tags"><span class="t">${esc(i.formato)}</span><span class="t g">${esc(i.cuando)}</span></div></div></div>
+    <div><div class="gl">Para arrancar el video</div><div class="hook">${esc(i.frase)}</div></div>
+    <div><div class="gl">De qué se trata</div><p>${esc(i.que)}</p></div>
+    <div><div class="gl">Qué grabamos</div><ol class="shots">${i.tomas.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>
+    ${i.nota?`<div class="gnote">${esc(i.nota)}</div>`:""}
+    <div class="actions"><button class="b-ghost vote-si" data-id="${id}" data-v="si" aria-pressed="${v==="si"}">${v==="si"?"✓ Me gusta":"Me gusta"}</button><button class="b-ghost vote-no" data-id="${id}" data-v="no" aria-pressed="${v==="no"}">No por ahora</button></div></article>`}).join("")+`</div>`;
+  const vs=L.filter(i=>(VOTOS["grab_"+SP+"_"+i.id]||{}).voto);
+  if(vs.length) h+=`<div class="actions"><button class="b-wa" id="sendGrab">Enviar mis ideas por WhatsApp</button></div>`;
+  W.innerHTML=h;
+  const sg=$("#sendGrab"); if(sg) sg.onclick=()=>wa([SPACES[SP].name+" · Ideas de grabación",...vs.map(i=>((VOTOS["grab_"+SP+"_"+i.id].voto==="si")?"✓ Me gusta: ":"✗ No por ahora: ")+i.titulo)].join("\n"));
+  W.querySelectorAll(".vote-si,.vote-no").forEach(b=>b.onclick=()=>votar(b.dataset.id,b.dataset.v));
+}
 // ---------- ideas y tendencias
 let TREND=null; const VOTOS={};
 function fcorta(f){try{const d=new Date(f+"T12:00");return {d:d.getDate(),m:d.toLocaleDateString("es-CO",{month:"short"}).replace(".","")}}catch(e){return {d:"",m:f}}}
@@ -856,7 +893,7 @@ function renderIdeas(){
 }
 async function votar(id,v){
   const cur=(VOTOS[id]||{}).voto; const nv=cur===v?"":v;
-  VOTOS[id]={voto:nv,en:new Date().toISOString(),...(myId?{por:myId}:{})}; renderIdeas();
+  VOTOS[id]={voto:nv,en:new Date().toISOString(),...(myId?{por:myId}:{})}; if(id.startsWith("grab_")) renderGrab(); else renderIdeas();
   const all=lsGet(); all._votos=VOTOS; lsSet(all);
   toast(nv==="si"?"Anotado. Al final toque «Enviar mis ideas por WhatsApp».":nv==="no"?"Anotado.":"Voto quitado.")
 }
@@ -974,6 +1011,7 @@ show();
   if(all._votos) Object.assign(VOTOS,all._votos);
   VIDEOS.forEach(render); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-inicio").hidden) renderInicio();
   try{const r=await fetch("data/estadisticas.json",{cache:"no-store"}); if(r.ok){STATS=await r.json(); if(!$("#v-estadisticas").hidden) renderStats()}}catch(e){}
+  try{const r=await fetch("data/grabacion.json",{cache:"no-store"}); if(r.ok){GRAB=await r.json(); if(!$("#v-grabacion").hidden){renderGrab(); const H=heads(SP,"grabacion"); $("#lead").textContent=H[1]}}}catch(e){}
   try{const r=await fetch("data/tendencias.json",{cache:"no-store"}); if(r.ok){TREND=await r.json(); if(!$("#v-ideas").hidden) renderIdeas()}}catch(e){}
 })();
 </script>
