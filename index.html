@@ -184,7 +184,36 @@ td.num,th.num{text-align:right}
 svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
 .waiting{background:var(--ice);border:1px dashed var(--line2);border-radius:16px;padding:18px;color:var(--muted)}
 
+/* calendario mensual */
+.calsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.calsum>div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:13px;color:var(--muted);box-shadow:var(--shadow)}
+.calsum .big{display:block;font-family:var(--display);font-size:30px;font-weight:700;color:var(--ok);line-height:1.1}
+.calsum .big.pl{color:#7048e8}.calsum .big.fa{color:#e03131}.calsum .big.cr{color:var(--navy)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.legend .cc span{display:none}
+.month{margin-top:18px}.month h3{font-family:var(--display);font-size:22px;margin:0 0 10px;text-transform:capitalize}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.mh{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center}
+.md{min-height:96px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px;display:flex;flex-direction:column;gap:4px;overflow:hidden}
+.md.empty{background:transparent;border:none}.md.past{opacity:.62}.md.today{border:2px solid var(--blue)}
+.dn{font-size:12px;font-weight:700;color:var(--muted)}
+.cc{border-radius:8px;padding:3px 6px;font-size:10.5px;line-height:1.25;display:flex;flex-direction:column;border:1px solid transparent}
+.cc b{font-weight:700;white-space:nowrap}.cc span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc.video{background:var(--blue-soft);color:var(--blue)}.cc.video.pub,.cc.video.ok{background:var(--ok-soft);color:var(--ok)}.cc.video.edit{background:#fff4e6;color:#d9480f}
+.cc.car{background:transparent;border-color:var(--line);color:var(--ink)}
+.cc.plan{background:#f3f0ff;color:#7048e8;border:1px dashed #7048e8}
+.cc.grab{background:#fff9db;color:#946b00}
+.cc.opt{background:transparent;color:var(--muted);border:1px dashed var(--line)}
+.cc.falta{background:#fff5f5;color:#e03131;border:1px dashed #e03131}
+.cc.falto{background:transparent;color:var(--muted)}
+.wk{display:grid;gap:8px}.wkrow{display:grid;grid-template-columns:200px 1fr auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+@media (max-width:700px){.md{min-height:70px;padding:4px}.cc span{display:none}.cc{font-size:9.5px;padding:2px 4px}.wkrow{grid-template-columns:1fr}}
 /* ideas de grabación */
+.gsess{display:grid;gap:12px;margin-bottom:22px}
+.gsh2{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-left:5px solid #f59f00;border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
+.gsh2 h3{font-family:var(--display);font-size:20px;margin:2px 0 4px}.gsh2 h3::first-letter{text-transform:uppercase}
+.gsh2 .mini{margin-left:auto;flex:none}
+.gcam{font-size:24px;line-height:1}
+
 .gcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;gap:12px;box-shadow:var(--shadow);align-content:start}
 .gcard.si{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok),var(--shadow)}
 .gcard.no{opacity:.6}
@@ -438,7 +467,7 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
   </section>
   <section class="view" id="v-calendario" hidden>
     <div class="cal" id="cal"></div>
-    <p class="small">Las fechas confirmadas son las que se programaron en «Aprobación». Las que aún no tienen aprobación aparecen como propuesta.</p>
+    
   </section>
   <section class="view" id="v-grabacion" hidden>
     <div id="grab" style="display:grid;gap:16px"><div class="empty">Cargando ideas…</div></div>
@@ -489,7 +518,7 @@ const VIDEOS=[
   texto:"¡Tenemos nuevos convenios! 🤝\n\nEn Retina Colombia seguimos creciendo para estar más cerca de ti. Ahora atendemos a usuarios de Colmédica, Colsanitas, SURA, Seguros Bolívar, Ecopetrol y Colmena Seguros.\n\nTu salud visual, en manos del Dr. Andrés Orduz, oftalmólogo y retinólogo.\n\n📞 Agenda tu cita al WhatsApp 318 822 4298\n📍 Cra. 23 # 12-42, Yopal, Casanare\n\n#RetinaColombia #SaludVisual #Oftalmologia #Yopal #Casanare"},
  {id:"video4v7",space:"retina",n:"Video 4 · V2",title:"5 síntomas que no debes ignorar",dur:"1:22",publicado:true,src:"v4_v8.mp4",poster:"p4_portada.jpg",cambios:"Nueva versión con sus correcciones: «Es mejor» con mayúscula (y cada frase empieza con mayúscula), quitamos el «uno, dos, tres…» al inicio de cada síntoma y las muletillas antes de «característicos» y «subestimado».",fecha:"2026-12-01",hora:"18:00",
   texto:"¿Sabías que hay síntomas en tus ojos que son una urgencia? Visión que baja de repente, destellos de luz, moscas volantes, una sombra que tapa tu visión o dolor ocular intenso: si tienes alguno, consulta de inmediato.\n\nEl Dr. Andrés Orduz, oftalmólogo y retinólogo, te explica cada uno.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #Oftalmologia #Yopal"},
- {id:"video2",space:"retina",n:"Video 2",title:"Remedios virales: ¿mito o realidad?",dur:"1:19",edicion:true,src:"",poster:"p2.jpg",fecha:"2026-11-24",hora:"18:00",
+ {id:"video2",space:"retina",n:"Video 2",title:"Remedios virales: ¿mito o realidad?",dur:"1:19",edicion:true,src:"",poster:"p2.jpg",fecha:"2026-12-15",hora:"18:00",
   texto:"Batidos que \"curan\" la catarata, ejercicios en el celular, zanahoria para no ir al oftalmólogo… ¿Mito o realidad?\n\nEl Dr. Andrés Orduz reacciona a los remedios virales que le envían sus pacientes. Antes de creerle a internet, consulta a tu oftalmólogo.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#MitoORealidad #SaludVisual #Yopal"},
  {id:"video3v7",space:"retina",n:"Video 3 · V3",title:"Hábitos que dañan tu vista",dur:"1:24",src:"v3_v9.mp4",poster:"p3_portada.jpg",cambios:"Color nuevo en las tomas del doctor: más luz, blancos más limpios y piel más natural. Además, en la versión anterior: la introducción ya no tiene el salto después de «convencionales» (queda la frase completa: «…que mencionan los pacientes durante la consulta»), y en el último hábito quitamos el «sexta»: ahora dice «Y la que más preocupa es automedicarse», con el #5 en pantalla.",fecha:"2026-12-03",hora:"18:00",
   texto:"5 hábitos comunes que pueden dañar tu visión, y los 2 que no se negocian: dormir con lentes de contacto y automedicarte.\n\n¿Cuántos haces tú? Cuéntanos en los comentarios.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #LentesDeContacto #Yopal"},
@@ -744,7 +773,7 @@ function heads(sp,v){
   const S=SPACES[sp];
   const H={aprobacion:[S.hola,(VIDEOS.some(x=>x.space===sp&&x.slides)?"Cada publicación tiene tres pasos: aprobar la pieza (video o carrusel), aprobar el copy (el texto que acompaña la publicación) y elegir el día de publicación. En los videos, páuselo donde está el detalle y deje su corrección: queda marcado el minuto exacto. En los carruseles, vaya a la foto y márquela. El copy se puede editar directamente.":"Cada publicación tiene tres pasos: aprobar el video, aprobar el copy (el texto que acompaña la publicación) y elegir el día de publicación. Si quiere cambiar algo del video, páuselo donde está el detalle y deje su corrección: queda marcado el minuto exacto. El copy se puede editar directamente.")],
    grabacion:["Ideas de grabación",(GRAB&&GRAB[sp]?GRAB[sp].intro:"Ideas de videos y publicaciones para grabar en diciembre y fin de año.")+" Marque las que le gusten y envíelas por WhatsApp."],
-   calendario:["Calendario de publicaciones","Lo que se publica en "+S.name+" y cuándo. Las fechas confirmadas son las que se programaron en «Aprobación»."],
+   calendario:["Plan de diciembre y enero","Qué se publica en "+S.name+" cada día, qué videos faltan por grabar y en qué semanas falta completar el contrato."],
    ideas:["Ideas y tendencias","Lo que está funcionando en redes y cómo lo aplicamos a Retina Colombia. Fox Productions hace un barrido de tendencias cada mañana, de lunes a viernes. Marque las ideas que le gusten y las ponemos en producción."],
    estadisticas:["Cómo van las redes","Datos de Instagram, Facebook y TikTok de Retina Colombia, tomados de Metricool (que los recibe de Meta y TikTok). Fox Productions los actualiza de lunes a viernes."]};
   return H[v];
@@ -798,12 +827,56 @@ function show(){
 }
 window.addEventListener("hashchange",show);
 // ---------- calendario
+const MESES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+function dk(y,m,d){const x=new Date(y,m,d);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
+function fcort(k){if(!k)return "";const [y,m,d]=k.split("-").map(Number);const x=new Date(y,m-1,d);return x.toLocaleDateString("es-CO",{weekday:"short",day:"numeric",month:"short"}).replace(/\./g,"")}
+function calEvents(sp){
+  const ev={}, add=(k,o)=>{if(!k)return;(ev[k]=ev[k]||[]).push(o)};
+  VIDEOS.filter(v=>v.space===sp&&!v.guardado).forEach(v=>{const r=rec(v);const f=v.publicado?v.fecha:r.programado?r.fecha:(r.fecha||v.fecha);
+    const st=v.publicado?"pub":v.edicion?"edit":(overall(r)==="aprobado"?"ok":"pend");
+    add(f,{t:v.title,k:v.slides?"car":"video",st,n:v.n})});
+  ((GRAB&&GRAB[sp])?GRAB[sp].ideas:[]).forEach((i,ix)=>{
+    if(i.pub) add(i.pub,{t:i.titulo,k:i.cuenta==="video"?"plan":"opt",n:"Idea "+(ix+1)});
+    if(i.grab&&i.cuenta==="video") add(i.grab,{t:i.titulo,k:"grab",n:"Idea "+(ix+1)});
+  });
+  return ev;
+}
 function renderCal(){
-  const items=VIDEOS.filter(v=>v.space===SP).map(v=>{const r=rec(v);return {v,r,f:v.publicado?v.fecha:r.programado?r.fecha:(r.fecha||v.fecha),h:v.publicado?(v.hora||""):r.programado?r.hora:(r.hora||v.hora)}}).sort((a,b)=>(a.f+a.h).localeCompare(b.f+b.h));
-  $("#cal").innerHTML=items.map(({v,r,f,h})=>{
-    const est=overall(r);
-    const pill=v.publicado?'<span class="mini ok">Publicado</span>':v.edicion?(v.guardado?'<span class="mini edit">Guardado</span>':'<span class="mini edit">En edición</span>'):r.programado&&est==="aprobado"?'<span class="mini ok">Confirmado</span>':est==="correcciones"?'<span class="mini warn">Con correcciones</span>':'<span class="mini pend">Propuesta</span>';
-    return `<div class="calrow"><div class="calday">${esc(fechaLarga(f,h))}</div><div><b>${esc(v.title)}</b><div class="small">${esc(v.n)} · ${esc(v.dur)}</div></div>${pill}</div>`}).join("");
+  const C=(GRAB&&GRAB.contrato&&GRAB.contrato[SP])||{n:1,dias:[],txt:""};
+  const now=new Date(), today=dk(now.getFullYear(),now.getMonth(),now.getDate());
+  const ev=calEvents(SP), start=new Date(2026,11,1), end=new Date(2027,0,31);
+  const isVid=e=>e.k==="video"||e.k==="plan";
+  // semanas (lunes a domingo)
+  const weeks=[]; let mon=new Date(2026,10,30);
+  while(mon<=end){const days=[];for(let d=0;d<7;d++)days.push(dk(mon.getFullYear(),mon.getMonth(),mon.getDate()+d));weeks.push(days);mon=new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()+7)}
+  const resumen=[]; let tPub=0,tPlan=0,tFalta=0,tCar=0;
+  weeks.forEach(days=>{
+    const inRange=days.filter(k=>k>=dk(2026,11,1)&&k<=dk(2027,0,31));
+    const vids=inRange.flatMap(k=>(ev[k]||[]).filter(isVid)); const cars=inRange.flatMap(k=>(ev[k]||[]).filter(e=>e.k==="car"));
+    const ready=vids.filter(e=>e.k==="video").length, plan=vids.filter(e=>e.k==="plan").length;
+    let falta=Math.max(0,C.n-vids.length); const past=days[6]<today;
+    if(falta>0){const cands=days.filter((k,ix)=>C.dias.includes(ix===6?0:ix+1)&&k>=dk(2026,11,1)&&k<=dk(2027,0,31)&&!(ev[k]||[]).some(isVid));
+      for(let q=0;q<falta;q++){const k=cands[q]||cands[cands.length-1]||inRange[0];(ev[k]=ev[k]||[]).push({k:past?"falto":"falta",t:past?"No hubo video":"Falta video"})}}
+    tPub+=ready;tPlan+=plan;tCar+=cars.length;if(!past)tFalta+=falta;
+    resumen.push({days,ready,plan,falta,past,cars:cars.length});
+  });
+  const chip=e=>{const L={video:"▶ Video",car:"▦ Carrusel",plan:"🎬 Por grabar",grab:"📷 Grabar",opt:"✧ Opcional",falta:"＋ Falta video",falto:"– Sin video"};
+    const st=e.st?(" "+e.st):"";return `<div class="cc ${e.k}${st}" title="${esc((e.n?e.n+" · ":"")+e.t)}"><b>${L[e.k]}</b>${e.t&&e.k!=="falta"&&e.k!=="falto"?`<span>${esc(e.t)}</span>`:""}</div>`};
+  let h=`<div class="calsum"><div><span class="big">${tPub}</span>videos ya hechos (publicados, aprobados o en edición)</div><div><span class="big pl">${tPlan}</span>videos por grabar con idea asignada</div><div><span class="big fa">${tFalta}</span>espacios que faltan por llenar</div><div><span class="big cr">${tCar}</span>carruseles y posts de fecha</div></div>
+  <p class="small" style="margin:6px 0 14px">Contrato de esta cuenta: <b>${esc(C.txt)}</b>. Los carruseles son adicionales y no cuentan como video.</p>
+  <div class="legend">${["video ok","car","plan","grab","opt","falta"].map(k=>chip({k:k.split(" ")[0],st:k.split(" ")[1]})).join("")}</div>`;
+  [[2026,11],[2027,0]].forEach(([y,m])=>{
+    const first=new Date(y,m,1), off=(first.getDay()+6)%7, nd=new Date(y,m+1,0).getDate();
+    h+=`<div class="month"><h3>${MESES[m]} ${y}</h3><div class="mgrid">${["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(x=>`<div class="mh">${x}</div>`).join("")}`;
+    for(let x=0;x<off;x++)h+=`<div class="md empty"></div>`;
+    for(let d=1;d<=nd;d++){const k=dk(y,m,d);const E=(ev[k]||[]).slice().sort((a,b)=>"video plan falta falto car grab opt".indexOf(a.k)-"video plan falta falto car grab opt".indexOf(b.k));
+      h+=`<div class="md${k===today?" today":""}${k<today?" past":""}"><span class="dn">${d}</span>${E.map(chip).join("")}</div>`}
+    h+=`</div></div>`;
+  });
+  h+=`<div class="month"><h3 style="text-transform:none">Semana a semana</h3><div class="wk">`+resumen.map(w=>{const a=fcort(w.days[0]),b=fcort(w.days[6]);const tot=w.ready+w.plan;
+    const st=w.falta?(w.past?`<span class="mini pend">Faltó ${w.falta}</span>`:`<span class="mini warn">Faltan ${w.falta}</span>`):`<span class="mini ok">Completa</span>`;
+    return `<div class="wkrow"><div><b>${esc(a)} – ${esc(b)}</b></div><div class="small">${tot}/${C.n} video${C.n>1?"s":""} (${w.ready} hecho${w.ready===1?"":"s"}, ${w.plan} por grabar) · ${w.cars} carrusel${w.cars===1?"":"es"}</div>${st}</div>`}).join("")+`</div></div>`;
+  $("#cal").innerHTML=h;
 }
 // ---------- estadísticas
 let STATS=null;
@@ -860,8 +933,8 @@ let GRAB=null;
 function renderGrab(){
   const W=$("#grab"); if(!GRAB||!GRAB[SP]){W.innerHTML='<div class="empty">Cargando ideas…</div>';return}
   const L=GRAB[SP].ideas;
-  let h=`<div class="grid2">`+L.map((i,k)=>{const id="grab_"+SP+"_"+i.id, v=(VOTOS[id]||{}).voto;
-    return `<article class="gcard ${v==="si"?"si":v==="no"?"no":""}"><div class="gtop"><span class="gnum">${k+1}</span><div><h4>${esc(i.titulo)}</h4><div class="tags"><span class="t">${esc(i.formato)}</span><span class="t g">${esc(i.cuando)}</span></div></div></div>
+  const card=(i,k)=>{const id="grab_"+SP+"_"+i.id, v=(VOTOS[id]||{}).voto;
+    return `<article class="gcard ${v==="si"?"si":v==="no"?"no":""}"><div class="gtop"><span class="gnum">${k+1}</span><div><h4>${esc(i.titulo)}</h4><div class="tags"><span class="t">${esc(i.formato)}</span>${i.pub?`<span class="t g">Publicar: ${esc(fcort(i.pub))}</span>`:""}${i.cuenta==="opcional"?`<span class="t g">Opcional</span>`:""}</div></div></div>
     <div><div class="gl">Para arrancar el video</div><div class="hook">${esc(i.frase)}</div></div>
     <div><div class="gl">De qué se trata</div><p>${esc(i.que)}</p></div>
     ${(i.guion||[]).length?`<div class="gscript"><div class="gsh"><span class="gl">${esc(GRAB[SP].guion_label||"Guion")}</span><button class="gcopy" data-k="${k}" type="button">Copiar</button></div>${i.guion.map(l=>`<p>${esc(l)}</p>`).join("")}<span class="gtime">≈ ${Math.max(10,Math.round(i.guion.join(" ").split(/\s+/).length/2.4/5)*5)} segundos</span></div>`:""}
@@ -869,7 +942,15 @@ function renderGrab(){
     <div><div class="gl">Qué grabamos</div><ol class="shots">${i.tomas.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>
     ${i.material?`<div class="gmat"><b>Qué se necesita:</b> ${esc(i.material)}</div>`:""}
     ${i.nota?`<div class="gnote">${esc(i.nota)}</div>`:""}
-    <div class="actions"><button class="b-ghost vote-si" data-id="${id}" data-v="si" aria-pressed="${v==="si"}">${v==="si"?"✓ Me gusta":"Me gusta"}</button><button class="b-ghost vote-no" data-id="${id}" data-v="no" aria-pressed="${v==="no"}">No por ahora</button></div></article>`}).join("")+`</div>`;
+    <div class="actions"><button class="b-ghost vote-si" data-id="${id}" data-v="si" aria-pressed="${v==="si"}">${v==="si"?"✓ Me gusta":"Me gusta"}</button><button class="b-ghost vote-no" data-id="${id}" data-v="no" aria-pressed="${v==="no"}">No por ahora</button></div></article>`};
+  const idx=new Map(L.map((i,k)=>[i,k]));
+  const vids=L.filter(i=>i.cuenta==="video"&&i.grab).sort((a,b)=>(a.grab+a.pub).localeCompare(b.grab+b.pub));
+  const groups={}; vids.forEach(i=>{(groups[i.grab]=groups[i.grab]||[]).push(i)});
+  let h="";
+  Object.keys(groups).sort().forEach(g=>{const note=((GRAB.sesiones||{})[g]||{})[SP]||"";
+    h+=`<div class="gsess"><div class="gsh2"><span class="gcam">📷</span><div><div class="gl">Fecha de grabación</div><h3>${esc(fechaLarga(g))}</h3>${note?`<p class="small">${esc(note)}</p>`:""}</div><span class="mini pend">${groups[g].length} video${groups[g].length>1?"s":""}</span></div><div class="grid2">${groups[g].map(i=>card(i,idx.get(i))).join("")}</div></div>`});
+  const opt=L.filter(i=>i.cuenta!=="video");
+  if(opt.length) h+=`<div class="gsess"><div class="gsh2"><span class="gcam">✧</span><div><div class="gl">Si sobra tiempo</div><h3>Opcionales (historias o carruseles extra)</h3><p class="small">No cuentan para el contrato. Se graban aprovechando las salidas de arriba.</p></div></div><div class="grid2">${opt.map(i=>card(i,idx.get(i))).join("")}</div></div>`;
   const vs=L.filter(i=>(VOTOS["grab_"+SP+"_"+i.id]||{}).voto);
   if(vs.length) h+=`<div class="actions"><button class="b-wa" id="sendGrab">Enviar mis ideas por WhatsApp</button></div>`;
   W.innerHTML=h;
@@ -1028,7 +1109,7 @@ show();
   if(all._votos) Object.assign(VOTOS,all._votos);
   VIDEOS.forEach(render); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-inicio").hidden) renderInicio();
   try{const r=await fetch("data/estadisticas.json",{cache:"no-store"}); if(r.ok){STATS=await r.json(); if(!$("#v-estadisticas").hidden) renderStats()}}catch(e){}
-  try{const r=await fetch("data/grabacion.json",{cache:"no-store"}); if(r.ok){GRAB=await r.json(); if(!$("#v-grabacion").hidden){renderGrab(); const H=heads(SP,"grabacion"); $("#lead").textContent=H[1]}}}catch(e){}
+  try{const r=await fetch("data/grabacion.json",{cache:"no-store"}); if(r.ok){GRAB=await r.json(); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-grabacion").hidden){renderGrab(); const H=heads(SP,"grabacion"); $("#lead").textContent=H[1]}}}catch(e){}
   try{const r=await fetch("data/tendencias.json",{cache:"no-store"}); if(r.ok){TREND=await r.json(); if(!$("#v-ideas").hidden) renderIdeas()}}catch(e){}
 })();
 </script>
