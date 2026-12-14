@@ -20,7 +20,14 @@
     "fuente": {
      "t": "Diario del Sur · campañas de pólvora",
      "u": "http://diariodelsur.com.co/noticias/en-diciembre-la-polvora-no-es-juego-celebremos-sin-quemarnos-y-cuidemos-mucho-los-ninos"
-    }
+    },
+    "guion": [
+     "Cada diciembre llegan a urgencias ojos que no tenían por qué lastimarse.",
+     "La pólvora no solo quema: la chispa, el calor y los pedazos que salen volando pueden dañar el ojo en segundos.",
+     "Y no hace falta tenerla en la mano: estar cerca también es peligroso.",
+     "Por eso, mantén la pólvora lejos de la cara… y lejos de los niños.",
+     "Esta Navidad, que lo único que brille sean las luces."
+    ]
    },
    {
     "id": "r2",
@@ -40,7 +47,14 @@
     "fuente": {
      "t": "Academia Americana de Oftalmología · diciembre seguro",
      "u": "https://www.med.unc.edu/ophth/2026/12/december-2026-holiday-eye-safety-2/"
-    }
+    },
+    "guion": [
+     "Si una chispa te cae en el ojo, lo primero es: no te lo frotes.",
+     "Dos: no lo enjuagues ni hagas presión.",
+     "Tres: no intentes sacar nada que se haya quedado en el ojo.",
+     "Cuatro: no te eches gotas, pomadas ni remedios caseros.",
+     "Cúbrelo sin apretar, con algo rígido como el fondo de un vaso desechable, y ve a urgencias de inmediato."
+    ]
    },
    {
     "id": "r3",
@@ -59,7 +73,13 @@
     "fuente": {
      "t": "Endless · radar TikTok Colombia",
      "u": "https://endless.app/radar/tiktok/colombia"
-    }
+    },
+    "guion": [
+     "Mito o realidad: «las chispitas no son peligrosas». ¡Mito! También queman y pueden lastimar los ojos.",
+     "Mito o realidad: «los niños son de los más afectados por la pólvora». Realidad: cada diciembre hay cientos de menores lesionados en Colombia.",
+     "Mito o realidad: «si un adulto lo acompaña, no pasa nada». Mito: la pólvora no es un juguete.",
+     "Papá, mamá: esta Navidad, que los niños jueguen con luces, no con pólvora."
+    ]
    },
    {
     "id": "r4",
@@ -78,7 +98,14 @@
     "fuente": {
      "t": "AAO · el sol y sus ojos",
      "u": "https://www.aao.org/eye-health/glasses-contacts/sun"
-    }
+    },
+    "guion": [
+     "Te echas bloqueador en la piel… ¿y en los ojos qué?",
+     "En vacaciones pasamos más horas al sol: piscina, río, playa, carretera.",
+     "Los rayos del sol también afectan los ojos.",
+     "Usa gafas que digan UV400 o 100 % UV —no basta con que sean oscuras— y sombrero o gorra.",
+     "Y nunca mires el sol directamente."
+    ]
    },
    {
     "id": "r5",
@@ -98,7 +125,13 @@
     "fuente": {
      "t": "AAO · ojos listos para el verano",
      "u": "https://www.aao.org/eye-health/tips-prevention/5-ways-to-get-your-eyes-summer-ready"
-    }
+    },
+    "guion": [
+     "Si usas lentes de contacto, quítatelos antes de meterte a la piscina, al río o al mar.",
+     "El agua puede tener microorganismos que se quedan atrapados entre el lente y el ojo y causar infecciones serias.",
+     "Si quieres ver bien bajo el agua, usa gafas de natación.",
+     "Y si después de nadar el ardor o el ojo rojo no se quitan, consulta."
+    ]
    },
    {
     "id": "r6",
@@ -118,7 +151,14 @@
     "fuente": {
      "t": "AAO · consejos para viajeros (caso de azúcar alta)",
      "u": "https://www.aao.org/eye-health/tips-prevention/travel-tips-your-eyes-only"
-    }
+    },
+    "guion": [
+     "Natilla, buñuelos, postres… ¿Eso le puede afectar la vista?",
+     "Si tienes diabetes, sí hay que tener cuidado.",
+     "El azúcar muy alto puede volver la visión borrosa por momentos.",
+     "Y si se mantiene descontrolado por mucho tiempo, puede dañar la retina.",
+     "Disfruta con medida, no dejes tu tratamiento en vacaciones y revisa tu retina por lo menos una vez al año."
+    ]
    },
    {
     "id": "r7",
@@ -137,7 +177,14 @@
     "fuente": {
      "t": "AAO · seguridad de los juguetes en época festiva",
      "u": "https://www.aao.org/salud-ocular/noticias/durante-esta-epoca-festiva-seguridad-de-los-juguet"
-    }
+    },
+    "guion": [
+     "Antes de envolver ese regalo, mira esto.",
+     "Hay juguetes que pueden lastimar los ojos de los niños: punteros láser, pistolas de dardos o de balines, y juguetes que disparan objetos.",
+     "Un láser apuntado al ojo puede causar un daño permanente.",
+     "Antes de comprar, revisa la edad recomendada.",
+     "El mejor regalo es el que no termina en urgencias."
+    ]
    },
    {
     "id": "r8",
@@ -156,7 +203,13 @@
     "fuente": {
      "t": "Volavi · destinos de Navidad y Año Nuevo 2026",
      "u": "https://volavi.co/viajes-turismo/noticias-viajar/destinos-navidad-ano-nuevo-colombianos-2026"
-    }
+    },
+    "guion": [
+     "Si vas a viajar por carretera estas vacaciones, esto te interesa.",
+     "Si de noche las luces de los carros te encandilan demasiado o ves halos alrededor, no lo ignores.",
+     "Descansa la vista cada dos horas, lleva tus gafas al día y no manejes con los ojos cansados.",
+     "Y si notas cambios en tu visión, haz tu chequeo antes de salir."
+    ]
    },
    {
     "id": "r9",
@@ -176,7 +229,14 @@
     "fuente": {
      "t": "Retina Colombia · reel del paciente",
      "u": "https://www.instagram.com/reel/Dd5Np9LDhDT/"
-    }
+    },
+    "guion": [
+     "¿Hace cuánto tus papás no se revisan los ojos?",
+     "Muchas enfermedades de los ojos no duelen y avanzan sin dar señales.",
+     "Por eso, desde los 40 años se recomienda un examen visual completo, aunque se vea bien.",
+     "Este diciembre, regálales algo diferente: un chequeo.",
+     "Cuidar su vista también es cuidar todos los momentos que vienen."
+    ]
    },
    {
     "id": "r10",
@@ -195,9 +255,18 @@
     "fuente": {
      "t": "Remedy · tendencias de diseño en salud 2026",
      "u": "https://remedycms.com/blog/healthcare-digital-trends-in-2026-a-designers-perspective"
-    }
+    },
+    "guion": [
+     "De parte de todo el equipo de Retina Colombia: ¡feliz Navidad!",
+     "Gracias por confiarnos sus ojos este año.",
+     "Celebren en familia, con luces y sin pólvora.",
+     "Nuestro horario en los festivos es: [completar con el horario real].",
+     "¡Nos vemos en el 2027!"
+    ],
+    "nota": "Completar el horario real de los festivos antes de grabar."
    }
-  ]
+  ],
+  "guion_label": "Guion para el doctor (puede leerlo o guiarse)"
  },
  "glamping": {
   "intro": "10 ideas para posts, carruseles y reels de diciembre y fin de año en Buenos Aires · Cabaña Ecolodge. Pensadas para mostrar la experiencia: familia, descanso y celebración en el llano.",
@@ -219,7 +288,13 @@
     "fuente": {
      "t": "Airbnb · así viajarán los colombianos este fin de año",
      "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
-    }
+    },
+    "guion": [
+     "El mejor plan de diciembre no está en un centro comercial.",
+     "Está aquí: mantel, canasta, la familia junta… y el llano de fondo.",
+     "Sin filas, sin ruido, sin afán.",
+     "Buenos Aires · Cabaña Ecolodge. Reserva por WhatsApp."
+    ]
    },
    {
     "id": "g2",
@@ -239,7 +314,13 @@
     "fuente": {
      "t": "Instagram · tendencia «2026 recap»",
      "u": "https://www.instagram.com/reel/DgxLrgpIbi9/"
-    }
+    },
+    "guion": [
+     "Este año, muchas familias eligieron descansar con nosotros.",
+     "Gracias por cada risa, cada atardecer y cada foto que nos mandaron.",
+     "Este carrusel es para ustedes. 💚",
+     "¿Te viste? Etiqueta a tu familia."
+    ]
    },
    {
     "id": "g3",
@@ -258,7 +339,13 @@
     "fuente": {
      "t": "Volavi · destinos de Navidad y Año Nuevo 2026",
      "u": "https://volavi.co/viajes-turismo/noticias-viajar/destinos-navidad-ano-nuevo-colombianos-2026"
-    }
+    },
+    "guion": [
+     "Así se ve una Nochebuena lejos del ruido.",
+     "Luces encendidas, la mesa servida y el llano en silencio.",
+     "Esta noche, que lo único importante sea estar juntos.",
+     "¡Feliz Nochebuena desde Buenos Aires · Cabaña Ecolodge!"
+    ]
    },
    {
     "id": "g4",
@@ -277,7 +364,13 @@
     "fuente": {
      "t": "Trending Songs Now · ranking TikTok",
      "u": "https://trendingsongsnow.com/tiktok-songs/"
-    }
+    },
+    "guion": [
+     "Antes… y después.",
+     "Así se puso navideña la cabaña.",
+     "Ya está lista para recibirte en diciembre.",
+     "¿Te imaginas aquí la noche del 24?"
+    ]
    },
    {
     "id": "g5",
@@ -296,7 +389,13 @@
     "fuente": {
      "t": "Airbnb · escapadas y conexión local",
      "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
-    }
+    },
+    "guion": [
+     "¿Ya hicieron la novena?",
+     "Nosotros la hicimos con esta vista.",
+     "Villancicos, buñuelos y el atardecer del llano.",
+     "¡Feliz novena para todos!"
+    ]
    },
    {
     "id": "g6",
@@ -311,7 +410,13 @@
      "Manos sirviendo (sin caras)"
     ],
     "base": "La comida y la terraza son lo que mejor vende la experiencia: el reel publicado en noviembre se armó con la tabla de quesos en la terraza. Pocas palabras y fotos cuidadas, fácil de hacer.",
-    "material": "Una bandeja de desayuno y la vista. Media hora de fotos."
+    "material": "Una bandeja de desayuno y la vista. Media hora de fotos.",
+    "guion": [
+     "La mañana del 25 se ve así.",
+     "Café, natilla, buñuelos… y el llano despertando.",
+     "Sin alarmas. Sin afán.",
+     "¡Feliz Navidad!"
+    ]
    },
    {
     "id": "g7",
@@ -330,7 +435,13 @@
     "fuente": {
      "t": "Endless · radar TikTok Colombia",
      "u": "https://endless.app/radar/tiktok/colombia"
-    }
+    },
+    "guion": [
+     "Maruja e Isabel ya están listas.",
+     "El comité de bienvenida se puso en modo Navidad.",
+     "Ahora solo faltas tú.",
+     "(mugido) ¡Feliz Navidad!"
+    ]
    },
    {
     "id": "g8",
@@ -349,7 +460,13 @@
     "fuente": {
      "t": "Instagram · tendencia «2026 recap»",
      "u": "https://www.instagram.com/reel/DgxLrgpIbi9/"
-    }
+    },
+    "guion": [
+     "Despedimos el 2026 así.",
+     "Gracias por cada visita y cada atardecer compartido.",
+     "Que el 2027 traiga más días lentos y más vistas como esta.",
+     "¡Feliz año nuevo!"
+    ]
    },
    {
     "id": "g9",
@@ -368,7 +485,13 @@
     "fuente": {
      "t": "Adpicto · carruseles 2026: el último slide",
      "u": "https://www.adpicto.com/en/blog/instagram-carousel-best-practices-2026"
-    }
+    },
+    "guion": [
+     "12 uvas, 12 deseos.",
+     "Nuestro ritual de fin de año en el llano.",
+     "¿Cuál es tu propósito para el 2027?",
+     "Cuéntanos en los comentarios."
+    ]
    },
    {
     "id": "g10",
@@ -387,9 +510,16 @@
     "fuente": {
      "t": "Airbnb · así viajarán los colombianos",
      "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
-    }
+    },
+    "guion": [
+     "Así empieza el año cuando uno no pone alarma.",
+     "Primer amanecer del 2027 en el llano.",
+     "Que este año descanses más.",
+     "Enero también es para escaparse. Reserva por WhatsApp."
+    ]
    }
-  ]
+  ],
+  "guion_label": "Texto sugerido (voz en off o texto en pantalla)"
  },
  "franco": {
   "intro": "10 ideas de diciembre y fin de año para @franco.motocross. Contenido familiar, alegre y siempre con el equipo de protección puesto cuando Franco está en la moto.",
@@ -407,7 +537,14 @@
      "Cierre en la pista con la moto"
     ],
     "base": "Ya hicimos el carrusel «Querido Niño Dios» para la cuenta; en video, con su propia voz, es más auténtico. Su frase real «Hola niños, nos vemos en minicross» abrió su primer video: lo natural de Franco es lo que engancha.",
-    "material": "Franco, una hoja y un lápiz. 15 minutos en casa."
+    "material": "Franco, una hoja y un lápiz. 15 minutos en casa.",
+    "guion": [
+     "Querido Niño Dios:",
+     "este año me porté bien… casi siempre.",
+     "Te pido más horas de pista, más carreras…",
+     "y que mi familia me siga acompañando.",
+     "Atentamente, Franco, número 17."
+    ]
    },
    {
     "id": "f2",
@@ -426,7 +563,13 @@
     "fuente": {
      "t": "Spotify Colombia · Wrapped 2026",
      "u": "https://www.tiktok.com/@spotifycolombia/video/7714091528884456710"
-    }
+    },
+    "guion": [
+     "Este fue mi 2026 arriba de la moto.",
+     "Aprendí, viajé, me caí y me levanté.",
+     "Corrí mi primer campeonato.",
+     "¡Gracias a todos por acompañarme!"
+    ]
    },
    {
     "id": "f3",
@@ -445,7 +588,12 @@
     "fuente": {
      "t": "Trending Songs Now · ranking TikTok",
      "u": "https://trendingsongsnow.com/tiktok-songs/"
-    }
+    },
+    "guion": [
+     "Mi moto también celebra la Navidad.",
+     "Un moño aquí… un sticker allá…",
+     "¡Lista! La moto más navideña de la pista."
+    ]
    },
    {
     "id": "f4",
@@ -464,7 +612,12 @@
     "fuente": {
      "t": "Infobae · tendencia «bicep heart»",
      "u": "https://www.infobae.com/mexico/2026/11/14/que-es-el-bicep-heart-asi-puedes-hacer-el-corazon-con-el-brazo-que-se-volvio-tendencia-en-tiktok/"
-    }
+    },
+    "guion": [
+     "Detrás de cada vuelta hay alguien que me ayuda.",
+     "Me pone el casco, me lleva a cada carrera y me dice: «¡Vamos, hijo!».",
+     "Gracias, papá. Esta Navidad es para ti."
+    ]
    },
    {
     "id": "f5",
@@ -479,7 +632,13 @@
      "Toma final: listo y con el pulgar arriba"
     ],
     "base": "Franco es un niño: mostrar el equipo de protección cuida la cuenta y da un buen ejemplo. Es contenido útil que los papás de otros pilotos guardan y comparten.",
-    "material": "Todo su equipo sobre el piso y un trípode."
+    "material": "Todo su equipo sobre el piso y un trípode.",
+    "guion": [
+     "Antes de prender la moto, esto va primero:",
+     "botas, rodilleras, peto, guantes, gafas… y el casco.",
+     "Sin equipo, no hay pista.",
+     "¡Ahora sí, listo para rodar!"
+    ]
    },
    {
     "id": "f6",
@@ -494,7 +653,12 @@
      "Moto limpia y brillante al final"
     ],
     "base": "Después de la «pista sabor chocolate» del campeonato, el lavado es la continuación natural. Los videos «satisfactorios» de limpieza son un formato fijo en deportes de barro.",
-    "material": "La moto con barro después de un entreno y una manguera."
+    "material": "La moto con barro después de un entreno y una manguera.",
+    "guion": [
+     "Lo que nadie ve después de un entreno…",
+     "…es esto. (solo el sonido del agua)",
+     "¡De moto de chocolate a moto brillante!"
+    ]
    },
    {
     "id": "f7",
@@ -509,7 +673,14 @@
      "Cierre: «Déjenme más preguntas»"
     ],
     "base": "En sus videos Franco ya pide «síganme en franco.motocross». Responder preguntas genera comentarios y hace que la gente vuelva a la cuenta.",
-    "material": "Juntamos preguntas de comentarios e historias. Se graba en 20 minutos."
+    "material": "Juntamos preguntas de comentarios e historias. Se graba en 20 minutos.",
+    "guion": [
+     "Me preguntaron… y aquí respondo.",
+     "¿Desde cuándo montas? (Franco responde)",
+     "¿Cuál es tu pista favorita? (Franco responde)",
+     "¿Qué quieres lograr? (Franco responde)",
+     "Déjenme más preguntas en los comentarios."
+    ]
    },
    {
     "id": "f8",
@@ -524,7 +695,13 @@
      "Tarde en familia"
     ],
     "base": "El «un día conmigo» (mini vlog) sigue la línea de «Del colegio a la pista», el video que ya aprobaron y publicaron.",
-    "material": "Un día normal de vacaciones, grabado con el celular."
+    "material": "Un día normal de vacaciones, grabado con el celular.",
+    "guion": [
+     "Vacaciones de piloto: así es mi día.",
+     "Desayuno… entreno… almuerzo con mi familia…",
+     "y en la tarde, a descansar.",
+     "¿Quieren otro día conmigo?"
+    ]
    },
    {
     "id": "f9",
@@ -539,7 +716,14 @@
      "Foto final con la familia"
     ],
     "base": "Los propósitos de Año Nuevo son el tema de la semana del 31. Con su letra se ve auténtico y es un carrusel para guardar y comentar.",
-    "material": "Cartulina, marcadores y 4 fotos."
+    "material": "Cartulina, marcadores y 4 fotos.",
+    "guion": [
+     "En 2027 voy por esto:",
+     "entrenar más, mejorar mis curvas, correr más carreras…",
+     "y divertirme mucho.",
+     "¿Cuál es tu meta?"
+    ],
+    "nota": "Las metas deben ser las de Franco: estas son solo un ejemplo."
    },
    {
     "id": "f10",
@@ -558,8 +742,14 @@
     "fuente": {
      "t": "Endless · radar TikTok Colombia",
      "u": "https://endless.app/radar/tiktok/colombia"
-    }
+    },
+    "guion": [
+     "Tres… dos… uno…",
+     "¡Feliz 2027!",
+     "Este año, el único ruido es el de mi moto. ¡Sin pólvora!"
+    ]
    }
-  ]
+  ],
+  "guion_label": "Lo que dice Franco (con sus palabras, no tiene que ser exacto)"
  }
 }

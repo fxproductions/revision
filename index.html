@@ -206,6 +206,12 @@ svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
 .gwhy a:hover{text-decoration:underline}
 .gmat{font-size:14px;color:var(--ink)}
 .gmat b{color:var(--navy)}
+.gscript{background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;display:grid;gap:8px}
+.gscript .gl{color:#9fb8ff;margin:0}
+.gsh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.gscript p{margin:0;font-size:17px;line-height:1.45;color:#fff;font-weight:500}
+.gcopy{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:999px;padding:5px 12px;font:600 12px var(--body);cursor:pointer}
+.gtime{font-size:12px;color:#9fb8ff}
 /* ideas y tendencias */
 .sweep{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:var(--shadow)}
 .sweep .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--blue-soft);display:grid;place-items:center;color:var(--blue)}
@@ -858,6 +864,7 @@ function renderGrab(){
     return `<article class="gcard ${v==="si"?"si":v==="no"?"no":""}"><div class="gtop"><span class="gnum">${k+1}</span><div><h4>${esc(i.titulo)}</h4><div class="tags"><span class="t">${esc(i.formato)}</span><span class="t g">${esc(i.cuando)}</span></div></div></div>
     <div><div class="gl">Para arrancar el video</div><div class="hook">${esc(i.frase)}</div></div>
     <div><div class="gl">De qué se trata</div><p>${esc(i.que)}</p></div>
+    ${(i.guion||[]).length?`<div class="gscript"><div class="gsh"><span class="gl">${esc(GRAB[SP].guion_label||"Guion")}</span><button class="gcopy" data-k="${k}" type="button">Copiar</button></div>${i.guion.map(l=>`<p>${esc(l)}</p>`).join("")}<span class="gtime">≈ ${Math.max(10,Math.round(i.guion.join(" ").split(/\s+/).length/2.4/5)*5)} segundos</span></div>`:""}
     ${i.base?`<div class="gwhy"><div class="gl">Por qué esta idea</div><p>${esc(i.base)}</p>${i.fuente?`<a href="${esc(i.fuente.u)}" target="_blank" rel="noopener">${esc(i.fuente.t)} ↗</a>`:""}</div>`:""}
     <div><div class="gl">Qué grabamos</div><ol class="shots">${i.tomas.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>
     ${i.material?`<div class="gmat"><b>Qué se necesita:</b> ${esc(i.material)}</div>`:""}
@@ -868,6 +875,7 @@ function renderGrab(){
   W.innerHTML=h;
   const sg=$("#sendGrab"); if(sg) sg.onclick=()=>wa([SPACES[SP].name+" · Ideas de grabación",...vs.map(i=>((VOTOS["grab_"+SP+"_"+i.id].voto==="si")?"✓ Me gusta: ":"✗ No por ahora: ")+i.titulo)].join("\n"));
   W.querySelectorAll(".vote-si,.vote-no").forEach(b=>b.onclick=()=>votar(b.dataset.id,b.dataset.v));
+  W.querySelectorAll(".gcopy").forEach(b=>b.onclick=async()=>{const t=L[+b.dataset.k].guion.join("\n");try{await navigator.clipboard.writeText(t);b.textContent="✓ Copiado"}catch(e){b.textContent="No se pudo copiar"}setTimeout(()=>b.textContent="Copiar",1800)});
 }
 // ---------- ideas y tendencias
 let TREND=null; const VOTOS={};
