@@ -1,42 +1,565 @@
 {
-"actualizado":"2026-12-14",
-"retina":{"intro":"10 videos para grabar en diciembre y enero con el Dr. Andrés Orduz. Cada idea trae la frase para arrancar y las tomas que necesitamos. Son videos cortos (30 a 60 segundos) para Reels y TikTok.",
-"ideas":[
-{"id":"r1","titulo":"La pólvora y la cara no se juntan","formato":"Reel","cuando":"15 a 20 de diciembre","frase":"«Cada diciembre llegan a urgencias ojos que no tenían por qué perderse.»","que":"El doctor explica, en palabras sencillas, por qué la pólvora cerca de la cara es tan peligrosa para los ojos: quema, golpea y las chispas llegan más lejos de lo que uno cree.","tomas":["Doctor de frente en el consultorio, hablando a cámara","Detalle de luces de Navidad desenfocadas (no pólvora real)","Cierre: el doctor dice «Esta Navidad, que lo único que brille sean las luces»"]},
-{"id":"r2","titulo":"Si una chispa cae en el ojo: qué hacer y qué NO","formato":"Reel","cuando":"20 a 23 de diciembre","frase":"«Si una chispa le cae en el ojo, lo primero es NO frotarlo.»","que":"Primeros auxilios en 4 pasos: no frotar, no presionar, no intentar sacar nada, no echar pomadas ni remedios caseros, y salir de inmediato a urgencias.","tomas":["El doctor enumera con los dedos: uno, dos, tres, cuatro","Texto grande en pantalla con cada paso (lo ponemos en edición)","Cierre: «Y vaya a urgencias de inmediato»"],"nota":"El doctor confirma los pasos antes de grabar."},
-{"id":"r3","titulo":"¿Las chispitas también son peligrosas?","formato":"Reel corto","cuando":"22 de diciembre","frase":"«Mamá, papá: las chispitas no son un juguete.»","que":"Mito o realidad para padres: los niños son los más afectados por la pólvora y las chispitas también queman. El doctor responde con un «mito» o «realidad».","tomas":["El doctor sostiene dos cartulinas: MITO / REALIDAD","Respuesta rápida a 3 frases que dice la gente","Cierre con un consejo para los papás"]},
-{"id":"r4","titulo":"Se viene el verano: sus ojos también se queman","formato":"Reel","cuando":"Fin de diciembre y enero (vacaciones)","frase":"«Usted se echa bloqueador en la piel… ¿y en los ojos qué?»","que":"En vacaciones hay más sol, playa, río y piscina. El doctor recomienda gafas de sol con filtro UV, sombrero o gorra, y nunca mirar el sol directo.","tomas":["Doctor con unas gafas de sol en la mano","Toma afuera o junto a una ventana con luz natural","Cierre: «Gafas con filtro UV, no solo oscuras»"]},
-{"id":"r5","titulo":"Piscina y río: el cloro y los lentes de contacto","formato":"Reel","cuando":"Enero","frase":"«Si usa lentes de contacto, quíteselos antes de meterse a la piscina.»","que":"Por qué no se debe nadar con lentes de contacto, por qué el cloro irrita los ojos y para qué sirven las gafas de natación.","tomas":["El doctor muestra un estuche de lentes de contacto","Detalle de unas gafas de natación","Cierre con el consejo principal"],"nota":"El doctor confirma el consejo antes de grabar."},
-{"id":"r6","titulo":"¿Mucho dulce en diciembre afecta la vista?","formato":"Reel","cuando":"26 de diciembre a 5 de enero","frase":"«Natilla, buñuelos, postres… ¿eso le puede afectar la vista?»","que":"El doctor explica con calma: en personas con diabetes, el azúcar muy alto puede volver la visión borrosa por momentos y, si se mantiene descontrolado, dañar la retina. Invita a controlarse y a hacerse revisar la retina.","tomas":["Mesa con natilla y buñuelos (de utilería)","El doctor hablando a cámara","Cierre: «Si tiene diabetes, revise su retina una vez al año»"],"nota":"Sigue la línea del video de diabetes, que fue el que mejor funcionó. El doctor revisa el guion."},
-{"id":"r7","titulo":"Juguetes que pueden lastimar los ojos","formato":"Carrusel o Reel","cuando":"18 a 24 de diciembre","frase":"«Antes de envolver ese regalo, mire esto.»","que":"Regalos de Navidad que pueden lastimar los ojos de los niños: punteros láser, pistolas de dardos o balines, juguetes que lanzan objetos. Qué revisar antes de regalarlos.","tomas":["El doctor con un juguete de dardos o un puntero láser en la mano","Detalle de una caja de regalo","Cierre con el consejo"]},
-{"id":"r8","titulo":"Viajar de noche por carretera: si ve halos, consulte","formato":"Reel","cuando":"20 de diciembre a 10 de enero","frase":"«Si de noche las luces de los carros le encandilan demasiado, esto le interesa.»","que":"Para quienes viajan en vacaciones: descansar los ojos cada 2 horas, llevar las gafas al día y consultar si ve halos o le cuesta ver de noche.","tomas":["Toma dentro de un carro, el doctor de copiloto o en el puesto del conductor (estacionado)","Luces de carros desenfocadas de noche (podemos usar archivo)","Cierre: «Agende su chequeo antes de viajar»"]},
-{"id":"r9","titulo":"Regale un chequeo visual a sus papás","formato":"Reel emotivo","cuando":"15 a 23 de diciembre","frase":"«¿Hace cuánto sus papás no se revisan los ojos?»","que":"Un regalo diferente: llevar a los papás o abuelos a un chequeo. Recomendación de un examen visual completo a partir de los 40 años, aunque se vea bien.","tomas":["Un paciente mayor (con permiso firmado) llegando con su hijo o hija","El doctor haciendo el examen en la lámpara de hendidura","Abrazo o sonrisa al final"],"nota":"Solo con pacientes que firmen el permiso de imagen."},
-{"id":"r10","titulo":"Feliz Navidad del equipo de Retina Colombia","formato":"Reel corto","cuando":"24 de diciembre","frase":"«De parte de todo el equipo de Retina Colombia…»","que":"Saludo navideño cálido: el doctor y su equipo con un gorro o detalle navideño, mostrando el consultorio y deseando una Navidad sin pólvora.","tomas":["Todo el equipo saludando a cámara","El doctor diciendo el mensaje","Detalle del consultorio decorado"]}
-]},
-"glamping":{"intro":"10 ideas para posts, carruseles y reels de diciembre y fin de año en Buenos Aires · Cabaña Ecolodge. Pensadas para mostrar la experiencia: familia, descanso y celebración en el llano.",
-"ideas":[
-{"id":"g1","titulo":"Picnic familiar en el llano","formato":"Carrusel + Reel","cuando":"Fines de semana de diciembre","frase":"«El mejor plan de diciembre no está en un centro comercial.»","que":"Una familia haciendo un picnic en el pasto frente a la vista: mantel, canasta, frutas, juegos. Muestra que el glamping también es plan familiar.","tomas":["Mantel y canasta desde arriba (toma cenital)","Familia riendo y compartiendo, de espaldas o de lado","Vista abierta del llano con la familia pequeña en el cuadro"]},
-{"id":"g2","titulo":"Carrusel de fotos familiares de los huéspedes","formato":"Carrusel","cuando":"Última semana de diciembre","frase":"«Las familias que este año eligieron descansar con nosotros.»","que":"Un carrusel con fotos que mandan los huéspedes de su visita (con su permiso), como un álbum de fin de año. Genera cercanía y confianza.","tomas":["Pedir por WhatsApp a huéspedes de 2026 sus mejores fotos","Una foto por familia, con su nombre o frase corta","Cierre: «Gracias por elegirnos este año»"],"nota":"Solo fotos con autorización de las familias."},
-{"id":"g3","titulo":"Nochebuena en la cabaña","formato":"Reel","cuando":"Publicar el 23 o 24 de diciembre","frase":"«Así se ve una Nochebuena lejos del ruido.»","que":"La cabaña decorada de noche: luces, cena servida, chimenea encendida, brindis. Ambiente cálido y tranquilo.","tomas":["Luces de la cabaña encendiéndose al anochecer","Mesa servida con velas y la chimenea","Brindis de dos copas (sin mostrar caras)"]},
-{"id":"g4","titulo":"Decoramos la cabaña para Navidad","formato":"Reel en cámara rápida","cuando":"Primera mitad de diciembre","frase":"«De cabaña a cabaña navideña en 15 segundos.»","que":"Video en cámara rápida decorando la cabaña: luces, árbol pequeño, detalles. Muestra que en diciembre la experiencia es especial.","tomas":["Cámara fija en trípode durante toda la decoración","Detalle de cada adorno al final","Toma final con todas las luces prendidas"]},
-{"id":"g5","titulo":"Novena de aguinaldos en el glamping","formato":"Reel","cuando":"16 a 24 de diciembre","frase":"«¿Ya hicieron la novena? Nosotros la hicimos con esta vista.»","que":"Una novena al atardecer en la terraza, con villancicos y buñuelos. Muy de tradición colombiana y muy compartible.","tomas":["Familia o grupo con el librito de la novena","Detalle de buñuelos y natilla","Atardecer con villancicos de fondo"]},
-{"id":"g6","titulo":"Desayuno de Navidad con vista","formato":"Carrusel","cuando":"25 de diciembre","frase":"«La mañana del 25 se ve así.»","que":"El desayuno del 25 en la terraza: café, natilla, buñuelos, frutas y la vista de fondo. Pocas palabras, fotos muy cuidadas.","tomas":["Bandeja desde arriba","Taza de café con la vista de fondo desenfocada","Manos sirviendo (sin caras)"]},
-{"id":"g7","titulo":"El comité de bienvenida en modo Navidad","formato":"Reel corto","cuando":"Cualquier día de diciembre","frase":"«Maruja e Isabel ya están listas para recibirlos.»","que":"Las vacas Maruja e Isabel con un detalle navideño (cinta o gorro sobre la cerca, sin molestarlas). Divertido y muy de la marca.","tomas":["Primer plano de Maruja e Isabel","Gorro de Papá Noel en la cerca o en el poste","Texto en pantalla: «El comité ya está listo»"]},
-{"id":"g8","titulo":"Último atardecer del año","formato":"Reel","cuando":"31 de diciembre","frase":"«Despedimos el 2026 así.»","que":"Time-lapse del atardecer del 31 desde la terraza. Mensaje corto de gratitud por el año.","tomas":["Cámara fija en trípode 20 a 30 minutos para el time-lapse","Copas o velas en primer plano","Cierre con el logo y «Feliz año nuevo»"]},
-{"id":"g9","titulo":"Año Nuevo: las 12 uvas y los propósitos","formato":"Carrusel","cuando":"30 y 31 de diciembre","frase":"«Ritual de Año Nuevo en el llano: ¿cuál es su propósito?»","que":"Un carrusel con rituales de Año Nuevo en la cabaña: las 12 uvas, escribir propósitos, brindis. Invita a comentar el propósito de cada uno.","tomas":["Platico con 12 uvas","Libreta con propósitos escritos a mano","Brindis a contraluz"]},
-{"id":"g10","titulo":"Primer amanecer del 2027","formato":"Reel","cuando":"1 de enero","frase":"«Así arranca el año cuando uno no pone alarma.»","que":"Amanecer del 1 de enero: café en la terraza, neblina en el llano, silencio. Invita a empezar el año descansando y reservar enero.","tomas":["Time-lapse del amanecer","Taza de café humeando","Cama tendida con la ventana de fondo"]}
-]},
-"franco":{"intro":"10 ideas de diciembre y fin de año para @franco.motocross. Contenido familiar, alegre y siempre con el equipo de protección puesto cuando Franco está en la moto.",
-"ideas":[
-{"id":"f1","titulo":"Mi carta al Niño Dios, leída por mí","formato":"Reel","cuando":"15 a 22 de diciembre","frase":"«Querido Niño Dios: este año me porté bien… casi siempre.»","que":"Franco lee en voz alta su carta al Niño Dios con sus deseos de piloto (más pista, más carreras, que su familia lo acompañe).","tomas":["Franco escribiendo la carta en la mesa","Franco leyéndola a cámara","Cierre en la pista con la moto"]},
-{"id":"f2","titulo":"Mi 2026 en 30 segundos","formato":"Reel","cuando":"28 a 31 de diciembre","frase":"«Este fue mi año arriba de la moto.»","que":"Resumen rápido del año con los mejores momentos: entrenos, viajes, carreras y su primer campeonato.","tomas":["Videos y fotos del año (los tenemos en el archivo)","Una toma nueva de Franco diciendo «gracias»","Cierre con el número 17"]},
-{"id":"f3","titulo":"Decoramos la moto para Navidad","formato":"Reel corto","cuando":"Primera mitad de diciembre","frase":"«Mi moto también celebra la Navidad.»","que":"Franco pone un detalle navideño a la moto o al casco (sticker, moño), solo con la moto apagada y parada.","tomas":["Moto en el taller o en casa","Franco poniendo el detalle","Toma final: Franco al lado de su moto decorada"]},
-{"id":"f4","titulo":"Gracias, papá","formato":"Reel emotivo","cuando":"24 o 25 de diciembre","frase":"«Detrás de cada vuelta hay alguien que me ayuda.»","que":"Video de agradecimiento a su papá: le pone el casco, lo lleva a cada carrera, lo ayuda con la moto.","tomas":["Papá poniéndole el casco","Papá y Franco revisando la moto","Abrazo al final"]},
-{"id":"f5","titulo":"Así me preparo antes de salir a la pista","formato":"Reel","cuando":"Cualquier semana","frase":"«Antes de prender la moto, esto va primero.»","que":"Franco muestra todo su equipo de protección en orden: botas, rodilleras, peto, guantes, gafas y casco. Mensaje de seguridad para otros niños.","tomas":["Cada pieza del equipo sobre el piso","Franco poniéndoselo paso a paso (cámara rápida)","Toma final: listo y con el pulgar arriba"]},
-{"id":"f6","titulo":"Lavado de moto después del barro","formato":"Reel ASMR","cuando":"Diciembre","frase":"«Lo que nadie ve después de un entreno.»","que":"Video satisfactorio del lavado de la moto llena de barro, con sonido real del agua y el cepillo.","tomas":["Moto llena de barro","Primer plano del agua quitando el barro","Moto limpia y brillante al final"]},
-{"id":"f7","titulo":"Preguntas de mis seguidores","formato":"Reel","cuando":"Semana entre Navidad y Año Nuevo","frase":"«Me preguntaron… y aquí respondo.»","que":"Franco responde 3 a 5 preguntas sencillas: cuántos años tiene montando, su pista favorita, su piloto favorito, qué quiere lograr.","tomas":["Preguntas en pantalla (las sacamos de comentarios e historias)","Franco respondiendo sentado en la moto apagada","Cierre: «Déjenme más preguntas»"]},
-{"id":"f8","titulo":"Un día de vacaciones conmigo","formato":"Reel","cuando":"Diciembre o enero","frase":"«Vacaciones de piloto: así es mi día.»","que":"Un día en la vida de Franco en vacaciones: desayuno, entreno, almuerzo con la familia, juego y descanso.","tomas":["Desayuno","Entreno en la pista","Tarde en familia"]},
-{"id":"f9","titulo":"Mis metas para el 2027","formato":"Carrusel","cuando":"30 de diciembre a 2 de enero","frase":"«En 2027 voy por esto.»","que":"Carrusel con 3 o 4 metas de Franco para el nuevo año, escritas a mano por él, con una foto en cada lámina.","tomas":["Franco escribiendo sus metas en una cartulina","Foto de Franco con cada meta","Foto final con la familia"]},
-{"id":"f10","titulo":"Cuenta regresiva de Año Nuevo con el motor","formato":"Reel corto","cuando":"31 de diciembre","frase":"«3… 2… 1… ¡Feliz 2027!»","que":"Cuenta regresiva divertida: Franco en la moto, con el equipo puesto, arranca en el «1». Sin pólvora.","tomas":["Franco en la línea de salida con el casco puesto","Cuenta regresiva con los dedos de su papá","Arranque y salida de cuadro"]}
-]}
+ "actualizado": "2026-12-14",
+ "retina": {
+  "intro": "10 videos para grabar en diciembre y enero con el Dr. Andrés Orduz. Cada idea trae la frase para arrancar y las tomas que necesitamos. Son videos cortos (30 a 60 segundos) para Reels y TikTok.",
+  "ideas": [
+   {
+    "id": "r1",
+    "titulo": "La pólvora y la cara no se juntan",
+    "formato": "Reel",
+    "cuando": "15 a 20 de diciembre",
+    "frase": "«Cada diciembre llegan a urgencias ojos que no tenían por qué perderse.»",
+    "que": "El doctor explica, en palabras sencillas, por qué la pólvora cerca de la cara es tan peligrosa para los ojos: quema, golpea y las chispas llegan más lejos de lo que uno cree.",
+    "tomas": [
+     "Doctor de frente en el consultorio, hablando a cámara",
+     "Detalle de luces de Navidad desenfocadas (no pólvora real)",
+     "Cierre: el doctor dice «Esta Navidad, que lo único que brille sean las luces»"
+    ],
+    "base": "Es el tema de la temporada: alcaldías y secretarías de salud ya tienen campañas contra la pólvora, y según el INS hubo 1.419 lesionados en Colombia solo entre el 1 de diciembre de 2025 y el 1 de enero de 2026. Además, la Academia Americana de Oftalmología declara diciembre como el mes de los juguetes y celebraciones seguras.",
+    "material": "Se graba en el consultorio, en una sola toma. Ya tenemos el carrusel «Navidad sin pólvora» para acompañarlo.",
+    "fuente": {
+     "t": "Diario del Sur · campañas de pólvora",
+     "u": "http://diariodelsur.com.co/noticias/en-diciembre-la-polvora-no-es-juego-celebremos-sin-quemarnos-y-cuidemos-mucho-los-ninos"
+    }
+   },
+   {
+    "id": "r2",
+    "titulo": "Si una chispa cae en el ojo: qué hacer y qué NO",
+    "formato": "Reel",
+    "cuando": "20 a 23 de diciembre",
+    "frase": "«Si una chispa le cae en el ojo, lo primero es NO frotarlo.»",
+    "que": "Primeros auxilios en 4 pasos: no frotar, no presionar, no intentar sacar nada, no echar pomadas ni remedios caseros, y salir de inmediato a urgencias.",
+    "tomas": [
+     "El doctor enumera con los dedos: uno, dos, tres, cuatro",
+     "Texto grande en pantalla con cada paso (lo ponemos en edición)",
+     "Cierre: «Y vaya a urgencias de inmediato»"
+    ],
+    "nota": "El doctor confirma los pasos antes de grabar.",
+    "base": "Es contenido de «guardar y reenviar», que es lo que más guarda la gente en la cuenta (el reel de las analogías es el más guardado). El barrido de tendencias lo marcaba para la Noche de Velitas y sigue vigente hasta Año Nuevo.",
+    "material": "Solo el doctor y un fondo limpio. Los textos los ponemos en edición.",
+    "fuente": {
+     "t": "Academia Americana de Oftalmología · diciembre seguro",
+     "u": "https://www.med.unc.edu/ophth/2026/12/december-2026-holiday-eye-safety-2/"
+    }
+   },
+   {
+    "id": "r3",
+    "titulo": "¿Las chispitas también son peligrosas?",
+    "formato": "Reel corto",
+    "cuando": "22 de diciembre",
+    "frase": "«Mamá, papá: las chispitas no son un juguete.»",
+    "que": "Mito o realidad para padres: los niños son los más afectados por la pólvora y las chispitas también queman. El doctor responde con un «mito» o «realidad».",
+    "tomas": [
+     "El doctor sostiene dos cartulinas: MITO / REALIDAD",
+     "Respuesta rápida a 3 frases que dice la gente",
+     "Cierre con un consejo para los papás"
+    ],
+    "base": "El humor y los formatos de pregunta rápida son lo que más circula en TikTok Colombia (#humor es el hashtag n.º 1 y el formato «Dime cómo… y te diré…» tiene 1,3 millones de reproducciones). Mito o realidad usa esa misma dinámica, y los niños son el centro de las campañas.",
+    "material": "Dos cartulinas (MITO / REALIDAD) y el doctor.",
+    "fuente": {
+     "t": "Endless · radar TikTok Colombia",
+     "u": "https://endless.app/radar/tiktok/colombia"
+    }
+   },
+   {
+    "id": "r4",
+    "titulo": "Se viene el verano: sus ojos también se queman",
+    "formato": "Reel",
+    "cuando": "Fin de diciembre y enero (vacaciones)",
+    "frase": "«Usted se echa bloqueador en la piel… ¿y en los ojos qué?»",
+    "que": "En vacaciones hay más sol, playa, río y piscina. El doctor recomienda gafas de sol con filtro UV, sombrero o gorra, y nunca mirar el sol directo.",
+    "tomas": [
+     "Doctor con unas gafas de sol en la mano",
+     "Toma afuera o junto a una ventana con luz natural",
+     "Cierre: «Gafas con filtro UV, no solo oscuras»"
+    ],
+    "base": "Diciembre y enero son vacaciones: los colombianos buscan escapadas a tierra caliente y naturaleza. La Academia Americana de Oftalmología recomienda gafas marcadas «UV400» o «100 % UV», no solo oscuras.",
+    "material": "Unas gafas de sol y luz natural (ventana o afuera del consultorio).",
+    "fuente": {
+     "t": "AAO · el sol y sus ojos",
+     "u": "https://www.aao.org/eye-health/glasses-contacts/sun"
+    }
+   },
+   {
+    "id": "r5",
+    "titulo": "Piscina y río: el cloro y los lentes de contacto",
+    "formato": "Reel",
+    "cuando": "Enero",
+    "frase": "«Si usa lentes de contacto, quíteselos antes de meterse a la piscina.»",
+    "que": "Por qué no se debe nadar con lentes de contacto, por qué el cloro irrita los ojos y para qué sirven las gafas de natación.",
+    "tomas": [
+     "El doctor muestra un estuche de lentes de contacto",
+     "Detalle de unas gafas de natación",
+     "Cierre con el consejo principal"
+    ],
+    "nota": "El doctor confirma el consejo antes de grabar.",
+    "base": "Mismo pico de vacaciones (piscina, río, playa). Es un consejo práctico y poco conocido: ese tipo de dato es el que la gente guarda y manda a sus amigos.",
+    "material": "Un estuche de lentes de contacto y unas gafas de natación.",
+    "fuente": {
+     "t": "AAO · ojos listos para el verano",
+     "u": "https://www.aao.org/eye-health/tips-prevention/5-ways-to-get-your-eyes-summer-ready"
+    }
+   },
+   {
+    "id": "r6",
+    "titulo": "¿Mucho dulce en diciembre afecta la vista?",
+    "formato": "Reel",
+    "cuando": "26 de diciembre a 5 de enero",
+    "frase": "«Natilla, buñuelos, postres… ¿eso le puede afectar la vista?»",
+    "que": "El doctor explica con calma: en personas con diabetes, el azúcar muy alto puede volver la visión borrosa por momentos y, si se mantiene descontrolado, dañar la retina. Invita a controlarse y a hacerse revisar la retina.",
+    "tomas": [
+     "Mesa con natilla y buñuelos (de utilería)",
+     "El doctor hablando a cámara",
+     "Cierre: «Si tiene diabetes, revise su retina una vez al año»"
+    ],
+    "nota": "Sigue la línea del video de diabetes, que fue el que mejor funcionó. El doctor revisa el guion.",
+    "base": "El equipo pidió seguir la línea del video de diabetes (por eso «Sopita Dulce» quedó guardado), y diciembre es la época de más dulce. La Academia Americana de Oftalmología cuenta casos reales de visión borrosa por azúcar muy alta.",
+    "material": "Natilla y buñuelos de utilería. El doctor revisa el guion.",
+    "fuente": {
+     "t": "AAO · consejos para viajeros (caso de azúcar alta)",
+     "u": "https://www.aao.org/eye-health/tips-prevention/travel-tips-your-eyes-only"
+    }
+   },
+   {
+    "id": "r7",
+    "titulo": "Juguetes que pueden lastimar los ojos",
+    "formato": "Carrusel o Reel",
+    "cuando": "18 a 24 de diciembre",
+    "frase": "«Antes de envolver ese regalo, mire esto.»",
+    "que": "Regalos de Navidad que pueden lastimar los ojos de los niños: punteros láser, pistolas de dardos o balines, juguetes que lanzan objetos. Qué revisar antes de regalarlos.",
+    "tomas": [
+     "El doctor con un juguete de dardos o un puntero láser en la mano",
+     "Detalle de una caja de regalo",
+     "Cierre con el consejo"
+    ],
+    "base": "La Academia Americana de Oftalmología advierte cada Navidad sobre juguetes que causan lesiones en los ojos (punteros láser, dardos, balines). Es justo la semana en que los papás compran regalos.",
+    "material": "Un juguete de dardos o un puntero láser de muestra.",
+    "fuente": {
+     "t": "AAO · seguridad de los juguetes en época festiva",
+     "u": "https://www.aao.org/salud-ocular/noticias/durante-esta-epoca-festiva-seguridad-de-los-juguet"
+    }
+   },
+   {
+    "id": "r8",
+    "titulo": "Viajar de noche por carretera: si ve halos, consulte",
+    "formato": "Reel",
+    "cuando": "20 de diciembre a 10 de enero",
+    "frase": "«Si de noche las luces de los carros le encandilan demasiado, esto le interesa.»",
+    "que": "Para quienes viajan en vacaciones: descansar los ojos cada 2 horas, llevar las gafas al día y consultar si ve halos o le cuesta ver de noche.",
+    "tomas": [
+     "Toma dentro de un carro, el doctor de copiloto o en el puesto del conductor (estacionado)",
+     "Luces de carros desenfocadas de noche (podemos usar archivo)",
+     "Cierre: «Agende su chequeo antes de viajar»"
+    ],
+    "base": "Villavicencio y el Llano están entre los destinos que más crecen para Año Nuevo (búsquedas +94 % en Booking): mucha gente va a viajar de noche por las vías del llano. La AAO insiste en no ignorar cambios en la visión al viajar.",
+    "material": "Una toma en el carro estacionado. Las luces de noche se pueden sacar de archivo.",
+    "fuente": {
+     "t": "Volavi · destinos de Navidad y Año Nuevo 2026",
+     "u": "https://volavi.co/viajes-turismo/noticias-viajar/destinos-navidad-ano-nuevo-colombianos-2026"
+    }
+   },
+   {
+    "id": "r9",
+    "titulo": "Regale un chequeo visual a sus papás",
+    "formato": "Reel emotivo",
+    "cuando": "15 a 23 de diciembre",
+    "frase": "«¿Hace cuánto sus papás no se revisan los ojos?»",
+    "que": "Un regalo diferente: llevar a los papás o abuelos a un chequeo. Recomendación de un examen visual completo a partir de los 40 años, aunque se vea bien.",
+    "tomas": [
+     "Un paciente mayor (con permiso firmado) llegando con su hijo o hija",
+     "El doctor haciendo el examen en la lámpara de hendidura",
+     "Abrazo o sonrisa al final"
+    ],
+    "nota": "Solo con pacientes que firmen el permiso de imagen.",
+    "base": "La serie del «paciente» es lo que más se comparte en la cuenta (5.717 cuentas alcanzadas y 111 compartidos). Esta idea usa esa misma fórmula emotiva y conecta con el carrusel «El mejor regalo: ver bien».",
+    "material": "Un paciente mayor que firme el permiso de imagen y su hijo o hija.",
+    "fuente": {
+     "t": "Retina Colombia · reel del paciente",
+     "u": "https://www.instagram.com/reel/Dd5Np9LDhDT/"
+    }
+   },
+   {
+    "id": "r10",
+    "titulo": "Feliz Navidad del equipo de Retina Colombia",
+    "formato": "Reel corto",
+    "cuando": "24 de diciembre",
+    "frase": "«De parte de todo el equipo de Retina Colombia…»",
+    "que": "Saludo navideño cálido: el doctor y su equipo con un gorro o detalle navideño, mostrando el consultorio y deseando una Navidad sin pólvora. Aprovechar para contar el horario de atención en los festivos.",
+    "tomas": [
+     "Todo el equipo saludando a cámara",
+     "El doctor diciendo el mensaje",
+     "Detalle del consultorio decorado"
+    ],
+    "base": "El barrido de tendencias proponía para el 24 un saludo navideño y avisar el horario de festivos. En salud, la tendencia 2026 es mostrar personas reales en lugar de fotos de banco: el equipo de verdad genera confianza.",
+    "material": "Todo el equipo, un detalle navideño y 10 minutos de grabación.",
+    "fuente": {
+     "t": "Remedy · tendencias de diseño en salud 2026",
+     "u": "https://remedycms.com/blog/healthcare-digital-trends-in-2026-a-designers-perspective"
+    }
+   }
+  ]
+ },
+ "glamping": {
+  "intro": "10 ideas para posts, carruseles y reels de diciembre y fin de año en Buenos Aires · Cabaña Ecolodge. Pensadas para mostrar la experiencia: familia, descanso y celebración en el llano.",
+  "ideas": [
+   {
+    "id": "g1",
+    "titulo": "Picnic familiar en el llano",
+    "formato": "Carrusel + Reel",
+    "cuando": "Fines de semana de diciembre",
+    "frase": "«El mejor plan de diciembre no está en un centro comercial.»",
+    "que": "Una familia haciendo un picnic en el pasto frente a la vista: mantel, canasta, frutas, juegos. Muestra que el glamping también es plan familiar.",
+    "tomas": [
+     "Mantel y canasta desde arriba (toma cenital)",
+     "Familia riendo y compartiendo, de espaldas o de lado",
+     "Vista abierta del llano con la familia pequeña en el cuadro"
+    ],
+    "base": "Este fin de año los colombianos buscan escapadas cortas, naturaleza y viajes en grupo: más del 80 % busca estadías de 2 a 6 noches (Airbnb). Un picnic muestra el plan familiar en el llano sin prometer servicios que no están confirmados.",
+    "material": "Una familia (pueden ser conocidos de los dueños), mantel y canasta.",
+    "fuente": {
+     "t": "Airbnb · así viajarán los colombianos este fin de año",
+     "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
+    }
+   },
+   {
+    "id": "g2",
+    "titulo": "Carrusel de fotos familiares de los huéspedes",
+    "formato": "Carrusel",
+    "cuando": "Última semana de diciembre",
+    "frase": "«Las familias que este año eligieron descansar con nosotros.»",
+    "que": "Un carrusel con fotos que mandan los huéspedes de su visita (con su permiso), como un álbum de fin de año. Genera cercanía y confianza.",
+    "tomas": [
+     "Pedir por WhatsApp a huéspedes de 2026 sus mejores fotos",
+     "Una foto por familia, con su nombre o frase corta",
+     "Cierre: «Gracias por elegirnos este año»"
+    ],
+    "nota": "Solo fotos con autorización de las familias.",
+    "base": "El carrusel de moda en diciembre es el «recap» o «photo dump» del año (#2026Recap, #PhotoDump). Con fotos reales de huéspedes además es prueba de que la gente vino y la pasó bien.",
+    "material": "Pedir fotos por WhatsApp a huéspedes del año, con su permiso.",
+    "fuente": {
+     "t": "Instagram · tendencia «2026 recap»",
+     "u": "https://www.instagram.com/reel/DgxLrgpIbi9/"
+    }
+   },
+   {
+    "id": "g3",
+    "titulo": "Nochebuena en la cabaña",
+    "formato": "Reel",
+    "cuando": "Publicar el 23 o 24 de diciembre",
+    "frase": "«Así se ve una Nochebuena lejos del ruido.»",
+    "que": "La cabaña decorada de noche: luces, cena servida, chimenea encendida, brindis. Ambiente cálido y tranquilo.",
+    "tomas": [
+     "Luces de la cabaña encendiéndose al anochecer",
+     "Mesa servida con velas y luz cálida",
+     "Brindis de dos copas (sin mostrar caras)"
+    ],
+    "base": "Villavicencio y el Llano suben 94 % en búsquedas de hospedaje para Año Nuevo (Booking). Mostrar cómo se vive una noche especial en la cabaña ayuda a vender esas fechas.",
+    "material": "Ya tenemos fotos de la cena con luz cálida (sesión de agosto) para completar.",
+    "fuente": {
+     "t": "Volavi · destinos de Navidad y Año Nuevo 2026",
+     "u": "https://volavi.co/viajes-turismo/noticias-viajar/destinos-navidad-ano-nuevo-colombianos-2026"
+    }
+   },
+   {
+    "id": "g4",
+    "titulo": "Decoramos la cabaña para Navidad",
+    "formato": "Reel en cámara rápida",
+    "cuando": "Primera mitad de diciembre",
+    "frase": "«De cabaña a cabaña navideña en 15 segundos.»",
+    "que": "Video en cámara rápida decorando la cabaña: luces, árbol pequeño, detalles. Muestra que en diciembre la experiencia es especial.",
+    "tomas": [
+     "Cámara fija en trípode durante toda la decoración",
+     "Detalle de cada adorno al final",
+     "Toma final con todas las luces prendidas"
+    ],
+    "base": "El «antes y después» es tendencia esta temporada (el sonido de «Recházame» de Prince Royce para mostrar un cambio pasa los 566.000 videos). La cabaña sin decorar → decorada es exactamente ese formato.",
+    "material": "Trípode, adornos sencillos y una tarde.",
+    "fuente": {
+     "t": "Trending Songs Now · ranking TikTok",
+     "u": "https://trendingsongsnow.com/tiktok-songs/"
+    }
+   },
+   {
+    "id": "g5",
+    "titulo": "Novena de aguinaldos en el glamping",
+    "formato": "Reel",
+    "cuando": "16 a 24 de diciembre",
+    "frase": "«¿Ya hicieron la novena? Nosotros la hicimos con esta vista.»",
+    "que": "Una novena al atardecer en la terraza, con villancicos y buñuelos. Muy de tradición colombiana y muy compartible.",
+    "tomas": [
+     "Familia o grupo con el librito de la novena",
+     "Detalle de buñuelos y natilla",
+     "Atardecer con villancicos de fondo"
+    ],
+    "base": "La novena (16 al 24 de diciembre) es la tradición más fuerte de la época en Colombia, y los viajeros buscan experiencias auténticas y con conexión local.",
+    "material": "Librito de la novena, buñuelos y natilla, atardecer en la terraza.",
+    "fuente": {
+     "t": "Airbnb · escapadas y conexión local",
+     "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
+    }
+   },
+   {
+    "id": "g6",
+    "titulo": "Desayuno de Navidad con vista",
+    "formato": "Carrusel",
+    "cuando": "25 de diciembre",
+    "frase": "«La mañana del 25 se ve así.»",
+    "que": "El desayuno del 25 en la terraza: café, natilla, buñuelos, frutas y la vista de fondo. Pocas palabras, fotos muy cuidadas.",
+    "tomas": [
+     "Bandeja desde arriba",
+     "Taza de café con la vista de fondo desenfocada",
+     "Manos sirviendo (sin caras)"
+    ],
+    "base": "La comida y la terraza son lo que mejor vende la experiencia: el reel publicado en noviembre se armó con la tabla de quesos en la terraza. Pocas palabras y fotos cuidadas, fácil de hacer.",
+    "material": "Una bandeja de desayuno y la vista. Media hora de fotos."
+   },
+   {
+    "id": "g7",
+    "titulo": "El comité de bienvenida en modo Navidad",
+    "formato": "Reel corto",
+    "cuando": "Cualquier día de diciembre",
+    "frase": "«Maruja e Isabel ya están listas para recibirlos.»",
+    "que": "Las vacas Maruja e Isabel con un detalle navideño (cinta o gorro sobre la cerca, sin molestarlas). Divertido y muy de la marca.",
+    "tomas": [
+     "Primer plano de Maruja e Isabel",
+     "Gorro de Papá Noel en la cerca o en el poste",
+     "Texto en pantalla: «El comité ya está listo»"
+    ],
+    "base": "Maruja e Isabel ya son el personaje de la marca: aparecen como «el comité de bienvenida» en el reel publicado. El humor es el hashtag n.º 1 en TikTok Colombia y los animales con humor se comparten mucho.",
+    "material": "Ya hay clips de las vacas en el PC (carpeta Drone). Solo falta el detalle navideño.",
+    "fuente": {
+     "t": "Endless · radar TikTok Colombia",
+     "u": "https://endless.app/radar/tiktok/colombia"
+    }
+   },
+   {
+    "id": "g8",
+    "titulo": "Último atardecer del año",
+    "formato": "Reel",
+    "cuando": "31 de diciembre",
+    "frase": "«Despedimos el 2026 así.»",
+    "que": "Time-lapse del atardecer del 31 desde la terraza. Mensaje corto de gratitud por el año.",
+    "tomas": [
+     "Cámara fija en trípode 20 a 30 minutos para el time-lapse",
+     "Copas o velas en primer plano",
+     "Cierre con el logo y «Feliz año nuevo»"
+    ],
+    "base": "Cierra el año con el mayor atractivo de la cabaña: la vista al llano. Encaja con la tendencia del recap de fin de año.",
+    "material": "Un trípode y 30 minutos el 31 al atardecer.",
+    "fuente": {
+     "t": "Instagram · tendencia «2026 recap»",
+     "u": "https://www.instagram.com/reel/DgxLrgpIbi9/"
+    }
+   },
+   {
+    "id": "g9",
+    "titulo": "Año Nuevo: las 12 uvas y los propósitos",
+    "formato": "Carrusel",
+    "cuando": "30 y 31 de diciembre",
+    "frase": "«Ritual de Año Nuevo en el llano: ¿cuál es su propósito?»",
+    "que": "Un carrusel con rituales de Año Nuevo en la cabaña: las 12 uvas, escribir propósitos, brindis. Invita a comentar el propósito de cada uno.",
+    "tomas": [
+     "Platico con 12 uvas",
+     "Libreta con propósitos escritos a mano",
+     "Brindis a contraluz"
+    ],
+    "base": "Los agüeros de Año Nuevo (uvas, propósitos) son conversación obligada en Colombia. Pedir el propósito en comentarios es de los llamados a la acción que mejor funcionan en carruseles en 2026.",
+    "material": "Uvas, una libreta y dos copas.",
+    "fuente": {
+     "t": "Adpicto · carruseles 2026: el último slide",
+     "u": "https://www.adpicto.com/en/blog/instagram-carousel-best-practices-2026"
+    }
+   },
+   {
+    "id": "g10",
+    "titulo": "Primer amanecer del 2027",
+    "formato": "Reel",
+    "cuando": "1 de enero",
+    "frase": "«Así arranca el año cuando uno no pone alarma.»",
+    "que": "Amanecer del 1 de enero: café en la terraza, neblina en el llano, silencio. Invita a empezar el año descansando y reservar enero.",
+    "tomas": [
+     "Time-lapse del amanecer",
+     "Taza de café humeando",
+     "Cama tendida con la ventana de fondo"
+    ],
+    "base": "Enero sigue siendo vacaciones y la gente busca escapadas cortas de naturaleza: «empezar el año descansando» invita a reservar en enero.",
+    "material": "Ya hay tomas de dron del amanecer de agosto; solo falta el café.",
+    "fuente": {
+     "t": "Airbnb · así viajarán los colombianos",
+     "u": "https://news.airbnb.com/ea/escapadas-cortas-naturaleza-y-conexion-local-asi-viajaran-los-colombianos"
+    }
+   }
+  ]
+ },
+ "franco": {
+  "intro": "10 ideas de diciembre y fin de año para @franco.motocross. Contenido familiar, alegre y siempre con el equipo de protección puesto cuando Franco está en la moto.",
+  "ideas": [
+   {
+    "id": "f1",
+    "titulo": "Mi carta al Niño Dios, leída por mí",
+    "formato": "Reel",
+    "cuando": "15 a 22 de diciembre",
+    "frase": "«Querido Niño Dios: este año me porté bien… casi siempre.»",
+    "que": "Franco lee en voz alta su carta al Niño Dios con sus deseos de piloto (más pista, más carreras, que su familia lo acompañe).",
+    "tomas": [
+     "Franco escribiendo la carta en la mesa",
+     "Franco leyéndola a cámara",
+     "Cierre en la pista con la moto"
+    ],
+    "base": "Ya hicimos el carrusel «Querido Niño Dios» para la cuenta; en video, con su propia voz, es más auténtico. Su frase real «Hola niños, nos vemos en minicross» abrió su primer video: lo natural de Franco es lo que engancha.",
+    "material": "Franco, una hoja y un lápiz. 15 minutos en casa."
+   },
+   {
+    "id": "f2",
+    "titulo": "Mi 2026 en 30 segundos",
+    "formato": "Reel",
+    "cuando": "28 a 31 de diciembre",
+    "frase": "«Este fue mi año arriba de la moto.»",
+    "que": "Resumen rápido del año con los mejores momentos: entrenos, viajes, carreras y su primer campeonato.",
+    "tomas": [
+     "Videos y fotos del año (los tenemos en el archivo)",
+     "Una toma nueva de Franco diciendo «gracias»",
+     "Cierre con el número 17"
+    ],
+    "base": "El resumen del año («Wrapped», «2026 recap») es la tendencia de diciembre en todas las redes. Ya tenemos todo el material: el viaje a Medellín, su primer campeonato y las fotos de septiembre.",
+    "material": "Todo está en el archivo. Solo una toma nueva diciendo «gracias».",
+    "fuente": {
+     "t": "Spotify Colombia · Wrapped 2026",
+     "u": "https://www.tiktok.com/@spotifycolombia/video/7714091528884456710"
+    }
+   },
+   {
+    "id": "f3",
+    "titulo": "Decoramos la moto para Navidad",
+    "formato": "Reel corto",
+    "cuando": "Primera mitad de diciembre",
+    "frase": "«Mi moto también celebra la Navidad.»",
+    "que": "Franco pone un detalle navideño a la moto o al casco (sticker, moño), solo con la moto apagada y parada.",
+    "tomas": [
+     "Moto en el taller o en casa",
+     "Franco poniendo el detalle",
+     "Toma final: Franco al lado de su moto decorada"
+    ],
+    "base": "El «antes y después» es tendencia esta temporada (sonido de «Recházame» de Prince Royce). La moto normal → moto navideña es ese formato, y se hace en casa, sin ir a la pista.",
+    "material": "La moto apagada, un moño o sticker navideño.",
+    "fuente": {
+     "t": "Trending Songs Now · ranking TikTok",
+     "u": "https://trendingsongsnow.com/tiktok-songs/"
+    }
+   },
+   {
+    "id": "f4",
+    "titulo": "Gracias, papá",
+    "formato": "Reel emotivo",
+    "cuando": "24 o 25 de diciembre",
+    "frase": "«Detrás de cada vuelta hay alguien que me ayuda.»",
+    "que": "Video de agradecimiento a su papá: le pone el casco, lo lleva a cada carrera, lo ayuda con la moto.",
+    "tomas": [
+     "Papá poniéndole el casco",
+     "Papá y Franco revisando la moto",
+     "Abrazo al final"
+    ],
+    "base": "El papá está en los dos videos y en las mejores fotos de Franco (hora dorada). Pueden cerrar con el «bicep heart» (corazón con el brazo), tendencia que no necesita audio ni texto.",
+    "material": "Franco y su papá antes de un entreno.",
+    "fuente": {
+     "t": "Infobae · tendencia «bicep heart»",
+     "u": "https://www.infobae.com/mexico/2026/11/14/que-es-el-bicep-heart-asi-puedes-hacer-el-corazon-con-el-brazo-que-se-volvio-tendencia-en-tiktok/"
+    }
+   },
+   {
+    "id": "f5",
+    "titulo": "Así me preparo antes de salir a la pista",
+    "formato": "Reel",
+    "cuando": "Cualquier semana",
+    "frase": "«Antes de prender la moto, esto va primero.»",
+    "que": "Franco muestra todo su equipo de protección en orden: botas, rodilleras, peto, guantes, gafas y casco. Mensaje de seguridad para otros niños.",
+    "tomas": [
+     "Cada pieza del equipo sobre el piso",
+     "Franco poniéndoselo paso a paso (cámara rápida)",
+     "Toma final: listo y con el pulgar arriba"
+    ],
+    "base": "Franco es un niño: mostrar el equipo de protección cuida la cuenta y da un buen ejemplo. Es contenido útil que los papás de otros pilotos guardan y comparten.",
+    "material": "Todo su equipo sobre el piso y un trípode."
+   },
+   {
+    "id": "f6",
+    "titulo": "Lavado de moto después del barro",
+    "formato": "Reel ASMR",
+    "cuando": "Diciembre",
+    "frase": "«Lo que nadie ve después de un entreno.»",
+    "que": "Video satisfactorio del lavado de la moto llena de barro, con sonido real del agua y el cepillo.",
+    "tomas": [
+     "Moto llena de barro",
+     "Primer plano del agua quitando el barro",
+     "Moto limpia y brillante al final"
+    ],
+    "base": "Después de la «pista sabor chocolate» del campeonato, el lavado es la continuación natural. Los videos «satisfactorios» de limpieza son un formato fijo en deportes de barro.",
+    "material": "La moto con barro después de un entreno y una manguera."
+   },
+   {
+    "id": "f7",
+    "titulo": "Preguntas de mis seguidores",
+    "formato": "Reel",
+    "cuando": "Semana entre Navidad y Año Nuevo",
+    "frase": "«Me preguntaron… y aquí respondo.»",
+    "que": "Franco responde 3 a 5 preguntas sencillas: cuántos años tiene montando, su pista favorita, su piloto favorito, qué quiere lograr.",
+    "tomas": [
+     "Preguntas en pantalla (las sacamos de comentarios e historias)",
+     "Franco respondiendo sentado en la moto apagada",
+     "Cierre: «Déjenme más preguntas»"
+    ],
+    "base": "En sus videos Franco ya pide «síganme en franco.motocross». Responder preguntas genera comentarios y hace que la gente vuelva a la cuenta.",
+    "material": "Juntamos preguntas de comentarios e historias. Se graba en 20 minutos."
+   },
+   {
+    "id": "f8",
+    "titulo": "Un día de vacaciones conmigo",
+    "formato": "Reel",
+    "cuando": "Diciembre o enero",
+    "frase": "«Vacaciones de piloto: así es mi día.»",
+    "que": "Un día en la vida de Franco en vacaciones: desayuno, entreno, almuerzo con la familia, juego y descanso.",
+    "tomas": [
+     "Desayuno",
+     "Entreno en la pista",
+     "Tarde en familia"
+    ],
+    "base": "El «un día conmigo» (mini vlog) sigue la línea de «Del colegio a la pista», el video que ya aprobaron y publicaron.",
+    "material": "Un día normal de vacaciones, grabado con el celular."
+   },
+   {
+    "id": "f9",
+    "titulo": "Mis metas para el 2027",
+    "formato": "Carrusel",
+    "cuando": "30 de diciembre a 2 de enero",
+    "frase": "«En 2027 voy por esto.»",
+    "que": "Carrusel con 3 o 4 metas de Franco para el nuevo año, escritas a mano por él, con una foto en cada lámina.",
+    "tomas": [
+     "Franco escribiendo sus metas en una cartulina",
+     "Foto de Franco con cada meta",
+     "Foto final con la familia"
+    ],
+    "base": "Los propósitos de Año Nuevo son el tema de la semana del 31. Con su letra se ve auténtico y es un carrusel para guardar y comentar.",
+    "material": "Cartulina, marcadores y 4 fotos."
+   },
+   {
+    "id": "f10",
+    "titulo": "Cuenta regresiva de Año Nuevo con el motor",
+    "formato": "Reel corto",
+    "cuando": "31 de diciembre",
+    "frase": "«3… 2… 1… ¡Feliz 2027!»",
+    "que": "Cuenta regresiva divertida: Franco en la moto, con el equipo puesto, arranca en el «1». Sin pólvora.",
+    "tomas": [
+     "Franco en la línea de salida con el casco puesto",
+     "Cuenta regresiva con los dedos de su papá",
+     "Arranque y salida de cuadro"
+    ],
+    "base": "Las cuentas regresivas son tendencia en TikTok Colombia («Ya casi es diciembre» tiene 7,1 millones de reproducciones). Además reemplaza la pólvora por el motor: va con la campaña «Navidad sin pólvora» de Retina Colombia, la clínica de su papá.",
+    "material": "Franco con el equipo puesto en la línea de salida, de día.",
+    "fuente": {
+     "t": "Endless · radar TikTok Colombia",
+     "u": "https://endless.app/radar/tiktok/colombia"
+    }
+   }
+  ]
+ }
 }
