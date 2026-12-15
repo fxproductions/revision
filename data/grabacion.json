@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "retina": {
   "intro": "10 videos para grabar en diciembre y enero con el Dr. Andrés Orduz. Cada idea trae la frase para arrancar y las tomas que necesitamos. Son videos cortos (30 a 60 segundos) para Reels y TikTok.",
   "ideas": [
@@ -382,7 +382,7 @@
      "Esta noche, que lo único importante sea estar juntos.",
      "¡Feliz Nochebuena desde Buenos Aires · Cabaña Ecolodge!"
     ],
-    "grab": "2026-12-22",
+    "grab": "2026-12-18",
     "pub": "2026-12-24",
     "cuenta": "video"
    },
@@ -410,8 +410,8 @@
      "Ya está lista para recibirte en diciembre.",
      "¿Te imaginas aquí la noche del 24?"
     ],
-    "grab": "2026-12-16",
-    "pub": "2026-12-18",
+    "grab": "2026-12-18",
+    "pub": "2026-12-19",
     "cuenta": "video"
    },
    {
@@ -490,7 +490,7 @@
      "Ahora solo faltas tú.",
      "(mugido) ¡Feliz Navidad!"
     ],
-    "grab": "2026-12-16",
+    "grab": "2026-12-18",
     "pub": "2027-01-22",
     "cuenta": "video"
    },
@@ -500,14 +500,14 @@
     "formato": "Reel",
     "cuando": "31 de diciembre",
     "frase": "«Despedimos el 2026 así.»",
-    "que": "Time-lapse del atardecer del 31 desde la terraza. Mensaje corto de gratitud por el año.",
+    "que": "Time-lapse del atardecer desde la terraza y sesión de fotos (cabaña, terraza y cielo) para el post del 31 de diciembre, como pidió Laura.",
     "tomas": [
      "Cámara fija en trípode 20 a 30 minutos para el time-lapse",
      "Copas o velas en primer plano",
      "Cierre con el logo y «Feliz año nuevo»"
     ],
     "base": "Cierra el año con el mayor atractivo de la cabaña: la vista al llano. Encaja con la tendencia del recap de fin de año.",
-    "material": "Un trípode y 30 minutos el 31 al atardecer.",
+    "material": "Trípode para el time-lapse (unos 30 minutos). Las fotos del atardecer reemplazan la imagen provisional del post del 31.",
     "fuente": {
      "t": "Instagram · tendencia «2026 recap»",
      "u": "https://www.instagram.com/reel/DgxLrgpIbi9/"
@@ -518,7 +518,7 @@
      "Que el 2027 traiga más días lentos y más vistas como esta.",
      "¡Feliz año nuevo!"
     ],
-    "grab": "2026-12-30",
+    "grab": "2026-12-18",
     "pub": "2026-12-31",
     "cuenta": "video"
    },
@@ -586,55 +586,52 @@
   "ideas": [
    {
     "id": "f1",
-    "titulo": "Mi carta al Niño Dios, leída por mí",
+    "titulo": "Feliz Navidad desde la pista",
     "formato": "Reel",
-    "cuando": "15 a 22 de diciembre",
-    "frase": "«Querido Niño Dios: este año me porté bien… casi siempre.»",
-    "que": "Franco lee en voz alta su carta al Niño Dios con sus deseos de piloto (más pista, más carreras, que su familia lo acompañe).",
+    "cuando": "Grabar en el entreno del jueves 17 de diciembre · publicar el 24",
+    "frase": "«Hoy no les traigo regalos… les traigo una vuelta.»",
+    "que": "Franco da una vuelta a toda velocidad, frena frente a la cámara, se quita el casco, se pone un gorro navideño y les desea feliz Navidad a sus seguidores.",
     "tomas": [
-     "Franco escribiendo la carta en la mesa",
-     "Franco leyéndola a cámara",
-     "Cierre en la pista con la moto"
+     "Franco entrando a la pista con el equipo completo",
+     "Saltos y curvas desde dos ángulos (uno a ras de piso)",
+     "Frenada frente a la cámara y se quita el casco",
+     "Se pone el gorro navideño y dice su mensaje mirando a cámara"
     ],
-    "base": "Ya hicimos el carrusel «Querido Niño Dios» para la cuenta; en video, con su propia voz, es más auténtico. Su frase real «Hola niños, nos vemos en minicross» abrió su primer video: lo natural de Franco es lo que engancha.",
-    "material": "Franco, una hoja y un lápiz. 15 minutos en casa.",
+    "base": "Lo pidió Laura en el grupo: un video de Franco montando con un mensaje de Navidad, en lugar de los carruseles. En su cuenta el contenido de pista es lo principal, y el giro final (casco fuera, gorro puesto) da el remate que hace que el video se vea hasta el final.",
+    "material": "Gorro navideño (se lo pone solo cuando ya está quieto y sin casco). Grabamos en el horario de entreno.",
     "guion": [
-     "Querido Niño Dios:",
-     "este año me porté bien… casi siempre.",
-     "Te pido más horas de pista, más carreras…",
-     "y que mi familia me siga acompañando.",
-     "Atentamente, Franco, número 17."
+     "Hoy no les traigo regalos… les traigo una vuelta.",
+     "Gracias por acompañarme en cada carrera este año.",
+     "¡Feliz Navidad a todos! Nos vemos en la pista."
     ],
-    "grab": "2026-12-16",
-    "pub": "2026-12-19",
+    "grab": "2026-12-17",
+    "pub": "2026-12-24",
     "cuenta": "video"
    },
    {
     "id": "f2",
-    "titulo": "Mi 2026 en 30 segundos",
+    "titulo": "Lo que me enseñó el 2026",
     "formato": "Reel",
-    "cuando": "28 a 31 de diciembre",
-    "frase": "«Este fue mi año arriba de la moto.»",
-    "que": "Resumen rápido del año con los mejores momentos: entrenos, viajes, carreras y su primer campeonato.",
+    "cuando": "Grabar el jueves 17 de diciembre · publicar el 31",
+    "frase": "«Tres cosas que me enseñó la moto este año.»",
+    "que": "El mensaje de fin de año, con otra idea: Franco cuenta las tres cosas que aprendió en 2026 mientras lo vemos en la pista y en su primer podio. Cierra quitándose el casco: «¡2027, allá voy!».",
     "tomas": [
-     "Videos y fotos del año (los tenemos en el archivo)",
-     "Una toma nueva de Franco diciendo «gracias»",
-     "Cierre con el número 17"
+     "Franco en la pista (vueltas del mismo entreno del 17)",
+     "Una caída suave o un tropiezo del archivo, y cómo se levanta",
+     "Fotos del podio de la Copa Junior Minicross",
+     "Final: se quita el casco y mira a cámara"
     ],
-    "base": "El resumen del año («Wrapped», «2026 recap») es la tendencia de diciembre en todas las redes. Ya tenemos todo el material: el viaje a Medellín, su primer campeonato y las fotos de septiembre.",
-    "material": "Todo está en el archivo. Solo una toma nueva diciendo «gracias».",
-    "fuente": {
-     "t": "Spotify Colombia · Wrapped 2026",
-     "u": "https://www.tiktok.com/@spotifycolombia/video/7714091528884456710"
-    },
+    "base": "Es la nueva propuesta para el mensaje de fin de año que pidió Laura. En diciembre se vuelven a mover los videos de «lo que aprendí este año», y Franco tiene una historia real que contar: su primer podio. Además es otro estilo, distinto del resumen en fotos que no gustó.",
+    "material": "Se graba en el mismo entreno del 17. Usamos fotos y videos del archivo (podio, Medellín, entrenos).",
     "guion": [
-     "Este fue mi 2026 arriba de la moto.",
-     "Aprendí, viajé, me caí y me levanté.",
-     "Corrí mi primer campeonato.",
-     "¡Gracias a todos por acompañarme!"
+     "Tres cosas que me enseñó la moto este año.",
+     "Uno: si me caigo, me levanto.",
+     "Dos: el barro también enseña.",
+     "Tres: con mi familia todo es más fácil.",
+     "Gracias, 2026. ¡2027, allá voy!"
     ],
-    "grab": "2026-12-28",
-    "pub": "2026-12-30",
+    "grab": "2026-12-17",
+    "pub": "2026-12-31",
     "cuenta": "video"
    },
    {
@@ -660,7 +657,7 @@
      "Un moño aquí… un sticker allá…",
      "¡Lista! La moto más navideña de la pista."
     ],
-    "grab": "2026-12-16",
+    "grab": "2026-12-17",
     "pub": null,
     "cuenta": "opcional"
    },
@@ -687,7 +684,7 @@
      "Me pone el casco, me lleva a cada carrera y me dice: «¡Vamos, hijo!».",
      "Gracias, papá. Esta Navidad es para ti."
     ],
-    "grab": "2026-12-20",
+    "grab": "2026-12-19",
     "pub": "2026-12-26",
     "cuenta": "video"
    },
@@ -711,7 +708,7 @@
      "Sin equipo, no hay pista.",
      "¡Ahora sí, listo para rodar!"
     ],
-    "grab": "2027-01-03",
+    "grab": "2027-01-05",
     "pub": "2027-01-09",
     "cuenta": "video"
    },
@@ -734,7 +731,7 @@
      "…es esto. (solo el sonido del agua)",
      "¡De moto de chocolate a moto brillante!"
     ],
-    "grab": "2027-01-03",
+    "grab": "2027-01-05",
     "pub": "2027-01-16",
     "cuenta": "video"
    },
@@ -783,7 +780,7 @@
      "y en la tarde, a descansar.",
      "¿Quieren otro día conmigo?"
     ],
-    "grab": "2027-01-11",
+    "grab": "2027-01-12",
     "pub": "2027-01-30",
     "cuenta": "video"
    },
@@ -808,7 +805,7 @@
      "¿Cuál es tu meta?"
     ],
     "nota": "Las metas deben ser las de Franco: estas son solo un ejemplo.",
-    "grab": "2027-01-03",
+    "grab": "2027-01-05",
     "pub": null,
     "cuenta": "opcional"
    },
@@ -835,7 +832,7 @@
      "¡Feliz 2027!",
      "Este año, el único ruido es el de mi moto. ¡Sin pólvora!"
     ],
-    "grab": "2026-12-31",
+    "grab": "2026-12-19",
     "pub": null,
     "cuenta": "opcional"
    }
@@ -870,37 +867,35 @@
   "2026-12-15": {
    "retina": "Sesión en el consultorio: los 5 videos de diciembre en una sola mañana (unas 2 horas). El saludo del equipo necesita a todo el personal."
   },
-  "2027-01-02": {
-   "retina": "Sesión de enero: 5 videos. Para el de carretera, el carro estacionado; para el de los papás, un paciente con permiso firmado."
+  "2026-12-17": {
+   "franco": "Entreno del jueves (3:00 a 5:00 p. m.): Franco en la pista para el mensaje de Navidad y para «Lo que me enseñó el 2026». Llevar gorro navideño para el final (se lo pone ya quieto y sin casco)."
   },
-  "2026-12-16": {
-   "glamping": "Visita al glamping: decorar la cabaña (cámara rápida) y grabar a Maruja e Isabel con el detalle navideño.",
-   "franco": "En casa: Franco escribe y lee su carta (y si hay tiempo, decorar la moto para historias)."
+  "2026-12-18": {
+   "glamping": "Grabación en la cabaña, viernes 18 de 3:00 a 8:00 p. m. (si no se puede: lunes 21 o martes 22). De día: decorar la cabaña en cámara rápida y grabar a Maruja e Isabel. Al atardecer: sesión de fotos y time-lapse desde la terraza (fotos para el post del 31). De noche: cena de Nochebuena con luces y velas."
+  },
+  "2026-12-19": {
+   "franco": "Entreno del sábado (10:00 a. m.): tomas con su papá para «Gracias, papá» y, si hay tiempo, la cuenta regresiva."
   },
   "2026-12-20": {
-   "franco": "Día de entreno: tomas de Franco con su papá para «Gracias, papá».",
    "glamping": "Opcional: novena al atardecer (para historias)."
-  },
-  "2026-12-22": {
-   "glamping": "Noche en la cabaña: cena con velas y luces para el reel de Nochebuena."
-  },
-  "2026-12-28": {
-   "franco": "Una sola toma: Franco diciendo «gracias» para cerrar su resumen del año."
-  },
-  "2026-12-30": {
-   "glamping": "Atardecer: time-lapse de 30 minutos desde la terraza."
   },
   "2027-01-01": {
    "glamping": "Amanecer del 1 de enero: time-lapse y café en la terraza."
   },
-  "2027-01-03": {
-   "franco": "Día de entreno: equipo de protección paso a paso y lavado de la moto con barro."
+  "2027-01-02": {
+   "retina": "Sesión de enero: 5 videos. Para el de carretera, el carro estacionado; para el de los papás, un paciente con permiso firmado."
+  },
+  "2027-01-05": {
+   "franco": "Entreno del martes (3:00 p. m.): equipo de protección paso a paso y lavado de la moto con barro."
   },
   "2027-01-10": {
    "glamping": "Picnic familiar frente al llano (fin de semana de vacaciones)."
   },
   "2027-01-11": {
-   "franco": "Un día de vacaciones con Franco + preguntas de seguidores."
+   "franco": "En casa: Franco responde preguntas de sus seguidores."
+  },
+  "2027-01-12": {
+   "franco": "Entreno del martes (3:00 p. m.): un día de vacaciones con Franco."
   }
  }
 }
