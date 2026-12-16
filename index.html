@@ -92,6 +92,8 @@ video{width:100%;max-width:100%;aspect-ratio:9/16;border-radius:16px;background:
 .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;aspect-ratio:4/5;scrollbar-width:none;overscroll-behavior-x:contain}
 .gal::-webkit-scrollbar{display:none}
 .gal img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:center;display:block}
+.doc .gal{aspect-ratio:210/297}.doc .galw{background:#e9ece3}.doc .gal img{object-fit:contain}
+.b-pdf{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;padding:12px 14px;border-radius:12px;background:#3F6B3A;color:#fff;font-weight:700;text-decoration:none}
 .gnav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#0a2463;font-size:18px;font-weight:700;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.25)}
 .gnav.l{left:8px}.gnav.r{right:8px}
 .gdots{display:flex;justify-content:center;gap:7px}
@@ -526,6 +528,7 @@ const VIDEOS=[
   texto:"Mi primer podio en la Copa Junior Minicross Colombia 🏆\n\nDía 1: lluvia y una pista sabor chocolate 🍫. Día 2: salió el sol y llegó la salida de verdad. Acelerar, frenar, respirar… y cruzar la meta como piloto de verdad.\n\nEl primero de muchos 💪 Gracias a todos los pilotos del semillero del motociclismo colombiano.\n\n#Motocross #Minicross #FrancoOrduz17 #Casanare"},
  {id:"franco1v2",space:"franco",n:"Video 1 · V2",title:"Del colegio a la pista",dur:"1:29",src:"franco1v2.mp4",poster:"pfranco1v2.jpg",cambios:"Nueva versión con sus correcciones: ahora cuenta lo que hay detrás de un viaje a Medellín para una competencia, con «Primera parada: Toquilla», el hotel en Moniquirá, el río Magdalena y el cierre del viaje de 14 horas para competir en el Minicross. Se quitó lo de «mañana es la competencia».",fecha:"2026-11-28",hora:"18:00",
   texto:"Del colegio a la pista 🏍️\n\nEsto es lo que hay detrás de un viaje a Medellín para una competencia: 14 horas de carretera, primera parada en Toquilla, noche en Moniquirá, el río Magdalena y directo a la pista a reconocer el terreno. ¡Gracias por acompañarme! 🏁\n\n#Motocross #Minicross #FrancoOrduz17 #Casanare"},
+ {id:"glampingPortafolio2026v3",space:"glamping",doc:true,n:"Portafolio · V3",title:"Portafolio de servicios 2026",dur:"9 páginas",slides:["doc/ba_p1.jpg","doc/ba_p2.jpg","doc/ba_p3.jpg","doc/ba_p4.jpg","doc/ba_p5.jpg","doc/ba_p6.jpg","doc/ba_p7.jpg","doc/ba_p8.jpg","doc/ba_p9.jpg"],poster:"doc/ba_p1.jpg",pdf:"doc/Portafolio_Buenos_Aires_2026.pdf",fecha:"",hora:"",texto:"",cambios:"Nuevo diseño con línea natural (verdes, blanco y azul cielo), sin rosado. Tipografía Playfair Display con cursiva gruesa e Inter. Fotos aclaradas. Botón a Instagram en la portada y QR de WhatsApp que abre el chat con el mensaje «Hola, queremos hacer una reserva en la cabaña Buenos Aires». Mismos textos y precios."},
  {id:"glampingc1v2",space:"glamping",n:"Carrusel · V2",title:"Un fin de semana de glamping",dur:"3 fotos",slides:["gcar1_v2.jpg","gcar2_v2.jpg","gcar3.jpg"],poster:"gcar1_v2.jpg",fecha:"2026-11-27",hora:"10:00",cambios:"Nueva versión: cambiamos la modelo por una modelo creada con IA, como pidieron.",
   texto:"Huele como a… alguien que necesita un fin de semana de glamping 🌿\n\nCabaña con vista al llano, jacuzzi privado y el silencio que no encuentras en la ciudad. Tú solo llega, nosotros nos encargamos del resto.\n\n¡Reserva aquí! WhatsApp +57 310 201 8824\n\n#Glamping #Yopal #Casanare #Ecolodge #PlanDeFinDeSemana"},
  {id:"glamping3",space:"glamping",n:"Reel",title:"Hay escapadas que empiezan en el camino",dur:"0:39",publicado:true,src:"glamping3.mp4",poster:"pglamping3.jpg",fecha:"2026-11-18",hora:"",
@@ -585,8 +588,8 @@ function media(v){
    <div class="gdots" id="gd-${v.id}"${v.slides.length>1?"":" hidden style=\"display:none\""}>${v.slides.map((s,i)=>`<button aria-label="Ver foto ${i+1}" aria-current="${i===0}"></button>`).join("")}</div>`;
 }
 function card(v){
-  const K=v.slides?(v.slides.length>1?"carrusel":"imagen"):"video";
-  const el=document.createElement("article"); el.className="card"; el.id="c-"+v.id;
+  const K=v.doc?"documento":v.slides?(v.slides.length>1?"carrusel":"imagen"):"video";
+  const el=document.createElement("article"); el.className="card"+(v.doc?" doc":""); el.id="c-"+v.id;
   if(v.edicion){ el.classList.add("editing"); el.innerHTML=`
    <div class="player"><div class="ph" style="background-image:url('${v.poster}')"><span class="phl"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>${v.guardado?"Guardado":"En edición"}</span></div>
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div></div>
@@ -601,7 +604,8 @@ function card(v){
    <div class="player">
      ${media(v)}
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div>
-     <button class="b-prev" data-prev="${v.id}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
+     ${v.pdf?`<a class="b-pdf" href="${v.pdf}" target="_blank" rel="noopener">Abrir / descargar el PDF</a>`:""}
+     <button class="b-prev" data-prev="${v.id}"${v.doc?' hidden style="display:none"':''}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
    </div>
    <div class="side">
      <div class="top"><div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div><span class="status ok" id="st-${v.id}">Publicado</span></div>
@@ -613,17 +617,18 @@ function card(v){
    <div class="player">
      ${media(v)}
      <div class="vidmeta"><span>${v.n}</span><span>${v.dur}</span></div>
-     <button class="b-prev" data-prev="${v.id}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
+     ${v.pdf?`<a class="b-pdf" href="${v.pdf}" target="_blank" rel="noopener">Abrir / descargar el PDF</a>`:""}
+     <button class="b-prev" data-prev="${v.id}"${v.doc?' hidden style="display:none"':''}><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>Ver cómo se verá en redes</button>
    </div>
    <div class="side">
      <div class="top">
-       <div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div>
+       <div><h2>${esc(v.title)}</h2><div class="kicker">${v.n} · ${v.dur} · ${v.doc?"documento PDF para enviar a los clientes":v.slides?(v.slides.length>1?"carrusel para Instagram y Facebook":"publicación para Instagram y Facebook"):"vertical para Reels y TikTok"}</div></div>
        <span class="status pend" id="st-${v.id}">Pendiente</span>
      </div>
      ${v.cambios?`<div class="notice" style="margin:0"><b>Qué cambió:</b> ${esc(v.cambios)}</div>`:""}
      <div class="done" id="done-${v.id}" hidden></div>
      <section class="block">
-       <div class="bhead"><span class="btitle"><span class="step">01</span>${v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"}</span><span class="mini pend" id="sv-${v.id}">Pendiente</span></div>
+       <div class="bhead"><span class="btitle"><span class="step">01</span>${v.doc?"Portafolio":v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"}</span><span class="mini pend" id="sv-${v.id}">Pendiente</span></div>
        <div class="actions">
          <button class="b-ok" id="okv-${v.id}">Aprobar ${K}</button>
          <button class="b-warn" id="fix-${v.id}">Pedir correcciones</button>
@@ -632,13 +637,13 @@ function card(v){
          <label for="nt-${v.id}">¿Qué quiere cambiar del ${K}?</label>
          <textarea id="nt-${v.id}" placeholder="Ej.: en este momento la palabra está mal escrita, o prefiero otra imagen…"></textarea>
          <div class="row">
-           <button class="b-ghost" id="mk-${v.id}">${v.slides?"Marcar la foto (1)":"Marcar el minuto del video (0:00)"}</button>
+           <button class="b-ghost" id="mk-${v.id}">${v.doc?"Marcar la página (1)":v.slides?"Marcar la foto (1)":"Marcar el minuto del video (0:00)"}</button>
            <button class="b-blue" id="send-${v.id}">Guardar corrección</button>
          </div>
          <span class="small">${v.slides?"Vaya a la foto que quiere cambiar y toque “Marcar la foto”. Puede guardar varias correcciones.":"Pause el video donde está el detalle y toque “Marcar el minuto”. Puede guardar varias correcciones."}</span>
        </div>
      </section>
-     <section class="block">
+     <section class="block"${v.doc?' style="display:none"':''}>
        <div class="bhead"><span class="btitle"><span class="step">02</span>Copy de la publicación</span><span class="mini pend" id="sc-${v.id}">Pendiente</span></div>
        <textarea id="tx-${v.id}" aria-label="Copy de la publicación">${esc(v.texto)}</textarea>
        <span class="small">Puede editar el texto aquí mismo y luego aprobarlo, o dejar una sugerencia.</span>
@@ -653,13 +658,13 @@ function card(v){
        </div>
      </section>
      <section class="block">
-       <div class="bhead"><span class="btitle"><span class="step">03</span>Fecha de publicación</span><span class="mini pend" id="sp-${v.id}">Sin fecha</span></div>
-       <div class="when">
+       <div class="bhead"><span class="btitle"><span class="step">${v.doc?"02":"03"}</span>${v.doc?"Enviar su respuesta":"Fecha de publicación"}</span><span class="mini pend" id="sp-${v.id}"${v.doc?' style="display:none"':''}>Sin fecha</span></div>
+       <div class="when"${v.doc?' style="display:none"':''}>
          <div><label for="f-${v.id}">Fecha</label><input type="date" id="f-${v.id}" value="${v.fecha}"></div>
          <div><label for="h-${v.id}">Hora</label><input type="time" id="h-${v.id}" value="${v.hora}"></div>
        </div>
        <div class="actions">
-         <button class="b-ok" id="ok-${v.id}">Programar publicación</button>
+         <button class="b-ok" id="ok-${v.id}"${v.doc?' style="display:none"':''}>Programar publicación</button>
          <button class="b-wa" id="cp-${v.id}">Enviar por WhatsApp</button>
        </div>
        <span class="small" id="hint-${v.id}">Se activa cuando la pieza y el copy estén aprobados.</span>
@@ -676,7 +681,7 @@ function overall(r){
 }
 function render(v){
   if(v.edicion||v.publicado){summary();if(!$('#v-inicio').hidden)renderInicio();return}
-  const r=rec(v), st=$("#st-"+v.id), done=$("#done-"+v.id), ns=$("#ns-"+v.id), est=overall(r);
+  const r=rec(v), st=$("#st-"+v.id), done=$("#done-"+v.id), ns=$("#ns-"+v.id), est=v.doc?(r.video==="aprobado"?"aprobado":r.video==="correcciones"?"correcciones":"pendiente"):overall(r);
   st.className="status "+(est==="aprobado"?"ok":est==="correcciones"?"warn":"pend");
   st.textContent=est==="aprobado"?"Listo para publicar":est==="correcciones"?"Con correcciones":"Pendiente";
   pillSet($("#sv-"+v.id),r.video==="aprobado"?"ok":r.video==="correcciones"?"warn":"pend",r.video==="aprobado"?"Aprobado":r.video==="correcciones"?"Con correcciones":"Pendiente");
@@ -684,8 +689,9 @@ function render(v){
   pillSet($("#sp-"+v.id),r.programado?"ok":"pend",r.programado?fechaLarga(r.fecha,r.hora):"Sin fecha");
   const both=r.video==="aprobado"&&r.copy==="aprobado";
   $("#ok-"+v.id).disabled=!both;
-  $("#hint-"+v.id).textContent=both?(r.programado?"Puede cambiar la fecha y volver a tocar “Programar publicación”.":"Elija el día y la hora, y toque “Programar publicación”."):"Se activa cuando la pieza y el copy estén aprobados.";
-  if(est==="aprobado"){done.hidden=false;done.style.background="";done.innerHTML=`<b>¡Listo!</b> ${v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"} y copy aprobados. Se publica el ${esc(fechaLarga(r.fecha,r.hora))} en Instagram, Facebook y TikTok.`}
+  if(v.doc){$("#hint-"+v.id).textContent="Apruebe el documento o deje sus correcciones, y toque “Enviar por WhatsApp”.";} else $("#hint-"+v.id).textContent=both?(r.programado?"Puede cambiar la fecha y volver a tocar “Programar publicación”.":"Elija el día y la hora, y toque “Programar publicación”."):"Se activa cuando la pieza y el copy estén aprobados.";
+  if(est==="aprobado"&&v.doc){done.hidden=false;done.style.background="";done.innerHTML=`<b>¡Listo!</b> Portafolio aprobado. Toque “Enviar por WhatsApp” para avisarnos.`}
+  else if(est==="aprobado"){done.hidden=false;done.style.background="";done.innerHTML=`<b>¡Listo!</b> ${v.slides?(v.slides.length>1?"Carrusel":"Imagen"):"Video"} y copy aprobados. Se publica el ${esc(fechaLarga(r.fecha,r.hora))} en Instagram, Facebook y TikTok.`}
   else if(est==="correcciones"){done.hidden=false;done.style.background="var(--warn-soft)";done.innerHTML=`<b style="color:var(--warn)">Correcciones recibidas.</b> Adrián las aplica y le deja la nueva versión aquí mismo.`}
   else done.hidden=true;
   const tx=$("#tx-"+v.id), f=$("#f-"+v.id), h=$("#h-"+v.id);
@@ -743,7 +749,7 @@ function wire(v){
     $("#ntc-"+v.id).value="";
     if(ok) toast("Sugerencia del copy guardada.");
   };
-  $("#okv-"+v.id).onclick=async()=>{ if(await save(v,{video:"aprobado"})) toast(g?"Carrusel aprobado.":"Video aprobado.") };
+  $("#okv-"+v.id).onclick=async()=>{ if(await save(v,{video:"aprobado"})) toast(v.doc?"Portafolio aprobado.":g?"Carrusel aprobado.":"Video aprobado.") };
   $("#okc-"+v.id).onclick=async()=>{ if(await save(v,{copy:"aprobado",texto:$("#tx-"+v.id).value})) toast("Copy aprobado.") };
   $("#ok-"+v.id).onclick=async()=>{
     const f=$("#f-"+v.id).value, h=$("#h-"+v.id).value;
@@ -753,14 +759,14 @@ function wire(v){
   $("#cp-"+v.id).onclick=async()=>{
     const r=rec(v), f=$("#f-"+v.id).value, h=$("#h-"+v.id).value;
     const L=[`${SPACES[v.space].name} · ${v.n} · ${v.title}`];
-    L.push((g?"Carrusel: ":"Video: ")+(r.video==="aprobado"?"aprobado":r.video==="correcciones"?"con correcciones":"pendiente"));
-    L.push("Copy: "+(r.copy==="aprobado"?"aprobado":r.copy==="correcciones"?"con cambios":"pendiente"));
-    if(r.programado) L.push("Publicar: "+fechaLarga(r.fecha,r.hora)); else L.push("Fecha propuesta: "+fechaLarga(f,h));
+    L.push((v.doc?"Portafolio: ":g?"Carrusel: ":"Video: ")+(r.video==="aprobado"?"aprobado":r.video==="correcciones"?"con correcciones":"pendiente"));
+    if(!v.doc){L.push("Copy: "+(r.copy==="aprobado"?"aprobado":r.copy==="correcciones"?"con cambios":"pendiente"));
+    if(r.programado) L.push("Publicar: "+fechaLarga(r.fecha,r.hora)); else L.push("Fecha propuesta: "+fechaLarga(f,h));}
     (r.notas||[]).forEach(n=>L.push("- "+(n.tipo==="copy"?"Copy":(g?"Carrusel":"Video"))+(n.t!=null?" ["+mmss(n.t)+"]":n.f!=null?" [foto "+(n.f+1)+"]":"")+": "+n.texto));
     const d1=$("#nt-"+v.id).value.trim(), d2=$("#ntc-"+v.id).value.trim();
     if(d1) L.push("- "+(g?"Carrusel":"Video")+(mark!=null?(g?" [foto "+(mark+1)+"]":" ["+mmss(mark)+"]"):"")+": "+d1);
     if(d2) L.push("- Copy: "+d2);
-    L.push("","Texto:",$("#tx-"+v.id).value);
+    if(!v.doc) L.push("","Texto:",$("#tx-"+v.id).value);
     const msg=L.join("\n");
     wa(msg);
   };
@@ -832,7 +838,7 @@ function dk(y,m,d){const x=new Date(y,m,d);return x.getFullYear()+"-"+String(x.g
 function fcort(k){if(!k)return "";const [y,m,d]=k.split("-").map(Number);const x=new Date(y,m-1,d);return x.toLocaleDateString("es-CO",{weekday:"short",day:"numeric",month:"short"}).replace(/\./g,"")}
 function calEvents(sp){
   const ev={}, add=(k,o)=>{if(!k)return;(ev[k]=ev[k]||[]).push(o)};
-  VIDEOS.filter(v=>v.space===sp&&!v.guardado).forEach(v=>{const r=rec(v);const f=v.publicado?v.fecha:r.programado?r.fecha:(r.fecha||v.fecha);
+  VIDEOS.filter(v=>v.space===sp&&!v.guardado&&!v.doc).forEach(v=>{const r=rec(v);const f=v.publicado?v.fecha:r.programado?r.fecha:(r.fecha||v.fecha);
     const st=v.publicado?"pub":v.edicion?"edit":(overall(r)==="aprobado"?"ok":"pend");
     add(f,{t:v.title,k:v.slides?"car":"video",st,n:v.n})});
   ((GRAB&&GRAB[sp])?GRAB[sp].ideas:[]).forEach((i,ix)=>{
