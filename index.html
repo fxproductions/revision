@@ -84,6 +84,12 @@ section.view[hidden]{display:none}
 .dot{width:8px;height:8px;border-radius:50%;background:currentColor}
 
 /* ficha de revisión */
+.grp{display:grid;gap:24px}.grp[hidden]{display:none}
+.grph{display:flex;align-items:center;gap:12px;margin:18px 0 0;font-size:22px;font-weight:800;letter-spacing:-.01em}
+.grph .gdot{width:12px;height:12px;border-radius:50%}
+.grph .gnum{font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--line);color:inherit}
+.grph small{font-size:14px;font-weight:500;opacity:.7}
+details.grp>summary{cursor:pointer;list-style:none}details.grp>summary::-webkit-details-marker{display:none}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:28px;padding:22px}
 @media (max-width:720px){.card{grid-template-columns:minmax(0,1fr);padding:16px;gap:20px}}
 .player{display:grid;gap:10px;min-width:0;align-content:start;align-self:start;background:linear-gradient(160deg,var(--navy2),var(--navy));padding:10px 10px 12px;border-radius:24px;box-shadow:0 18px 36px -22px rgba(10,36,99,.8)}
@@ -522,7 +528,7 @@ const VIDEOS=[
   texto:"¿Sabías que hay síntomas en tus ojos que son una urgencia? Visión que baja de repente, destellos de luz, moscas volantes, una sombra que tapa tu visión o dolor ocular intenso: si tienes alguno, consulta de inmediato.\n\nEl Dr. Andrés Orduz, oftalmólogo y retinólogo, te explica cada uno.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #Oftalmologia #Yopal"},
  {id:"video2",space:"retina",n:"Video 2",title:"Remedios virales: ¿mito o realidad?",dur:"1:19",edicion:true,src:"",poster:"p2.jpg",fecha:"2026-12-15",hora:"18:00",
   texto:"Batidos que \"curan\" la catarata, ejercicios en el celular, zanahoria para no ir al oftalmólogo… ¿Mito o realidad?\n\nEl Dr. Andrés Orduz reacciona a los remedios virales que le envían sus pacientes. Antes de creerle a internet, consulta a tu oftalmólogo.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#MitoORealidad #SaludVisual #Yopal"},
- {id:"video3v7",space:"retina",n:"Video 3 · V3",title:"Hábitos que dañan tu vista",dur:"1:24",src:"v3_v9.mp4",poster:"p3_portada.jpg",cambios:"Color nuevo en las tomas del doctor: más luz, blancos más limpios y piel más natural. Además, en la versión anterior: la introducción ya no tiene el salto después de «convencionales» (queda la frase completa: «…que mencionan los pacientes durante la consulta»), y en el último hábito quitamos el «sexta»: ahora dice «Y la que más preocupa es automedicarse», con el #5 en pantalla.",fecha:"2026-12-03",hora:"18:00",
+ {id:"video3v7",space:"retina",publicado:true,n:"Video 3 · V3",title:"Hábitos que dañan tu vista",dur:"1:24",src:"v3_v9.mp4",poster:"p3_portada.jpg",cambios:"Color nuevo en las tomas del doctor: más luz, blancos más limpios y piel más natural. Además, en la versión anterior: la introducción ya no tiene el salto después de «convencionales» (queda la frase completa: «…que mencionan los pacientes durante la consulta»), y en el último hábito quitamos el «sexta»: ahora dice «Y la que más preocupa es automedicarse», con el #5 en pantalla.",fecha:"2026-12-03",hora:"18:00",
   texto:"5 hábitos comunes que pueden dañar tu visión, y los 2 que no se negocian: dormir con lentes de contacto y automedicarte.\n\n¿Cuántos haces tú? Cuéntanos en los comentarios.\n\nAgenda tu cita con el Dr. Andrés Orduz – Retina Colombia, Yopal, Casanare. WhatsApp 318 822 4298.\n\n#SaludVisual #LentesDeContacto #Yopal"},
  {id:"franco2v2",space:"franco",n:"Video 2 · V2",title:"Mi primer campeonato",dur:"1:08",src:"franco2v2.mp4",poster:"pfranco2v1.jpg",cambios:"Nueva versión con sus correcciones: al final aparece la foto de Franco en el podio con el primer lugar destacado («¡Primer lugar! · Copa Junior Minicross Colombia») y el texto nuevo que aprobaron.",fecha:"2026-12-16",hora:"18:00",
   texto:"Mi primer podio en la Copa Junior Minicross Colombia 🏆\n\nDía 1: lluvia y una pista sabor chocolate 🍫. Día 2: salió el sol y llegó la salida de verdad. Acelerar, frenar, respirar… y cruzar la meta como piloto de verdad.\n\nEl primero de muchos 💪 Gracias a todos los pilotos del semillero del motociclismo colombiano.\n\n#Motocross #Minicross #FrancoOrduz17 #Casanare"},
@@ -708,9 +714,31 @@ function render(v){
   });
   summary(); if(!$('#v-inicio').hidden) renderInicio();
 }
+const GRPS=[["pend","Por aprobar","Revise y apruebe o deje sus correcciones","#9aa3b2"],["corr","En corrección","Estamos aplicando sus comentarios","#e08a00"],["ok","Aprobado","Listo para programar y publicar","#1f9d55"],["pub","Publicado","","#2563eb"],["guard","Guardado","No se publica por ahora","#9aa3b2"]];
+function grupo(v){
+  if(v.publicado) return "pub"; if(v.guardado) return "guard"; if(v.edicion) return "corr";
+  const r=rec(v); if(r.video==="correcciones"||r.copy==="correcciones") return "corr";
+  if(v.doc? r.video==="aprobado" : (r.video==="aprobado"&&r.copy==="aprobado")) return "ok";
+  return "pend";
+}
+function buildGroups(){
+  const L=$("#list"); GRPS.forEach(([k,t,sub,c])=>{
+    const fold=(k==="pub"||k==="guard");
+    const el=document.createElement(fold?"details":"section"); el.className="grp"; el.id="g-"+k;
+    const h=`<h2 class="grph"><span class="gdot" style="background:${c}"></span>${t} <span class="gnum" id="gn-${k}">0</span>${sub?`<small>${sub}</small>`:""}</h2>`;
+    el.innerHTML=fold?`<summary>${h}</summary><div class="grpb" style="display:grid;gap:24px;margin-top:16px"></div>`:h+`<div class="grpb" style="display:grid;gap:24px"></div>`;
+    L.appendChild(el)});
+}
+function arrange(){
+  if(!$("#g-pend")) return;
+  const cnt={}; GRPS.forEach(([k])=>cnt[k]=0);
+  VIDEOS.forEach(v=>{const el=$("#c-"+v.id); if(!el) return; const k=grupo(v); const box=$("#g-"+k+" .grpb"); if(el.parentNode!==box) box.appendChild(el); if(v.space===SP) cnt[k]++});
+  GRPS.forEach(([k])=>{$("#gn-"+k).textContent=cnt[k]; $("#g-"+k).hidden=!cnt[k]});
+}
 function summary(){
   let a=0,c=0,p=0,ed=0,pu=0; VIDEOS.filter(v=>v.space===SP).forEach(v=>{if(v.publicado){pu++;return} if(v.edicion){ed++;return} const e=overall(rec(v)); if(e==="aprobado")a++; else if(e==="correcciones")c++; else p++});
   $("#summary").innerHTML=`<span class="chip ok"><span class="dot"></span>${a} listo${a===1?"":"s"} para publicar</span><span class="chip warn"><span class="dot"></span>${c} con correcciones</span><span class="chip"><span class="dot"></span>${p} pendiente${p===1?"":"s"}</span>${ed?`<span class="chip edit"><span class="dot"></span>${ed} en edición</span>`:""}${pu?`<span class="chip ok"><span class="dot"></span>${pu} publicado${pu===1?"":"s"}</span>`:""}`;
+  arrange();
 }
 async function save(v,patch){
   const cur=rec(v); const next={...cur,...patch,actualizado:new Date().toISOString()};
@@ -1105,7 +1133,9 @@ $("#pv-x").onclick=pvClose;
 $("#pv").addEventListener("click",e=>{if(e.target.id==="pv")pvClose()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#pv").hidden)pvClose()});
 $("#pv-z").onchange=e=>{PVZONE=e.target.checked;pvRender()};
+buildGroups();
 VIDEOS.forEach(v=>{$("#list").appendChild(card(v));wire(v);render(v)});
+arrange();
 show();
 // datos (sitio estático)
 (async()=>{
