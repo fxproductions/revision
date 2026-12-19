@@ -87,7 +87,7 @@ section.view[hidden]{display:none}
 .grp{display:grid;gap:24px}.grp[hidden]{display:none}
 .grph{display:flex;align-items:center;gap:12px;margin:18px 0 0;font-size:22px;font-weight:800;letter-spacing:-.01em}
 .grph .gdot{width:12px;height:12px;border-radius:50%}
-.grph .gnum{font-size:14px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--line);color:inherit}
+.grph .gnum{font-size:14px;font-weight:700;padding:2px 10px;line-height:1.5;border-radius:99px;background:var(--line);color:inherit}
 .grph small{font-size:14px;font-weight:500;opacity:.7}
 details.grp>summary{cursor:pointer;list-style:none}details.grp>summary::-webkit-details-marker{display:none}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:28px;padding:22px}
@@ -736,8 +736,8 @@ function arrange(){
   GRPS.forEach(([k])=>{$("#gn-"+k).textContent=cnt[k]; $("#g-"+k).hidden=!cnt[k]});
 }
 function summary(){
-  let a=0,c=0,p=0,ed=0,pu=0; VIDEOS.filter(v=>v.space===SP).forEach(v=>{if(v.publicado){pu++;return} if(v.edicion){ed++;return} const e=overall(rec(v)); if(e==="aprobado")a++; else if(e==="correcciones")c++; else p++});
-  $("#summary").innerHTML=`<span class="chip ok"><span class="dot"></span>${a} listo${a===1?"":"s"} para publicar</span><span class="chip warn"><span class="dot"></span>${c} con correcciones</span><span class="chip"><span class="dot"></span>${p} pendiente${p===1?"":"s"}</span>${ed?`<span class="chip edit"><span class="dot"></span>${ed} en edición</span>`:""}${pu?`<span class="chip ok"><span class="dot"></span>${pu} publicado${pu===1?"":"s"}</span>`:""}`;
+  const c={pend:0,corr:0,ok:0,pub:0,guard:0}; VIDEOS.filter(v=>v.space===SP).forEach(v=>c[grupo(v)]++);
+  $("#summary").innerHTML=`<span class="chip"><span class="dot"></span>${c.pend} por aprobar</span><span class="chip warn"><span class="dot"></span>${c.corr} en corrección</span><span class="chip ok"><span class="dot"></span>${c.ok} aprobado${c.ok===1?"":"s"}</span>${c.pub?`<span class="chip"><span class="dot" style="background:#2563eb"></span>${c.pub} publicado${c.pub===1?"":"s"}</span>`:""}`;
   arrange();
 }
 async function save(v,patch){
