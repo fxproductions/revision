@@ -63,5 +63,69 @@
   "fecha": "2026-12-04",
   "hora": "16:00",
   "texto": "¡Tenemos nuevos convenios! 🤝\n\nEn Retina Colombia seguimos creciendo para estar más cerca de ti. Ahora atendemos a usuarios de Colmédica, Colsanitas, SURA, Seguros Bolívar, Ecopetrol y Colmena Seguros.\n\nTu salud visual, en manos del Dr. Andrés Orduz, oftalmólogo y retinólogo.\n\n📞 Agenda tu cita al WhatsApp 318 822 4298\n📍 Cra. 23 # 12-42, Yopal, Casanare\n\n#RetinaColombia #SaludVisual #Oftalmologia #Yopal #Casanare"
+ },
+ "glampingPortafolio2026v3": {
+  "video": "aprobado",
+  "copy": "pendiente",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navR_Av2": {
+  "video": "aprobado",
+  "copy": "pendiente",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "franco2v2": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navF_Av2": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navF_B": {
+  "video": "correcciones",
+  "copy": "pendiente",
+  "programado": false,
+  "notas": [
+   {
+    "tipo": "video",
+    "t": null,
+    "f": 0,
+    "texto": "La primera imagen se ve muy recortada. Cambiar y publicar",
+    "en": "2026-12-18T21:00:00.000Z"
+   }
+  ],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navG_24v2": {
+  "video": "aprobado",
+  "copy": "pendiente",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navG_A": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
+ },
+ "navG_25v2": {
+  "video": "aprobado",
+  "copy": "pendiente",
+  "programado": false,
+  "notas": [],
+  "actualizado": "2026-12-18T21:00:00.000Z"
  }
 }
