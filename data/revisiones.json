@@ -82,16 +82,20 @@
  "franco2v2": {
   "video": "aprobado",
   "copy": "aprobado",
-  "programado": false,
+  "programado": true,
   "notas": [],
-  "actualizado": "2026-12-18T21:00:00.000Z"
+  "actualizado": "2026-12-19T15:00:00.000Z",
+  "fecha": "2026-12-21",
+  "hora": "18:00"
  },
  "navF_Av2": {
   "video": "aprobado",
   "copy": "aprobado",
-  "programado": false,
+  "programado": true,
   "notas": [],
-  "actualizado": "2026-12-18T21:00:00.000Z"
+  "actualizado": "2026-12-19T15:00:00.000Z",
+  "fecha": "2026-12-23",
+  "hora": "18:00"
  },
  "navF_B": {
   "video": "correcciones",
@@ -142,9 +146,11 @@
  "navF_Bv3": {
   "video": "aprobado",
   "copy": "aprobado",
-  "programado": false,
+  "programado": true,
   "notas": [],
   "texto": "Querido Niño Dios 🎄 este año quiero:\n1. Más horas de pista\n2. Curvas más rápidas (con el casco bien puesto, siempre)\n3. Mi equipo en la tribuna\n…y un 2027 a toda velocidad 🏍️\n\n¿Qué le pediste tú? Cuéntame abajo 👇\n\n#Motocross #Franco17 #Navidad",
-  "actualizado": "2026-12-19T14:40:00.000Z"
+  "actualizado": "2026-12-19T15:00:00.000Z",
+  "fecha": "2026-12-19",
+  "hora": "18:00"
  }
 }
