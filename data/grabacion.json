@@ -30,7 +30,9 @@
     ],
     "grab": "2026-12-15",
     "pub": "2026-12-17",
-    "cuenta": "video"
+    "cuenta": "video",
+    "hecho": true,
+    "video": "rpolvora2"
    },
    {
     "id": "r2",
@@ -60,7 +62,9 @@
     ],
     "grab": "2026-12-15",
     "pub": "2026-12-29",
-    "cuenta": "video"
+    "cuenta": "video",
+    "hecho": true,
+    "video": "rchispa2"
    },
    {
     "id": "r3",
@@ -87,8 +91,10 @@
      "Papá, mamá: esta Navidad, que los niños jueguen con luces, no con pólvora."
     ],
     "grab": "2026-12-15",
-    "pub": "2026-12-31",
-    "cuenta": "video"
+    "pub": null,
+    "cuenta": "video",
+    "pub_anterior": "2026-12-31",
+    "nota": "No se grabó el 21 dic; falta asignarle fecha nueva."
    },
    {
     "id": "r4",
@@ -176,7 +182,9 @@
     ],
     "grab": "2027-01-02",
     "pub": "2027-01-12",
-    "cuenta": "video"
+    "cuenta": "video",
+    "hecho": true,
+    "video": "rdulce2"
    },
    {
     "id": "r7",
@@ -204,8 +212,10 @@
      "El mejor regalo es el que no termina en urgencias."
     ],
     "grab": "2026-12-15",
-    "pub": "2026-12-22",
-    "cuenta": "video"
+    "pub": null,
+    "cuenta": "video",
+    "pub_anterior": "2026-12-22",
+    "nota": "No se grabó el 21 dic; falta asignarle fecha nueva."
    },
    {
     "id": "r8",
@@ -293,7 +303,9 @@
     "nota": "Completar el horario real de los festivos antes de grabar.",
     "grab": "2026-12-15",
     "pub": "2026-12-24",
-    "cuenta": "video"
+    "cuenta": "video",
+    "hecho": true,
+    "video": "rnavidad2"
    }
   ],
   "guion_label": "Guion para el doctor (puede leerlo o guiarse)"

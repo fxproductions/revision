@@ -193,6 +193,13 @@ svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
 .waiting{background:var(--ice);border:1px dashed var(--line2);border-radius:16px;padding:18px;color:var(--muted)}
 
 /* calendario mensual */
+.mini.err{background:#fff0f0;color:#c92a2a;border:1px solid #ffc9c9}
+.qerr{background:#fff0f0;color:#c92a2a;border:1px solid #ffc9c9;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.4}
+.qerr b{display:block;margin-bottom:2px}
+.md.over{border:2px solid #e03131;background:#fff8f8}
+.cc .hr{font-weight:600;opacity:.85}
+.msum{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px;font-size:13px;color:var(--muted)}
+.wkrow.over{border-color:#ffc9c9;background:#fff8f8}
 .calsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .calsum>div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:13px;color:var(--muted);box-shadow:var(--shadow)}
 .calsum .big{display:block;font-family:var(--display);font-size:30px;font-weight:700;color:var(--ok);line-height:1.1}
@@ -214,7 +221,7 @@ svg text{fill:var(--muted);font-size:11px;font-family:var(--body)}
 .cc.falta{background:#fff5f5;color:#e03131;border:1px dashed #e03131}
 .cc.falto{background:transparent;color:var(--muted)}
 .wk{display:grid;gap:8px}.wkrow{display:grid;grid-template-columns:200px 1fr auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
-@media (max-width:700px){.md{min-height:70px;padding:4px}.cc span{display:none}.cc{font-size:9.5px;padding:2px 4px}.wkrow{grid-template-columns:1fr}}
+@media (max-width:700px){.md{min-height:70px;padding:4px}.cc span{display:none}.cc span.hr{display:block}.cc{font-size:9.5px;padding:2px 4px}.wkrow{grid-template-columns:1fr}}
 /* ideas de grabación */
 .gsess{display:grid;gap:12px;margin-bottom:22px}
 .gsh2{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-left:5px solid #f59f00;border-radius:16px;padding:14px 16px;box-shadow:var(--shadow)}
@@ -522,8 +529,8 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
 const VIDEOS=[
  {"id": "rpolvora2", "space": "retina", "n": "Navidad · Video 1 · V2", "title": "La pólvora y los niños nunca se juntan", "dur": "0:57", "src": "rpolvora2.mp4", "poster": "prpolvora2.jpg", "fecha": "2026-12-23", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación.", "texto": "La pólvora y los niños nunca se juntan 🎆🚫\n\nCada diciembre llegan a urgencias niños con lesiones en los ojos por pólvora. Y no hace falta manipularla: estar cerca también es peligroso.\n\nMis recomendaciones: no la manipules, mantenla lejos de la cara y de los niños, y déjala en manos expertas. Disfrútala desde lejos.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#NavidadSinPólvora #SaludVisual #Yopal"},
  {"id": "rnavidad2", "space": "retina", "n": "Navidad · Video 2 · V2", "title": "¡Feliz Navidad! 5 recomendaciones", "dur": "0:38", "src": "rnavidad2.mp4", "poster": "prnavidad2.jpg", "fecha": "2026-12-24", "hora": "12:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación. Ojo: el 24 también está la imagen de Nochebuena a las 19:00; por eso este va al mediodía.", "texto": "¡Feliz Navidad! 🎄\n\nGracias por confiarnos tu salud visual este año. Para estas fiestas: celebra en familia y sin pólvora; si viajas, lleva tus gafas y tus gotas; con lentes de contacto, ni piscina ni río; al sol, gafas con protección UV; y si manejas de noche, descansa cada 2 horas.\n\nNos vemos en el 2027.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#FelizNavidad #SaludVisual #Yopal"},
- {"id": "rdulce2", "space": "retina", "n": "Navidad · Video 3 · V2", "title": "¿Mucho dulce en diciembre afecta la vista?", "dur": "0:50", "src": "rdulce2.mp4", "poster": "prdulce2.jpg", "fecha": "2026-12-26", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación.", "texto": "¿Mucho dulce en diciembre afecta la vista? 🍮\n\nSi tienes diabetes, el azúcar alto puede volver borrosa tu visión y, con el tiempo, dañar los vasos de la retina: la retinopatía diabética.\n\nPorciones pequeñas, no dejes tu tratamiento ni tus controles, y si notas visión borrosa, manchas o sombras, consulta a tiempo. Revisa tu retina una vez al año.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#Diabetes #Retina #SaludVisual #Yopal"},
- {"id": "rchispa2", "space": "retina", "n": "Navidad · Video 4 · V2", "title": "Si una chispa cae en tu ojo: qué hacer", "dur": "0:48", "src": "rchispa2.mp4", "poster": "prchispa2.jpg", "fecha": "2026-12-28", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación.", "texto": "¿Una chispa te cayó en el ojo? Esto es lo que debes hacer 👁️\n\n1. No te frotes los ojos.\n2. Lava con agua de botella o agua hervida, sin hacer presión.\n3. No intentes sacar nada.\n4. Nada de gotas, pomadas ni remedios caseros.\n\nCúbrelo sin apretar y ve a urgencias de inmediato. Guarda este video y compártelo con tu familia.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#PrimerosAuxilios #NavidadSinPólvora #Yopal"},
+ {"id": "rdulce2", "space": "retina", "n": "Navidad · Video 3 · V2", "title": "¿Mucho dulce en diciembre afecta la vista?", "dur": "0:50", "src": "rdulce2.mp4", "poster": "prdulce2.jpg", "fecha": "2027-01-12", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación.", "texto": "¿Mucho dulce en diciembre afecta la vista? 🍮\n\nSi tienes diabetes, el azúcar alto puede volver borrosa tu visión y, con el tiempo, dañar los vasos de la retina: la retinopatía diabética.\n\nPorciones pequeñas, no dejes tu tratamiento ni tus controles, y si notas visión borrosa, manchas o sombras, consulta a tiempo. Revisa tu retina una vez al año.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#Diabetes #Retina #SaludVisual #Yopal"},
+ {"id": "rchispa2", "space": "retina", "n": "Navidad · Video 4 · V2", "title": "Si una chispa cae en tu ojo: qué hacer", "dur": "0:48", "src": "rchispa2.mp4", "poster": "prchispa2.jpg", "fecha": "2026-12-29", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación.", "texto": "¿Una chispa te cayó en el ojo? Esto es lo que debes hacer 👁️\n\n1. No te frotes los ojos.\n2. Lava con agua de botella o agua hervida, sin hacer presión.\n3. No intentes sacar nada.\n4. Nada de gotas, pomadas ni remedios caseros.\n\nCúbrelo sin apretar y ve a urgencias de inmediato. Guarda este video y compártelo con tu familia.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#PrimerosAuxilios #NavidadSinPólvora #Yopal"},
  {"id": "rgracias2", "space": "retina", "n": "Cierre de año · V2", "title": "Gracias por este 2026", "dur": "1:02", "src": "rgracias2.mp4", "poster": "prgracias2.jpg", "fecha": "2026-12-30", "hora": "18:00", "cambios": "Versión 2 con sus correcciones: portada nueva con más personalidad (el doctor recortado tipo sticker, elementos del tema y título con bloque inclinado) y más animaciones: escenas ilustradas que representan cada situación. Va el 30 porque el 31 ya está la imagen «Gracias por un año en claro».", "texto": "Gracias por este 2026 🙏\n\nGracias a cada paciente que nos confió una consulta, un control o una cirugía. Y gracias a mi equipo, que los recibe todos los días con paciencia y cariño.\n\nQue el 2027 les traiga muchas cosas bonitas, y que las puedan ver con toda la claridad del mundo.\n\nDr. Andrés Orduz, oftalmólogo y retinólogo.\n📍 Clínica Medicenter, consultorio 307 · Cra. 23 # 12-42, Yopal\n📞 WhatsApp 318 822 4298\n\n#Gracias2026 #RetinaColombia #Yopal"},
  {"id": "franco3v5", "space": "franco", "n": "Video 3 · V5", "title": "Ningún piloto llega lejos solo", "dur": "0:41", "src": "franco3v5.mp4", "poster": "pfranco3v5.jpg", "fecha": "2026-12-26", "hora": "18:00", "cambios": "Versión 5: ahora dice «Me enseñan la pista» y cierra con «Gracias, familia. Esto apenas empieza». Las tomas oscuras se igualaron en luz con las demás. Video de práctica, misma voz del locutor.", "texto": "Antes de cada competencia, está la práctica 🏁\n\nY no lo hago solo: mamá revisa cada protección, me enseñan la pista y mis hermanos no se pierden ni una sola práctica. Así, práctica a práctica, me preparo para cada carrera.\n\nGracias, familia. Esto apenas empieza 💪\n\n#Motocross #Minicross #FrancoOrduz17 #Casanare"},
  {id:"sopita4",space:"retina",n:"Colaboración",edicion:true,guardado:true,title:"El Sopita Dulce en consulta",dur:"3:08",src:"sopita.mp4",poster:"psopita.jpg",fecha:"2026-11-19",hora:"18:00",
@@ -675,6 +682,7 @@ function card(v){
          <div><label for="f-${v.id}">Fecha</label><input type="date" id="f-${v.id}" value="${v.fecha}"></div>
          <div><label for="h-${v.id}">Hora</label><input type="time" id="h-${v.id}" value="${v.hora}"></div>
        </div>
+       <div class="qerr" id="qe-${v.id}" hidden></div>
        <div class="actions">
          <button class="b-ok" id="ok-${v.id}"${v.doc?' style="display:none"':''}>Programar publicación</button>
          <button class="b-wa" id="cp-${v.id}">Enviar por WhatsApp</button>
@@ -748,7 +756,7 @@ function summary(){
 }
 async function save(v,patch){
   const cur=rec(v); const next={...cur,...patch,actualizado:new Date().toISOString()};
-  state[v.id]=next; render(v);
+  state[v.id]=next; render(v); try{if(!$("#v-calendario").hidden) renderCal()}catch(e){}
   const all=lsGet(); all[v.id]=next; lsSet(all);
   const b=$("#cp-"+v.id); if(b){b.classList.add("pulse");setTimeout(()=>b.classList.remove("pulse"),2400)}
   return true
@@ -785,9 +793,11 @@ function wire(v){
   };
   $("#okv-"+v.id).onclick=async()=>{ if(await save(v,{video:"aprobado"})) toast(v.doc?"Portafolio aprobado.":g?"Carrusel aprobado.":"Video aprobado.") };
   $("#okc-"+v.id).onclick=async()=>{ if(await save(v,{copy:"aprobado",texto:$("#tx-"+v.id).value})) toast("Copy aprobado.") };
+  {const fi=$("#f-"+v.id); if(fi){fi.addEventListener("change",()=>revisaCupo(v,fi.value)); revisaCupo(v,fi.value)}}
   $("#ok-"+v.id).onclick=async()=>{
     const f=$("#f-"+v.id).value, h=$("#h-"+v.id).value;
     if(!f||!h){toast("Elija fecha y hora.");return}
+    if(!revisaCupo(v,f)){toast("No se puede: esa semana ya tiene el cupo de videos completo.");return}
     if(await save(v,{programado:true,fecha:f,hora:h})) toast("Programado para el "+fechaLarga(f,h)+".");
   };
   $("#cp-"+v.id).onclick=async()=>{
@@ -870,17 +880,32 @@ window.addEventListener("hashchange",show);
 const MESES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
 function dk(y,m,d){const x=new Date(y,m,d);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")}
 function fcort(k){if(!k)return "";const [y,m,d]=k.split("-").map(Number);const x=new Date(y,m-1,d);return x.toLocaleDateString("es-CO",{weekday:"short",day:"numeric",month:"short"}).replace(/\./g,"")}
+function cupo(sp){return (GRAB&&GRAB.contrato&&GRAB.contrato[sp])||{n:1,dias:[],txt:"1 video por semana"}}
+function monKey(f){const [y,m,d]=f.split("-").map(Number);const x=new Date(y,m-1,d);const o=(x.getDay()+6)%7;return dk(y,m-1,d-o)}
+function fechaDe(v){const r=rec(v);return v.publicado?v.fecha:(r.programado?r.fecha:(r.fecha||v.fecha))}
+function cuentaVideo(v){return !v.guardado&&!v.doc&&!v.slides}
+function vidsSemana(sp,f,skip){if(!f)return [];const w=monKey(f),L=[];
+  VIDEOS.filter(v=>v.space===sp&&cuentaVideo(v)&&v.id!==skip).forEach(v=>{const g=fechaDe(v);if(g&&monKey(g)===w)L.push(v.title)});
+  ((GRAB&&GRAB[sp])?GRAB[sp].ideas:[]).forEach(i=>{if(!i.hecho&&i.pub&&i.cuenta==="video"&&monKey(i.pub)===w)L.push(i.titulo+" (por grabar)")});
+  return L}
+function revisaCupo(v,f){const box=$("#qe-"+v.id);if(!box)return true;if(v.slides||v.doc||!f){box.hidden=true;return true}
+  const L=vidsSemana(v.space,f,v.id),C=cupo(v.space);
+  if(L.length>=C.n){const a=fcort(monKey(f)),b=fcort(dk(...(()=>{const [y,m,d]=monKey(f).split("-").map(Number);return [y,m-1,d+6]})()));
+    box.innerHTML=`<b>Esa semana ya está completa (${L.length}/${C.n}).</b>El contrato de ${esc(SPACES[v.space].name)} es de ${esc(C.txt)}. Del ${esc(a)} al ${esc(b)} ya están: ${L.map(esc).join(" · ")}. Elija otra semana.`;box.hidden=false;return false}
+  box.hidden=true;return true}
 function calEvents(sp){
   const ev={}, add=(k,o)=>{if(!k)return;(ev[k]=ev[k]||[]).push(o)};
   VIDEOS.filter(v=>v.space===sp&&!v.guardado&&!v.doc).forEach(v=>{const r=rec(v);const f=v.publicado?v.fecha:r.programado?r.fecha:(r.fecha||v.fecha);
     const st=v.publicado?"pub":v.edicion?"edit":(overall(r)==="aprobado"?"ok":"pend");
-    add(f,{t:v.title,k:v.slides?"car":"video",st,n:v.n})});
+    add(f,{t:v.title,k:v.slides?"car":"video",st,n:v.n,h:v.publicado?v.hora:(r.programado?r.hora:(r.hora||v.hora)),prog:!!(v.publicado||r.programado),pub:!!v.publicado})});
   ((GRAB&&GRAB[sp])?GRAB[sp].ideas:[]).forEach((i,ix)=>{
+    if(i.hecho) return;
     if(i.pub) add(i.pub,{t:i.titulo,k:i.cuenta==="video"?"plan":"opt",n:"Idea "+(ix+1)});
     if(i.grab&&i.cuenta==="video") add(i.grab,{t:i.titulo,k:"grab",n:"Idea "+(ix+1)});
   });
   return ev;
 }
+function fhora(h){try{const [a,b]=h.split(":").map(Number);const x=new Date(2026,0,1,a,b);return x.toLocaleTimeString("es-CO",{hour:"numeric",minute:"2-digit"})}catch(e){return h}}
 function renderCal(){
   const C=(GRAB&&GRAB.contrato&&GRAB.contrato[SP])||{n:1,dias:[],txt:""};
   const now=new Date(), today=dk(now.getFullYear(),now.getMonth(),now.getDate());
@@ -889,7 +914,7 @@ function renderCal(){
   // semanas (lunes a domingo)
   const weeks=[]; let mon=new Date(2026,10,30);
   while(mon<=end){const days=[];for(let d=0;d<7;d++)days.push(dk(mon.getFullYear(),mon.getMonth(),mon.getDate()+d));weeks.push(days);mon=new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()+7)}
-  const resumen=[]; let tPub=0,tPlan=0,tFalta=0,tCar=0;
+  const resumen=[], OVER=new Set(); let tPub=0,tPlan=0,tFalta=0,tCar=0,tOver=0;
   weeks.forEach(days=>{
     const inRange=days.filter(k=>k>=dk(2026,11,1)&&k<=dk(2027,0,31));
     const vids=inRange.flatMap(k=>(ev[k]||[]).filter(isVid)); const cars=inRange.flatMap(k=>(ev[k]||[]).filter(e=>e.k==="car"));
@@ -897,25 +922,30 @@ function renderCal(){
     let falta=Math.max(0,C.n-vids.length); const past=days[6]<today;
     if(falta>0){const cands=days.filter((k,ix)=>C.dias.includes(ix===6?0:ix+1)&&k>=dk(2026,11,1)&&k<=dk(2027,0,31)&&!(ev[k]||[]).some(isVid));
       for(let q=0;q<falta;q++){const k=cands[q]||cands[cands.length-1]||inRange[0];(ev[k]=ev[k]||[]).push({k:past?"falto":"falta",t:past?"No hubo video":"Falta video"})}}
+    const over=Math.max(0,vids.length-C.n); if(over) days.forEach(k=>OVER.add(k)); tOver+=over?1:0;
     tPub+=ready;tPlan+=plan;tCar+=cars.length;if(!past)tFalta+=falta;
-    resumen.push({days,ready,plan,falta,past,cars:cars.length});
+    resumen.push({days,ready,plan,falta,past,cars:cars.length,over,tot:vids.length});
   });
   const chip=e=>{const L={video:"▶ Video",car:"▦ Carrusel",plan:"🎬 Por grabar",grab:"📷 Grabar",opt:"✧ Opcional",falta:"＋ Falta video",falto:"– Sin video"};
-    const st=e.st?(" "+e.st):"";return `<div class="cc ${e.k}${st}" title="${esc((e.n?e.n+" · ":"")+e.t)}"><b>${L[e.k]}</b>${e.t&&e.k!=="falta"&&e.k!=="falto"?`<span>${esc(e.t)}</span>`:""}</div>`};
-  let h=`<div class="calsum"><div><span class="big">${tPub}</span>videos ya hechos (publicados, aprobados o en edición)</div><div><span class="big pl">${tPlan}</span>videos por grabar con idea asignada</div><div><span class="big fa">${tFalta}</span>espacios que faltan por llenar</div><div><span class="big cr">${tCar}</span>carruseles y posts de fecha</div></div>
+    const st=e.st?(" "+e.st):"";const hr=(e.k==="video"||e.k==="car")&&e.h?`<span class="hr">${e.pub?"Publicado":e.prog?"✓ Programado":"Propuesto"} · ${esc(fhora(e.h))}</span>`:"";
+    return `<div class="cc ${e.k}${st}" title="${esc((e.n?e.n+" · ":"")+e.t)}"><b>${L[e.k]}</b>${hr}${e.t&&e.k!=="falta"&&e.k!=="falto"?`<span>${esc(e.t)}</span>`:""}</div>`};
+  let h=`<div class="calsum"><div><span class="big">${tPub}</span>videos ya hechos (publicados, aprobados o en edición)</div><div><span class="big pl">${tPlan}</span>videos por grabar con idea asignada</div><div><span class="big fa">${tFalta}</span>espacios que faltan por llenar</div><div><span class="big cr">${tCar}</span>carruseles y posts de fecha</div><div><span class="big fa">${tOver}</span>semana${tOver===1?"":"s"} con más videos de los del contrato</div></div>
+  ${tOver?`<div class="qerr" style="margin-top:10px"><b>Hay semanas que pasan el cupo del contrato.</b>Están marcadas en rojo abajo. Cambie la fecha de alguno de esos videos a una semana con espacio.</div>`:""}
   <p class="small" style="margin:6px 0 14px">Contrato de esta cuenta: <b>${esc(C.txt)}</b>. Los carruseles son adicionales y no cuentan como video.</p>
   <div class="legend">${["video ok","car","plan","grab","opt","falta"].map(k=>chip({k:k.split(" ")[0],st:k.split(" ")[1]})).join("")}</div>`;
   [[2026,11],[2027,0]].forEach(([y,m])=>{
     const first=new Date(y,m,1), off=(first.getDay()+6)%7, nd=new Date(y,m+1,0).getDate();
-    h+=`<div class="month"><h3>${MESES[m]} ${y}</h3><div class="mgrid">${["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(x=>`<div class="mh">${x}</div>`).join("")}`;
+    const wm=resumen.filter(w=>{const [yy,mm]=w.days[0].split("-").map(Number);return yy===y&&mm-1===m});
+    const esp=wm.length*C.n, hay=wm.reduce((a,w)=>a+Math.min(w.tot,C.n),0), fal=Math.max(0,esp-hay), exc=wm.filter(w=>w.over).length;
+    h+=`<div class="month"><h3>${MESES[m]} ${y}</h3><div class="msum"><span class="mini ${fal?"warn":"ok"}">${hay} de ${esp} videos del contrato</span>${fal?`<span class="mini warn">Faltan ${fal}</span>`:`<span class="mini ok">Mes completo</span>`}${exc?`<span class="mini err">${exc} semana${exc>1?"s":""} por encima del cupo</span>`:""}</div><div class="mgrid">${["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"].map(x=>`<div class="mh">${x}</div>`).join("")}`;
     for(let x=0;x<off;x++)h+=`<div class="md empty"></div>`;
     for(let d=1;d<=nd;d++){const k=dk(y,m,d);const E=(ev[k]||[]).slice().sort((a,b)=>"video plan falta falto car grab opt".indexOf(a.k)-"video plan falta falto car grab opt".indexOf(b.k));
-      h+=`<div class="md${k===today?" today":""}${k<today?" past":""}"><span class="dn">${d}</span>${E.map(chip).join("")}</div>`}
+      h+=`<div class="md${k===today?" today":""}${k<today?" past":""}${OVER.has(k)?" over":""}"><span class="dn">${d}</span>${E.map(chip).join("")}</div>`}
     h+=`</div></div>`;
   });
   h+=`<div class="month"><h3 style="text-transform:none">Semana a semana</h3><div class="wk">`+resumen.map(w=>{const a=fcort(w.days[0]),b=fcort(w.days[6]);const tot=w.ready+w.plan;
-    const st=w.falta?(w.past?`<span class="mini pend">Faltó ${w.falta}</span>`:`<span class="mini warn">Faltan ${w.falta}</span>`):`<span class="mini ok">Completa</span>`;
-    return `<div class="wkrow"><div><b>${esc(a)} – ${esc(b)}</b></div><div class="small">${tot}/${C.n} video${C.n>1?"s":""} (${w.ready} hecho${w.ready===1?"":"s"}, ${w.plan} por grabar) · ${w.cars} carrusel${w.cars===1?"":"es"}</div>${st}</div>`}).join("")+`</div></div>`;
+    const st=w.over?`<span class="mini err">Pasa el cupo: ${w.tot}/${C.n}</span>`:w.falta?(w.past?`<span class="mini pend">Faltó ${w.falta}</span>`:`<span class="mini warn">Faltan ${w.falta}</span>`):`<span class="mini ok">Completa</span>`;
+    return `<div class="wkrow${w.over?" over":""}"><div><b>${esc(a)} – ${esc(b)}</b></div><div class="small">${tot}/${C.n} video${C.n>1?"s":""} (${w.ready} hecho${w.ready===1?"":"s"}, ${w.plan} por grabar) · ${w.cars} carrusel${w.cars===1?"":"es"}</div>${st}</div>`}).join("")+`</div></div>`;
   $("#cal").innerHTML=h;
 }
 // ---------- estadísticas
