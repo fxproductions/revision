@@ -32,7 +32,7 @@
     "pub": "2026-12-17",
     "cuenta": "video",
     "hecho": true,
-    "video": "rpolvora2"
+    "video": "rpolvora3"
    },
    {
     "id": "r2",
@@ -64,7 +64,7 @@
     "pub": "2026-12-29",
     "cuenta": "video",
     "hecho": true,
-    "video": "rchispa2"
+    "video": "rchispa3"
    },
    {
     "id": "r3",
@@ -184,7 +184,7 @@
     "pub": "2027-01-12",
     "cuenta": "video",
     "hecho": true,
-    "video": "rdulce2"
+    "video": "rdulce3"
    },
    {
     "id": "r7",
@@ -305,7 +305,7 @@
     "pub": "2026-12-24",
     "cuenta": "video",
     "hecho": true,
-    "video": "rnavidad2"
+    "video": "rnavidad3"
    }
   ],
   "guion_label": "Guion para el doctor (puede leerlo o guiarse)"
