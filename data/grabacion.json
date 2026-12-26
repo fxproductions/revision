@@ -32,7 +32,7 @@
     "pub": "2026-12-17",
     "cuenta": "video",
     "hecho": true,
-    "video": "rpolvora3"
+    "video": "rpolvora4"
    },
    {
     "id": "r2",
@@ -64,7 +64,7 @@
     "pub": "2026-12-29",
     "cuenta": "video",
     "hecho": true,
-    "video": "rchispa3"
+    "video": "rchispa4"
    },
    {
     "id": "r3",
@@ -122,8 +122,9 @@
      "Y nunca mires el sol directamente."
     ],
     "grab": "2027-01-02",
-    "pub": "2027-01-05",
-    "cuenta": "video"
+    "pub": "2027-01-12",
+    "cuenta": "video",
+    "pub_anterior": "2027-01-05"
    },
    {
     "id": "r5",
@@ -156,7 +157,7 @@
    },
    {
     "id": "r6",
-    "titulo": "¿Mucho dulce en diciembre afecta la vista?",
+    "titulo": "¿Mucho dulce en diciembre afecta la visión?",
     "formato": "Reel",
     "cuando": "26 de diciembre a 5 de enero",
     "frase": "«Natilla, buñuelos, postres… ¿eso le puede afectar la vista?»",
@@ -184,7 +185,7 @@
     "pub": "2027-01-12",
     "cuenta": "video",
     "hecho": true,
-    "video": "rdulce4"
+    "video": "rdulce5"
    },
    {
     "id": "r7",

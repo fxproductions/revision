@@ -242,5 +242,53 @@
   "copy": "pendiente",
   "programado": false,
   "notas": []
+ },
+ "rpolvora4": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-27",
+  "hora": "10:00",
+  "notas": []
+ },
+ "rchispa4": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-29",
+  "hora": "18:00",
+  "notas": []
+ },
+ "rgracias5": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-31",
+  "hora": "10:00",
+  "notas": []
+ },
+ "rdulce5": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2027-01-05",
+  "hora": "18:00",
+  "notas": []
+ },
+ "navR_31": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-31",
+  "hora": "18:00",
+  "notas": []
+ },
+ "navR_01": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2027-01-01",
+  "hora": "10:00",
+  "notas": []
  }
 }
