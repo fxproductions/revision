@@ -1,0 +1,123 @@
+{
+ "actualizado": "2026-12-26T21:30:00-05:00",
+ "retina": {
+  "conectado": true,
+  "redes": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "programado": [
+   {
+    "fecha": "2026-12-27",
+    "hora": "10:00",
+    "titulo": "La pólvora y los niños nunca se juntan 🎆🚫",
+    "tipo": "Reel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ],
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-29",
+    "hora": "18:00",
+    "titulo": "¿Una chispa te cayó en el ojo? Esto es lo que debes hacer 👁️",
+    "tipo": "Reel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ],
+    "estado": "programado"
+   },
+   {
+    "fecha": "2026-12-31",
+    "hora": "10:00",
+    "titulo": "Gracias por este 2026 🙏",
+    "tipo": "Reel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ],
+    "estado": "programado"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "10:00",
+    "titulo": "¡Feliz 2027! 🥂",
+    "tipo": "Publicación",
+    "redes": [
+     "facebook",
+     "instagram"
+    ],
+    "estado": "programado"
+   },
+   {
+    "fecha": "2027-01-05",
+    "hora": "18:00",
+    "titulo": "¿Mucho dulce en diciembre afecta la visión? 🍮",
+    "tipo": "Reel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ],
+    "estado": "programado"
+   }
+  ]
+ },
+ "franco": {
+  "conectado": true,
+  "redes": [
+   "facebook",
+   "instagram",
+   "tiktok"
+  ],
+  "nota": "Cuenta de Metricool propia de Franco. No se pudo leer el 26 dic (la sesión abierta en el navegador es la de Retina). Lo último programado por Fox Productions ya salió: 19, 21 y 23 dic.",
+  "programado": [],
+  "publicado": [
+   {
+    "fecha": "2026-12-19",
+    "hora": "18:00",
+    "titulo": "Mi lista para el Niño Dios",
+    "tipo": "Carrusel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ]
+   },
+   {
+    "fecha": "2026-12-21",
+    "hora": "18:00",
+    "titulo": "Mi primer campeonato",
+    "tipo": "Reel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ]
+   },
+   {
+    "fecha": "2026-12-23",
+    "hora": "18:00",
+    "titulo": "Mi año 2026",
+    "tipo": "Carrusel",
+    "redes": [
+     "facebook",
+     "instagram",
+     "tiktok"
+    ]
+   }
+  ]
+ },
+ "glamping": {
+  "conectado": false,
+  "redes": [],
+  "nota": "Todavía no está conectado a Metricool. Se publica a mano desde el celular.",
+  "programado": []
+ }
+}

@@ -463,6 +463,7 @@ footer .sig b{display:block;font-family:var(--display);font-weight:800;letter-sp
 .flb .fnav{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.2);min-width:46px}
 .flb .fsel{background:#fff;color:#071a4a}.flb .fsel.on{background:#f5c400}
 .flb .fdl{background:var(--blue);color:#fff}
+.mcb{margin-bottom:14px}.mcl{display:grid;gap:6px}.mci{display:flex;gap:12px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.mcd{display:grid;min-width:92px;font-size:13px}.mcd span,.mct span{color:var(--muted);font-size:12px}.mct{display:grid;gap:2px;font-size:14px}
 .fedit{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:14px 16px;margin-bottom:14px;box-shadow:var(--shadow);display:grid;gap:10px}
 .fedit h3{margin:0;font:700 16px var(--display);color:var(--ink)}
 .fedit p{margin:0;font-size:13px;color:var(--muted)}
@@ -618,9 +619,9 @@ const VIDEOS=[
 const SPACES={
  retina:{name:"Retina Colombia",who:"Dr. Andrés Orduz · oftalmólogo y retinólogo",kicker:"Clínica · Yopal",redes:"Instagram · Facebook · TikTok",cover:"h_retina.jpg",photo:"h_retina.jpg",ppos:"50% 18%",tabs:["aprobacion","calendario","grabacion","estadisticas","ideas"],
    hola:"Dr. Orduz, estos son sus videos"},
- franco:{name:"Franco Orduz · #17",who:"Piloto de motocross · @franco.motocross",kicker:"Motocross",redes:"Instagram",cover:"h_franco2.jpg",photo:"h_franco2.jpg",ppos:"35% 55%",tabs:["aprobacion","calendario","grabacion","fotos"],
+ franco:{name:"Franco Orduz · #17",who:"Piloto de motocross · @franco.motocross",kicker:"Motocross",redes:"Instagram",cover:"h_franco2.jpg",photo:"h_franco2.jpg",ppos:"35% 55%",tabs:["aprobacion","calendario","grabacion","estadisticas","fotos"],
    hola:"Franco, estos son tus videos"},
- glamping:{name:"Buenos Aires · Cabaña Ecolodge",who:"Glamping con vista al llano · Yopal",kicker:"Glamping",redes:"Instagram · Facebook",cover:"h_glamping2.jpg",photo:"h_glamping2.jpg",ppos:"55% 40%",tabs:["aprobacion","calendario","grabacion"],
+ glamping:{name:"Buenos Aires · Cabaña Ecolodge",who:"Glamping con vista al llano · Yopal",kicker:"Glamping",redes:"Instagram · Facebook",cover:"h_glamping2.jpg",photo:"h_glamping2.jpg",ppos:"55% 40%",tabs:["aprobacion","calendario","grabacion","estadisticas"],
    hola:"Buenos Aires · Cabaña Ecolodge"}
 };
 let SP="retina";
@@ -867,7 +868,7 @@ function heads(sp,v){
    grabacion:["Ideas de grabación",(GRAB&&GRAB[sp]?GRAB[sp].intro:"Ideas de videos y publicaciones para grabar en diciembre y fin de año.")+" Marque las que le gusten y envíelas por WhatsApp."],
    calendario:["Plan de diciembre y enero","Qué se publica en "+S.name+" cada día, qué videos faltan por grabar y en qué semanas falta completar el contrato."],
    ideas:["Ideas y tendencias","Lo que está funcionando en redes y cómo lo aplicamos a Retina Colombia. Fox Productions hace un barrido de tendencias cada mañana, de lunes a viernes. Marque las ideas que le gusten y las ponemos en producción."],
-   estadisticas:["Cómo van las redes","Datos de Instagram, Facebook y TikTok de Retina Colombia, tomados de Metricool (que los recibe de Meta y TikTok). Fox Productions los actualiza de lunes a viernes."]};
+   estadisticas:["Cómo van las redes",sp==="retina"?"Datos de Instagram, Facebook y TikTok de Retina Colombia, tomados de Metricool (que los recibe de Meta y TikTok). Fox Productions los actualiza de lunes a viernes.":"Datos de las redes de "+S.name+" tomados de Metricool, y lo que está programado para salir."]};
   return H[v];
 }
 function counts(sp){let a=0,c=0,p=0,ed=0,pu=0;VIDEOS.filter(v=>v.space===sp).forEach(v=>{if(v.publicado){pu++;return}if(v.edicion){ed++;return}const e=overall(rec(v));if(e==="aprobado")a++;else if(e==="correcciones")c++;else p++});return {a,c,p,ed,pu}}
@@ -919,7 +920,7 @@ function show(){
 }
 window.addEventListener("hashchange",show);
 // ---------- fotos
-let FOTOS=null, FLB=-1;
+let FOTOS=null, FLB=-1, MC=null;
 function fsKey(){return "fotos_sel_"+SP}
 function fsGet(){try{return new Set(JSON.parse(localStorage.getItem(fsKey())||"[]"))}catch(e){return new Set()}}
 function fsSet(S){try{localStorage.setItem(fsKey(),JSON.stringify([...S]))}catch(e){}}
@@ -1058,7 +1059,7 @@ function renderCal(){
   h+=`<div class="month"><h3 style="text-transform:none">Semana a semana</h3><div class="wk">`+resumen.map(w=>{const a=fcort(w.days[0]),b=fcort(w.days[6]);const tot=w.ready+w.plan;
     const st=w.over?`<span class="mini err">Pasa el cupo: ${w.tot}/${C.n}</span>`:w.falta?(w.past?`<span class="mini pend">Faltó ${w.falta}</span>`:`<span class="mini warn">Faltan ${w.falta}</span>`):`<span class="mini ok">Completa</span>`;
     return `<div class="wkrow${w.over?" over":""}"><div><b>${esc(a)} – ${esc(b)}</b></div><div class="small">${tot}/${C.n} video${C.n>1?"s":""} (${w.ready} hecho${w.ready===1?"":"s"}, ${w.plan} por grabar) · ${w.cars} carrusel${w.cars===1?"":"es"}</div>${st}</div>`}).join("")+`</div></div>`;
-  $("#cal").innerHTML=h;
+  $("#cal").innerHTML=mcBlock(SP)+h;
 }
 // ---------- estadísticas
 let STATS=null;
@@ -1074,13 +1075,31 @@ const NETCFG={
    tiles:fb=>[["Seguidores",n(fb.seguidores),fb.ganados28!=null?`+${n(fb.ganados28)} / −${n(fb.perdidos28)} en 28 días`:""],["Vistas de contenido",n(fb.vistas28),"últimos 28 días"],["Interacciones",n(fb.interacciones28),"reacciones, comentarios, compartidos y clics"],["Visitas a la página",n(fb.visitasPagina28),"últimos 28 días"]],
    cols:[["vistas","Vistas"],["likes","Me gusta / reacc."],["comentarios","Coment."],["compartidos","Compart."],["acciones","Acciones"]],src:"Reels y publicaciones de Facebook"},
  tiktok:{color:"#25c4c4",serie:"tk_vistas",chart:"Vistas por día en TikTok",
-   tiles:tk=>[["Seguidores",n(tk.seguidores),tk.ganados28!=null?`+${n(tk.ganados28)} / −${n(tk.perdidos28)} en 28 días`:""],["Vistas",n(tk.vistas28),"últimos 28 días"],["Interacciones",n(tk.interacciones28),"me gusta, comentarios y compartidos"],["Visitas al perfil",n(tk.visitasPerfil28),"últimos 28 días"]],
+   tiles:tk=>[["Seguidores",n(tk.seguidores),tk.ganados28!=null?(tk.perdidos28!=null?`+${n(tk.ganados28)} / −${n(tk.perdidos28)} en 28 días`:`+${n(tk.ganados28)} en 28 días`):""],["Vistas",n(tk.vistas28),"últimos 28 días"],["Interacciones",n(tk.interacciones28),"me gusta, comentarios y compartidos"],["Visitas al perfil",n(tk.visitasPerfil28),"últimos 28 días"]],
    cols:[["vistas","Vistas"],["alcance","Alcance"],["likes","Me gusta"],["comentarios","Coment."],["compartidos","Compart."]],src:"Videos de TikTok"}
 };
 function setNet(k){NET=k;try{localStorage.setItem("ret_net",k)}catch(e){};renderStats()}
 document.querySelectorAll(".net-b").forEach(b=>b.onclick=()=>setNet(b.dataset.net));
 function hasData(o){return o&&Object.keys(o).some(k=>k!=="posts"&&o[k]!=null)||(o&&o.posts&&o.posts.length)}
+function mcNet(r){return {facebook:"Facebook",instagram:"Instagram",tiktok:"TikTok"}[r]||r}
+function mcList(L,empty){if(!L||!L.length)return `<div class="empty">${empty}</div>`;
+  return `<div class="mcl">${L.map(p=>`<div class="mci"><div class="mcd"><b>${esc(fcort(p.fecha))}</b><span>${esc(p.hora||"")}</span></div><div class="mct"><b>${esc(p.titulo)}</b><span>${esc(p.tipo||"")} · ${(p.redes||[]).map(mcNet).join(" + ")}</span></div></div>`).join("")}</div>`}
+function mcBlock(sp){const M=MC&&MC[sp];if(!M)return "";
+  const now=new Date(),today=dk(now.getFullYear(),now.getMonth(),now.getDate());
+  const fut=(M.programado||[]).filter(p=>p.fecha>=today);
+  const est=M.conectado?`<span class="mini ok">Conectado</span>`:`<span class="mini warn">Sin conectar</span>`;
+  return `<div class="panel2 mcb"><div class="bhead"><span class="btitle">Programado en Metricool</span>${est}</div>
+   ${M.conectado?mcList(fut,"No hay publicaciones programadas en Metricool desde hoy."):""}
+   ${M.nota?`<p class="src" style="margin:8px 0 0">${esc(M.nota)}</p>`:""}
+   <p class="src" style="margin:6px 0 0">Actualizado: ${esc(new Date(MC.actualizado).toLocaleString("es-CO",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}))}</p></div>`}
 function renderStats(){
+  const nets=document.querySelector("#v-estadisticas .nets");
+  if(SP!=="retina"){nets.style.display="none";const M=MC&&MC[SP];
+    $("#kpis").innerHTML=`<div class="waiting" style="grid-column:1/-1">${M&&M.conectado?"Las estadísticas de "+esc(SPACES[SP].name)+" están en su propia cuenta de Metricool. En cuanto quede enlazada con la de Fox Productions, sus seguidores, vistas e interacciones aparecerán aquí solos, igual que en Retina Colombia.":"Esta cuenta todavía no está conectada a Metricool. Cuando se conecten su Instagram, Facebook y TikTok, aquí aparecerán seguidores, vistas e interacciones."}</div>`;
+    $("#chart").innerHTML=mcBlock(SP)+(M&&M.publicado&&M.publicado.length?`<div class="panel2" style="margin-top:12px"><div class="bhead"><span class="btitle">Ya publicado por Metricool</span></div>${mcList([...M.publicado].reverse(),"")}</div>`:"");
+    $("#chartT").textContent="Metricool";$("#posts").innerHTML="";$("#srcH").textContent="";$("#srcP").textContent="";$("#srcAll").textContent="";
+    document.querySelectorAll("#v-estadisticas > div > .panel2").forEach((p,i)=>{p.style.display=i===1?"none":""});return}
+  nets.style.display="";document.querySelectorAll("#v-estadisticas > div > .panel2").forEach(p=>p.style.display="");
   document.querySelectorAll(".net-b").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.net===NET)));
   const S=STATS, C=NETCFG[NET];
   if(!S){ $("#kpis").innerHTML='<div class="empty">Cargando estadísticas…</div>'; $("#chart").innerHTML=""; $("#posts").innerHTML=""; return }
@@ -1294,6 +1313,7 @@ show();
   VIDEOS.forEach(render); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-inicio").hidden) renderInicio();
   try{const r=await fetch("data/estadisticas.json",{cache:"no-store"}); if(r.ok){STATS=await r.json(); if(!$("#v-estadisticas").hidden) renderStats()}}catch(e){}
   try{const r=await fetch("data/grabacion.json",{cache:"no-store"}); if(r.ok){GRAB=await r.json(); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-grabacion").hidden){renderGrab(); const H=heads(SP,"grabacion"); $("#lead").textContent=H[1]}}}catch(e){}
+  try{const r=await fetch("data/metricool.json",{cache:"no-store"}); if(r.ok){MC=await r.json(); if(!$("#v-calendario").hidden) renderCal(); if(!$("#v-estadisticas").hidden) renderStats()}}catch(e){}
   try{const r=await fetch("data/fotos.json",{cache:"no-store"}); if(r.ok){FOTOS=await r.json(); if(!$("#v-fotos").hidden) renderFotos()}}catch(e){}
   try{const r=await fetch("data/tendencias.json",{cache:"no-store"}); if(r.ok){TREND=await r.json(); if(!$("#v-ideas").hidden) renderIdeas()}}catch(e){}
 })();
