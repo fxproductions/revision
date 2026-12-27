@@ -226,9 +226,11 @@
   "notas": []
  },
  "franco3v6": {
-  "video": "pendiente",
-  "copy": "pendiente",
-  "programado": false,
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-27",
+  "hora": "10:00",
   "notas": []
  },
  "rgracias4": {
@@ -284,6 +286,30 @@
   "notas": []
  },
  "navR_01": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2027-01-01",
+  "hora": "10:00",
+  "notas": []
+ },
+ "navR_Bv2": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2026-12-28",
+  "hora": "10:00",
+  "notas": []
+ },
+ "navR_Cv2": {
+  "video": "aprobado",
+  "copy": "aprobado",
+  "programado": true,
+  "fecha": "2027-01-02",
+  "hora": "10:00",
+  "notas": []
+ },
+ "navF_01v4": {
   "video": "aprobado",
   "copy": "aprobado",
   "programado": true,
